@@ -61,19 +61,14 @@ rightHand = {
   \barNumberCheck 33
   \caesura r16 bes,-1 f-2 as-3  \change Staff="upper" \stemNeutral d'-5 bes-1 f'-2 as'-3  d''-5 bes'-1 f''-2 as''-3 \ottava 1 d'''-5 bes''-1 f'''-2 as'''-3 | % bar 33
   d''''16-5 gis'''-3 e'''-2 bes''-1  \ottava 0 d'''-5 gis''-3 e''-2 bes'-1  d''-5 gis'-3 e'-2 bes-1 \change Staff="lower" \stemUp d'-5 gis-3 e-2 bes,-1 | % bar 34
-  \caesura r16 a,-1 e-2 a-4  \change Staff="upper" \stemNeutral cis'-5 a e' a'  cis'' a' e'' a''  
-    \ottava 1 cis''' a'' e''' a''' |
-  cis''''16 a''' e''' a''  \ottava 0 cis''' a'' e'' a'  cis'' a' e' a  \change Staff="lower" \stemUp cis' a e a, |
-  r16 a,-1 d-2 fis-3  \change Staff="upper" \stemNeutral c'-5 a d' fis'  c'' a' d'' fis''  c''' a'' d''' fis''' |
-  \ottava 1 c''''-5 f'''-3 d'''-2 g''-1  \ottava 0 c'''-5 f'' d'' g'  
-    c'' f' d' g  \change Staff="lower"  \stemUp b^> f d g, |
-  \stemUp r16 g,-1 c-2 e-3  \change Staff="upper" \stemNeutral b-5 g c' e'  b' g' c'' e''  
-    b'' g'' c''' e''' |
-  \ottava 1 b'''16-5 e'''-3 c'''-2 f''-1  \ottava 0 b''-5 e'' c'' f'  b' e' c' f
-    \change Staff="lower" \stemUp a^> e c f, |
-    
+  \caesura r16 a,-1 e-2 a-4  \change Staff="upper" \stemNeutral cis'-5 a-1 e'-2 a'-4  cis''-5 a'-1 e''-2 a''-4  \ottava 1 cis'''-5 a''-1 e'''-2 a'''-4 | % bar 35
+  cis''''16-5 a'''-4 e'''-2 a''-1  \ottava 0 cis'''-5 a''-4 e''-2 a'-1  cis''-5 a'-4 e'-2 a-1  \change Staff="lower" \stemUp cis'-5 a-4 e-2 a,-1 | % bar 36
+  \caesura r16 a,-1 d-2 fis-3  \change Staff="upper" \stemNeutral c'-5 a-1 d'-2 fis'-3  c''-5 a'-1 d''-2 fis''-3 c'''-5 a''-1 d'''-2 fis'''-3 | % bar 37
+  \ottava 1 c''''-5 f'''-3 d'''-2 g''-1  \ottava 0 c'''-5 f''-3 d''-2 g'-1  c''-5 f'-3 d'-2 g-1  \change Staff="lower"  \stemUp b^>-5 f-3 d-2 g,-1 | % bar 38
+  \caesura \stemUp r16 g,-1 c-2 e-3  \change Staff="upper" \stemNeutral b-5 g-1 c'-2 e'-3  b'-5 g'-1 c''-2 e''-3  b''-5 g''-1 c'''-2 e'''-3 | % bar 39
+  \ottava 1 b'''16-5 e'''-3 c'''-2 f''-1  \ottava 0 b''-5 e''-3 c''-2 f'-1  b'-5 e'-3 c'-2 f-1 \change Staff="lower" \stemUp a^>-5 e-3 c-2 f,-1 | % bar 40
   \barNumberCheck 41
-  r16 f,-1 b,-2 d-3  a-5 f b d'  \change Staff="upper" \stemNeutral a' f' b' d''  a'' f'' b'' d''' |
+  \caesura r16 f,-1 b,-2 d-3  a-5 f-1 b-2 d'-3  \change Staff="upper" \stemNeutral a'-5 f'-1 b'-2 d''-3  a''-5 f''-1 b''-2 d'''-3 | % bar 42
   g'''16 d''' b'' e''  g'' d'' b' e'-1  a'-2 c''-3 g''-5 e''-1  a'' c''' g''' e'''-4 |
   f'''16-5 c'''-3 a''-2 d''-1  f''-5 c'' a' d'-1  g'-2 b'-3 f''-5 d''-1  g'' b'' f''' d'''-4 |
   e'''16-5 b''-3 g''-2 c''-1  e''-5 c'' g' c'  f' a' e'' c''  f'' a'' e''' c'''-4 |

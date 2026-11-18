@@ -19,7 +19,7 @@ rightHandUpper = {
   \set Voice.hand = #'right
   \global
   \tempo "Allegro" 4 = 144
-  
+  \set fingeringOrientations = #'(up)
   a'16-4^\sempreLegato ais'-3 b'-4 c''-5  cis''-3 d''-4 dis''-3 e''-4  f''-5 fis''-3 g''-4 gis''-5  a''-4 ais''-3 b''-4 c'''-3 |
   cis'''16-3 d'''-4 dis'''-3 e'''-4  f'''-5 e'''-4 dis'''-3 d'''-4  cis'''-3 c'''-5 b''-4 bes''-3  a''-4 gis''-3 b''-5 a''-4 |
   gis''16-3 g''-5 fis''-3 f''-5  e''-4 dis''-3 f''-5 e''-4  dis''-3 d''-4 cis''-3 c''-4  b'-3 c''-4 d''-5 c''-4 |
@@ -123,6 +123,7 @@ rightHandUpper = {
 
 rightHandLower = {
   \voiceTwo
+  \set fingeringOrientations = #'(up)
   \set Voice.hand = #'right
   <c'-1 e'-2>16 s8.  <e'-1 a'-2>16 s8. <a'-1 d''-2>16 s8. <d''-1 f''-2>16 s8. | % bar 1
   <e''-1 a''-2>16 s8. <a''-1 c'''-2>16 s8. <e''-1 a''-2>16 s8. <c''-1 e''-2>16 s8. | % bar 2
@@ -193,6 +194,7 @@ rightHand = {
 
 leftHand = {
   %\voiceThree
+  \set fingeringOrientations = #'(down)
   \set Voice.hand = #'left
   \global
   \clef bass

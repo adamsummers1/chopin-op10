@@ -37,22 +37,40 @@ rightHand = {
         cis''16->-1-( gis''-2 e'''-5 a''-3-)  bis'->-1-( fis''-2 dis'''-5 gis''-3-)  gis'->-( e'' cis''' fis''-3-) gis'->-( dis'' bis'' e''-2-) |
       }
 >>
-  <cis'' cis'''>8-.-\noBeam a'16-1-( a''-5-) gis'-[-( gis''-4-]-)fisis'-[-( fisis''-]-5-) gis'-[-( gis''-]-4-) cis'-[-( cis''-]-4-) <cis' dis' fisis' ais' dis''>4->-( | % bar 4
+  <cis'' cis'''>8-.-\noBeam a'16-1-( a''-5-) gis'-[-( gis''-4-]-)fisis'-[-( fisis''-]-5-) gis'-[-( gis''-]-4-) cis'-[-( cis''-]-4-) <cis' dis' fisis' ais' dis''>4^>-( | % bar 4
   <b dis' gis' b'>8-.-) r <cis'-2 dis'-3 fisis'-5>-. r <b -1 dis'-3 gis'-5>-. r <cis'-2 e'-4 gis'-5>-. r | % bar 5
   <b dis' gis'>8-. r <cis'-2 e'-4 gis'-5>-. r <dis' gis'-4>-. r <cis' dis' ais'-5>-. r | % bar 6
-  <b dis' gis' b'-5>8 r <dis''-1 ais''-3 dis'''-5>4_~^( <dis'' gis''-2 b''-4>8-) r <dis' ais' dis''>4->~^( |
-  <dis' gis' b'>8-) e'16([ fisis'] dis'[ gis'] g'[ ais'] fis'[ b'] a'[ bis'] gis'[ cis''] 
-    bis'[ dis'']) |
+  <b dis' gis' b'-5>8 r <dis''-1 ais''-3 dis'''-5>4_~^( <dis'' gis''-2 b''-4>8-) r <dis' ais' dis''>4->~^( | % bar 7
+  <dis' gis' b'>8-)
+  <<
+    { e'16-1-(-[ fisis'-3-] dis'-2-[ gis'-4-] fisis'-1-[ ais'-3-] fis'-2-[ b'-4] a'-1-[ bis'-3-] gis'-2-[ cis''-4-] bis'-1-[ dis''-3-]-) }
+    \\
+    { e'8 dis' fisis' fis' a' gis' bis' }
+   >>  |
   
   \barNumberCheck 9
-  \oneVoice cis''16( dis'' bis' cis''  dis'' e'' cis'' dis''  e'' fis'' dis'' e''  fis'' gis'' e'' fis'' |
-  gis''16 a'' gis'' cis''') fis''( gis'' fis'' cis''')  e''( fis'' e'' cis''')  dis''( e'' dis'' cis''') |
-  \voiceOne s16 gis''8 s16 s fis''8 s16 s dis''8 s16 s cis''8 s16 |
-  \oneVoice a'16( cis'' a'' fis''  a'' cis''' a''' fis'''  cis''' a'' fis'' cis''  a' fis' d' a) |
-  \voiceOne gis'4( fis' eis' fis')-> |
-  gis'4( fis' eis' fis') |
-  dis''( cis'' bis') cis''~( |
-  <a' cis''>4 <gis' bis'> <e' gis' cis''>8) \oneVoice r <cis'' cis'''>4 |
+  cis''16-2-( dis''-3 bis'-1 cis''-2  dis''-3 e''-4 cis''-1 dis''  e'' fis''-4 dis''-1 e''  fis'' gis''-4 e''-1 fis''-2 | % bar 9
+  gis''16-3 a''-4 gis''-2 cis'''-5-) fis''->-1-( gis''-3 fis''-2 cis'''-)  e''->-1-( fis''-3 e''-1 cis'''-)  dis''->-1-( e''-1 dis''-1 cis'''-) | % bar 10
+  << { s16 gis''8 s16 s fis''8 s16 s dis''8 s16 s cis''8 s16 } 
+  \\
+  { cis''16->-1-( gis''-2 e'''-5 a''-3-)  bis'->-1-( fis''-2 dis'''-5 gis''-3-)
+  a'->-1-( dis''-2 cis'''-5 e''-3-)  gis'-1->-( cis''-2 b''-5 d''-3-) }
+   >> | % bar 11
+  a'16-1-( cis''-2 a''-5 fis''-3  a''-1 cis''' a'''-5 fis'''  cis''' a''-1 fis'' cis'' a'-1 fis' d' a-1-) | % bar 12
+  \voices  1,2
+<<
+{ gis'4^( fis' eis' fis')-> | % bar 13
+  gis'4^( fis' eis' fis') | % bar 14
+  dis''^( cis'' bis') cis''~( | % bar 15
+  <a' cis''>4 <gis' bis'> <e' gis' cis''>8) r8 }
+\\
+{
+  <b d'>2. <a d'>4 | % bar 13
+  <b d'>2. cis'4 | % bar 14
+  <fis' a'>2. <e' gis'>4 | % bar 15
+  dis'2 s4
+ }
+ >> <cis'' cis'''>4 | % bar 16
   
   \barNumberCheck 17
   fisis'16( gis' eis' fisis'  gis' ais' fisis' gis'  ais' b' gis' ais'  b' cis'' ais' b') |
@@ -66,16 +84,30 @@ rightHand = {
   <ces' f' as'>8-. r <bes es' ges'>-. r <bes des' f'>-. r <bes c' e'>-. r |
   
   \barNumberCheck 25
-  \voiceOne f'16( ges' e' f'  ges' as' f' ges'  g' as' fis' g')
-    \oneVoice <as' as''>^^ bes' g' as'^~ |
-  \voiceOne as'16( bes' g' as'  a' bes' gis' a'  ais' b' gisis' ais') \oneVoice <b' b''>-^ c'' ais' b'~ |
+  \voices 1,2
+  <<
+    {
+  f'16( ges' e' f'  ges' as' f' ges'  g' as' fis' g') <as' as''>^^ bes' g' as'^~ |
+  as'16( bes' g' as'  a' bes' gis' a'  ais' b' gisis' ais') <b' b''>-^ c'' ais' b'~ |
   \key cis \minor
-  \voiceOne b'16( c'' ais' b'  c''-> des'' b' c''  cis''-> d'' bis' cis''  d''-> es'' cis'' d'' |
-  dis''16-> e'' cisis'' dis''  e''-> f'' dis'' e''  f''-> ges'' e'' f''  fis''-> g'' fis'' e'') |
-  dis''16->( e'' cisis'' dis''  e''-> fis'' dis'' e''  a''-> b'' gis'' a''  d''-> e'' cis'' d'') |
-  g''16->( a'' fis'' g''  c''-> d'' b' c''  fis''-> g'' eis'' fis''  b'-> c'' ais' b') |
-  e''4-> d''-> c''-> b'-> |
-  a'4-> g'-> fis'-> e'-> |
+      b'16( c'' ais' b'  c''-> des'' b' c''  cis''-> d'' bis' cis''  d''-> es'' cis'' d'' | % bar 27
+      dis''16-> e'' cisis'' dis''  e''-> f'' dis'' e''  f''-> ges'' e'' f''  fis''-> g'' fis'' e'') | % bar 28
+      dis''16->( e'' cisis'' dis''  e''-> fis'' dis'' e''  a''-> b'' gis'' a''  d''-> e'' cis'' d'') | % bar 29
+      g''16->( a'' fis'' g''  c''-> d'' b' c''  fis''-> g'' eis'' fis''  b'-> c'' ais' b') | % bar 30
+      e''4->-( d''-> c''-> b'-> | % bar 31
+      a'4-> g'-> fis'-> e'->-)
+    } \\
+    {
+  c'4 des' des' s |
+  es'4 e' e' s |
+      fis'4 g' gis' a' | % bar 27
+      ais'4 b' c'' cis'' | % bar 28
+      s4 b' e'' a' | % bar 29
+      d''4 g' c'' fis' | % bar 30
+      b'16 c'' a' b'  a' b' g' a'  g' a' fis' g'  fis' g' e' fis' | % bar 31
+      e'16 fis' d' e'  d' e' c' d'  c' d' b c'  b c' a b
+    }
+  >> | % bar 32
   
   \barNumberCheck 33
   \oneVoice <gis! b d' gis'>8 r <b gis' b'>2 \accidentalStyle PianoStaff.default 
@@ -155,16 +187,11 @@ rightHandLower = {
   \partial 4 s4
   s1 * 3 |
   s1 * 4 |
-  s8 e' dis' g' fis' a' gis' bis' |
+  s8
   
   \barNumberCheck 9
   s1 * 2 |
-  cis''16 gis'' e''' a''  bis' fis'' dis''' gis''  a' dis'' cis''' e''  gis' cis'' b'' d'' |
   s1 |
-  <b d'>2. <a d'>4 |
-  <b d'>2. cis'4 |
-  <fis' a'>2. <e' gis'>4 |
-  dis'2 s |
   
   \barNumberCheck 17
   s1 * 4 |
@@ -172,15 +199,6 @@ rightHandLower = {
   s1 * 4 |
   
   \barNumberCheck 25
-  c'4 des' des' s |
-  es'4 e' e' s |
-  \key cis \minor
-  fis'4 g' gis' a' |
-  ais'4 b' c'' cis'' |
-  s4 b' e'' a' |
-  d''4 g' c'' fis' |
-  b'16^( c'' a' b'  a' b' g' a'  g' a' fis' g'  fis' g' e' fis' |
-  e'16 fis' d' e'  d' e' c' d'  c' d' b c'  b c' a b) |
   
   \barNumberCheck 33
   s1 * 8 |
@@ -218,27 +236,22 @@ rightHandLower = {
 leftHand = {
   \global
   \clef "bass"
+  \set Voice.hand = #'left
   \set fingeringOrientations = #'(down)
   \partial 4 <gis, gis>4 |
   <cis, cis>8 r \clef "treble" <fis'-3 a'-1>-. r <e'-4 gis'-2>-. r <dis'-5 fis'-3>-. r | % bar 1
-  <cis' e'>8-. r <a cis' fis'>-. r \clef bass <gis cis' e'>-. r <fis cis' dis'>-. r |
-  <cis gis e'>8-.-\arpeggio r <gis, fis bis>-.-\arpeggio r <cis e cis'>-. r <gis, gis>-. r |
-  <cis, cis>8 <a, a>[ <gis, gis> <fisis, fisis> <gis, gis> <cis, cis>]
-    <dis, dis>16 cis\> b, ais,\! |
-  gis,16 ais, fisis, gis,  ais, b, gis, fisis,  b, cis ais, b,  cis dis b, cis |
-  dis16( e dis gis  cis dis cis gis  b, cis b, gis  \voiceTwo ais, b, ais, fisis) |
-  <<
-    { s16 e8 s16 s e8 s16 s e8 s16 s e8 s16 }
-    \\
-    { gis,16 e b dis  fisis, e ais dis  gis, e b dis  fisis, e ais dis }
-  >> |
-  \oneVoice <gis, gis>8-. cis'->[( b]) e'->[( dis']) fis'->[( e']) <gis dis' fis'>-> |
-  
+  <cis'-3 e'-1>8-. r <a-4 cis'-2 fis'-1>-. r \clef bass <gis-4 cis'-2 e'-1>-. r <fis-5 cis'-2 dis'-1>-. r | % bar 2
+  <cis gis e'>8-.-\arpeggio r <gis, fis bis>-.-\arpeggio r <cis e cis'>-. r <gis, gis>-. r | % bar 3
+  <cis, cis>8 <a, a>[ <gis,-4 gis> <fisis, fisis> <gis,-4 gis> <cis,-5 cis>] <dis,-5 dis-1>16-( cis-2 b,-1 ais, | % bar 4
+  gis,16-3 ais,-2 fisis,-4 gis,-3  ais, b,-1 gis,-4 ais,  b, cis-1 ais,-4 b,  cis dis-1 b,-4 cis-) | % bar 5
+  dis16-2-( e-1 dis-3 gis-1  cis-4 dis-2 cis-3 gis-1  b,-4 cis-3 b,-2 gis-1 \stemDown ais,-4 b,-2 ais,-3 fisis-1-) \stemNeutral | % bar 6
+  << { s16 e8 s16 s e8 s16 s e8 s16 s e8 s16 } \\ { gis,16-5-( e-2 b-1 dis-3-)  fisis,-5-( e-2 ais-1 dis-3-)  gis,-( e b dis-)  fisis,-( e ais dis-) } >> | % bar 7
+  <gis, gis>8-. cis'->-2-(-[ b-3-]-) e'->-2-(-[ dis'-3-]-) fis'->-2-(-[ e'-3-]-) <gis dis' fis'>-> |
   \barNumberCheck 9 
-  <cis' e'>8 r \clef treble <fis' a'>-. r <e' gis'>-. r <dis' fis'>-. r |
-  <cis' e'>8-. r \clef bass <a cis' fis'>-. r <gis cis' e'>-. r <fis cis' dis'>-. r |
-  <cis gis e'>8-. r <gis, fis bis>-. r <a, e cis'>-. r <eis b d' eis'>4 |
-  <fis a cis' fis'>8-. <d d'>-. <cis cis'>-. <a, a>-. <fis, fis>-. <cis, cis>-. 
+  <cis' e'>8 r \clef treble <fis'-3 a'-1>-. r <e' gis'>-. r <dis' fis'>-. r | % bar 9
+  <cis'-3 e'-1>8-. r \clef bass <a-4 cis'-2 fis'-1>-. r <gis-4 cis'-2 e'-1>-. r <fis-5 cis'-2 dis'-1>-. r | % bar 10
+  <cis gis e'>8-.-\arpeggio r <gis, fis bis>-.-\arpeggio r <a, e cis'>-.-\arpeggio r <eis b d' eis'>4-( | % bar 11
+  <fis a cis' fis'>8-.-) <d d'>-. <cis cis'>-. <a, a>-. <fis, fis>-. <cis, cis>-. 
     <d, d>4-> |
   eis,16->( fis, disis, eis,  fis,-> gis, eis, fis,  gis,-> a, fis, gis,  a,-> b, a, b,)
   eis,16( fis, disis, eis,  fis, gis, eis, fis,  gis, a, fis, gis,  a, b, a, b,)
@@ -342,18 +355,19 @@ leftHand = {
 }
 
 dynamics = {
-  \partial 4 s4-\markup { \dynamic "f" \italic "con fuoco" } |
-  s4-\fp s2.-\cresc |
+  \partial 4 s4-\markup { \dynamic "f" \italic "con fuoco" } | % bar 0
+  s4-\fp s2.-\cresc | % bar 1
   s1 * 2 |
-  s1\f |
-  s1 * 3 |
-  s8\fp s4.\< s8\! s4\> s8\! |
-  
+  s1\f | % bar 4
+  s2-\fp s2-\cresc-\! | % bar 5
+  s1 * 1 |
+  s4 s8.-\> s16-\! s4 s8.-\> s16-\! | % bar 7
+  s8-\fp s4.-\< s8-\! s8 s8-\> s8-\! | % bar 8
   \barNumberCheck 9
-  s8 s4.\< s4. s16 s\! |
+  s8 s4.-\< s4. s16 s-\! | % bar 9
   s1 * 2 |
-  s2. s4\f |
-  s2.\< s4\! |
+  s2.-\ff s8.-\f-\> s16-\! | % bar 12
+  s2.-\mf-\< s4-\! | % bar 13
   s2.\< s4\! |
   s4\cresc s2\< s4\! |
   s2.\f s4\sf |
@@ -435,19 +449,36 @@ dynamics = {
   s1 |
 }
 
-pedal = {
-  \partial 4 s4-\sustainOn |
-  s1-\sustainOff |
-  s1  | % bar 3 
+breaks = {
+  \partial 4 s4 |
+  s1 * 2 | \break
+  s1 * 4 | \break
+  s1 * 2 | \break
 }
 
-etude-four-header = \header { }
+pedal = {
+  \partial 4 s4-\sustainOn |
+  s1-\sustainOff | % bar 1
+  s1  | % bar 2 
+  s4 s8-\sustainOn s4.-\sustainOff s4-\sustainOn | % bar 3
+  s2. s4-\sustainOn | % bar 4
+  s1-\sustainOff | % bar 5
+  s1 |
+  s4 s8.-\sustainOn s16-\sustainOff s4 s8.-\sustainOn s16-\sustainOff | % bar 7
+}
+
+etude-four-header = \header {
+  title = "Etude"
+  composer = "Frédéric Chopin"
+  opus = "Opus 10 No 4"
+  tagline = \date 
+}
 
 etude-four-music = \new PianoStaff <<
     \new Staff = "upper" \rightHand
     \new Dynamics = "dynamics" \dynamics
     \new Staff = "lower" \leftHand
-    \new Dynamics = "pedal" \pedal
+    \new Dynamics = "pedal" << {\pedal} {\breaks} >>
   >>
 
 barcount = #(moment->whole-notes ((ly:music-property etude-four-music 'length-callback) etude-four-music))

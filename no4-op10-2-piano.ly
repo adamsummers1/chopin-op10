@@ -12,19 +12,6 @@ ekmFont = "Mezza#"
 #(load-from-path "laban-processing.scm")
 #(load-from-path "laban-build.scm")
 #(load-from-path "click-track-tools.scm")
-%#(define (note-with-fingering? m)
-%   (and (music-is-of-type? m 'note-event)
-%        (let ((arts (ly:music-property m 'articulations)))
-%          (and arts
-%               (any
-%                (lambda (a)
-%                  (music-is-of-type? a 'fingering-event))
-%                arts)))))
-
-%#(define (context-specifying-hand? m)
-%    (and (music-is-of-type? m 'context-specification) 
-%          (music-is-of-type? (ly:music-property m 'element) 'layout-instruction-event)
-%          (eq? (ly:music-property (ly:music-property m 'element) 'symbol) 'hand)))
 
 \paper {
   %  max-systems-per-page = #4
@@ -484,29 +471,31 @@ lh_all =  << {\lh_a } \\ {\lh_b_a \lh_b_b } \\ {\lh_c }>>
 
 %% laban work
 
-%#(write-display-lily-music rightHand "tmp-rightHand.ly") #(write-display-music rightHand "tmp-rightHand.scm")
+%%#(write-display-lily-music rightHand "tmp-rightHand.ly") #(write-display-music rightHand "tmp-rightHand.scm")
+%
+%%#(write-display-lily-music lh_b_a "tmp-lh_b_a.ly")
+%%#(write-display-lily-music lh_b_b "tmp-lh_b_b.ly")
+%lrhu_a = #(my-transform-voice 'right 5 (ly:music-deep-copy rightHand))
+%#(write-display-music lrhu_a "tmp-lrhu_a.scm")
+%lrhu_b = #(flatten-sequential lrhu_a)
+%#(write-display-music lrhu_b "tmp-lrhu_b.scm")
+%%lrhu_c = #(split-long-notes lrhu_b)
+%%#(write-display-music lrhu_c "tmp-lrhu_c.scm")
+%lrhu_d = #(merge-n-voices-chords lrhu_b)
+%#(write-display-music lrhu_d "tmp-lrhu_d.scm")
+%#(write-display-lily-music lrhu_d "tmp-lrhu_d.ly")
+%
+%lrhl_a = #(my-transform-voice 'right 1 (ly:music-deep-copy rightHand))
+%#(write-display-music lrhl_a "tmp-lrhl_a.scm")
+%lrhl_b = #(flatten-sequential lrhl_a)
+%#(write-display-music lrhl_b "tmp-lrhl_b.scm")
+%%lrhl_c = #(split-long-notes lrhl_b)
+%%#(write-display-music lrhl_c "tmp-lrhl_c.scm")
+%lrhl_d = #(merge-n-voices-chords lrhl_b)
+%#(write-display-music lrhl_d "tmp-lrhl_d.scm")
+%#(write-display-lily-music lrhl_d "tmp-lrhl_d.ly")
 
-%#(write-display-lily-music lh_b_a "tmp-lh_b_a.ly")
-%#(write-display-lily-music lh_b_b "tmp-lh_b_b.ly")
-lrhu_a = #(my-transform-voice 'right 5 (ly:music-deep-copy rightHand))
-#(write-display-music lrhu_a "tmp-lrhu_a.scm")
-lrhu_b = #(flatten-sequential lrhu_a)
-#(write-display-music lrhu_b "tmp-lrhu_b.scm")
-%lrhu_c = #(split-long-notes lrhu_b)
-%#(write-display-music lrhu_c "tmp-lrhu_c.scm")
-lrhu_d = #(merge-n-voices-chords lrhu_b)
-#(write-display-music lrhu_d "tmp-lrhu_d.scm")
-#(write-display-lily-music lrhu_d "tmp-lrhu_d.ly")
-
-lrhl_a = #(my-transform-voice 'right 1 (ly:music-deep-copy rightHand))
-#(write-display-music lrhl_a "tmp-lrhl_a.scm")
-lrhl_b = #(flatten-sequential lrhl_a)
-#(write-display-music lrhl_b "tmp-lrhl_b.scm")
-%lrhl_c = #(split-long-notes lrhl_b)
-%#(write-display-music lrhl_c "tmp-lrhl_c.scm")
-lrhl_d = #(merge-n-voices-chords lrhl_b)
-#(write-display-music lrhl_d "tmp-lrhl_d.scm")
-#(write-display-lily-music lrhl_d "tmp-lrhl_d.ly")
+labanRight  = #(build-laban-hand 'right (list 5 1) (list rightHand))
 
 %
 labRh = 
@@ -530,7 +519,7 @@ labRh =
 displayHand = #'right
     }
 <<
- {\global\slurUp \lrhu_d } \\ {\global\slurDown \lrhl_d }
+ {\global\slurUp #(car labanRight) } \\ {\global\slurDown #(cadr labanRight) }
 >>
 
 
