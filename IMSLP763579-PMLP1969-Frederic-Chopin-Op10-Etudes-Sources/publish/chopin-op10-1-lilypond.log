@@ -1,4 +1,4 @@
-GNU LilyPond 2.27.4 (running Guile 3.0)
+GNU LilyPond 2.27.5 (running Guile 3.0)
 Changing working directory to: `./publish'
 Processing `/home/adams/devstuff/repos/Chopin-Etudes/IMSLP763579-PMLP1969-Frederic-Chopin-Op10-Etudes-Sources/chopin-op10-1.ly'
 Parsing...building laban for right hand, 5 digit...
@@ -6,10 +6,23 @@ building laban for right hand, 4 digit...
 building laban for right hand, 3 digit...
 building laban for right hand, 2 digit...
 building laban for right hand, 1 digit...
+/home/adams/devstuff/repos/Chopin-Etudes/IMSLP763579-PMLP1969-Frederic-Chopin-Op10-Etudes-Sources/chopin-op10-1-piano.ly:405:11: error: bad grob property path
+\override 
+          Staff.displayHand = #'right
+
+Note: compilation failed and \version outdated, did you
+update input syntax with convert-ly?
+
+  https://lilypond.org/doc/v2.27/Documentation/usage/updating-files-with-convert_002dly
+
 Interpreting music...
 warning: the property 'hand' does not exist (perhaps a typing error)
 warning: the property 'hand' does not exist (perhaps a typing error)
-[8][16][24][32][40][48][56][64][72][80]
+[8][16][24][32][40][48]
+/home/adams/devstuff/repos/Chopin-Etudes/IMSLP763579-PMLP1969-Frederic-Chopin-Op10-Etudes-Sources/chopin-op10-1-piano.ly:99:3: warning: Bar number is 56; expected 57
+  
+  \barNumberCheck 57
+[56][64][72][80]
 Preprocessing graphical objects...
 Interpreting music...
 warning: the property 'hand' does not exist (perhaps a typing error)
@@ -20,10 +33,12 @@ Fitting music on 8 or 9 pages...
 Drawing systems...
 warning: compressing over-full page by 2.4 staff-spaces
 warning: page 3 has been compressed
-warning: compressing over-full page by 4.4 staff-spaces
+warning: compressing over-full page by 3.7 staff-spaces
+warning: page 6 has been compressed
+warning: compressing over-full page by 4.2 staff-spaces
 warning: page 7 has been compressed
-/home/adams/devstuff/repos/Chopin-Etudes/IMSLP763579-PMLP1969-Frederic-Chopin-Op10-Etudes-Sources/chopin-op10-1-piano.ly:109:5: warning: no viable initial configuration found: may not find good beam slope
+/home/adams/devstuff/repos/Chopin-Etudes/IMSLP763579-PMLP1969-Frederic-Chopin-Op10-Etudes-Sources/chopin-op10-1-piano.ly:111:5: warning: no viable initial configuration found: may not find good beam slope
     
     dis'->-5 b-3 \change Staff="lower" a b, |
 Converting to `chopin-op10-1.pdf'...
-Success: compilation successfully completed
+fatal error: failed files: "chopin-op10-1.ly"

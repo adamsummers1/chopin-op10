@@ -14,7 +14,7 @@ global = {
 rightHand = {
   \oneVoice
   \global
-  \set fingeringOrientations = #'(up)
+  \set Staff.fingeringOrientations = #'(up)
   \set Staff.hand = #'right  % staff, not voice
   \tempo "Presto" 2 = 88
   \stemNeutral
@@ -50,7 +50,7 @@ rightHand = {
   
   \barNumberCheck 9
   cis''16-2-( dis''-3 bis'-1 cis''-2  dis''-3 e''-4 cis''-1 dis''  e'' fis''-4 dis''-1 e''  fis'' gis''-4 e''-1 fis''-2 | % bar 9
-  gis''16-3 a''-4 gis''-2 cis'''-5-) fis''->-1-( gis''-3 fis''-2 cis'''-)  e''->-1-( fis''-3 e''-1 cis'''-)  dis''->-1-( e''-1 dis''-1 cis'''-) | % bar 10
+  gis''16-3 a''-4 gis''-2 cis'''-5-) fis''->-1-( gis''-3 fis''-2 cis'''-)  e''->-1-( fis''-3 e''-1 cis'''-)  dis''->-1-( e''-2 dis''-1 cis'''-) | % bar 10
   << { s16 gis''8 s16 s fis''8 s16 s dis''8 s16 s cis''8 s16 } 
   \\
   { cis''16->-1-( gis''-2 e'''-5 a''-3-)  bis'->-1-( fis''-2 dis'''-5 gis''-3-)
@@ -59,18 +59,18 @@ rightHand = {
   a'16-1-( cis''-2 a''-5 fis''-3  a''-1 cis''' a'''-5 fis'''  cis''' a''-1 fis'' cis'' a'-1 fis' d' a-1-) | % bar 12
   \voices  1,2
 <<
-{ gis'4^( fis' eis' fis')-> | % bar 13
-  gis'4^( fis' eis' fis') | % bar 14
-  dis''^( cis'' bis') cis''~( | % bar 15
-  <a' cis''>4 <gis' bis'> <e' gis' cis''>8) r8 }
+{ gis'4-5^( fis'-4 eis'-3 fis'-4-) | % bar 13
+  gis'4-5^( fis'-4 eis'-3 fis'-4-) | % bar 14
+  dis''-5^( cis''-4 bis'-3-) cis''-4-~ | % bar 15
+  <a' cis''>4-( <gis' bis'-5> <e' gis' cis''-4>8-.-) r8 }
 \\
 {
   <b d'>2. <a d'>4 | % bar 13
-  <b d'>2. cis'4 | % bar 14
+  <b d'>2. cis'4-2 | % bar 14
   <fis' a'>2. <e' gis'>4 | % bar 15
   dis'2 s4
  }
- >> <cis'' cis'''>4 | % bar 16
+ >> <cis'' cis'''>4-> | % bar 16
   
   \barNumberCheck 17
   fisis'16( gis' eis' fisis'  gis' ais' fisis' gis'  ais' b' gis' ais'  b' cis'' ais' b') |
@@ -237,26 +237,25 @@ leftHand = {
   \global
   \clef "bass"
   \set Voice.hand = #'left
-  \set fingeringOrientations = #'(down)
+  \set Staff.fingeringOrientations = #'(down)
   \partial 4 <gis, gis>4 |
   <cis, cis>8 r \clef "treble" <fis'-3 a'-1>-. r <e'-4 gis'-2>-. r <dis'-5 fis'-3>-. r | % bar 1
   <cis'-3 e'-1>8-. r <a-4 cis'-2 fis'-1>-. r \clef bass <gis-4 cis'-2 e'-1>-. r <fis-5 cis'-2 dis'-1>-. r | % bar 2
-  <cis gis e'>8-.-\arpeggio r <gis, fis bis>-.-\arpeggio r <cis e cis'>-. r <gis, gis>-. r | % bar 3
-  <cis, cis>8 <a, a>[ <gis,-4 gis> <fisis, fisis> <gis,-4 gis> <cis,-5 cis>] <dis,-5 dis-1>16-( cis-2 b,-1 ais, | % bar 4
+  <cis-5 gis-3 e'-1>8-.-\arpeggio r <gis, fis bis>-.-\arpeggio r <cis e cis'>-. r <gis, gis>-. r | % bar 3
+  <cis, cis>8 <a, a>[ <gis,-4 gis> <fisis, fisis> <gis,-4 gis> <cis,-5 cis>] <dis,-5 dis-1>16-( cis_2 b,_1 ais, | % bar 4
   gis,16-3 ais,-2 fisis,-4 gis,-3  ais, b,-1 gis,-4 ais,  b, cis-1 ais,-4 b,  cis dis-1 b,-4 cis-) | % bar 5
   dis16-2-( e-1 dis-3 gis-1  cis-4 dis-2 cis-3 gis-1  b,-4 cis-3 b,-2 gis-1 \stemDown ais,-4 b,-2 ais,-3 fisis-1-) \stemNeutral | % bar 6
   << { s16 e8 s16 s e8 s16 s e8 s16 s e8 s16 } \\ { gis,16-5-( e-2 b-1 dis-3-)  fisis,-5-( e-2 ais-1 dis-3-)  gis,-( e b dis-)  fisis,-( e ais dis-) } >> | % bar 7
-  <gis, gis>8-. cis'->-2-(-[ b-3-]-) e'->-2-(-[ dis'-3-]-) fis'->-2-(-[ e'-3-]-) <gis dis' fis'>-> |
+  <gis, gis>8-. cis'->-2-(-[ b-3-]-) e'->-2-(-[ dis'-3-]-) fis'->-2-(-[ e'-3-]-) <gis dis' fis'>-.-> |
   \barNumberCheck 9 
   <cis' e'>8 r \clef treble <fis'-3 a'-1>-. r <e' gis'>-. r <dis' fis'>-. r | % bar 9
   <cis'-3 e'-1>8-. r \clef bass <a-4 cis'-2 fis'-1>-. r <gis-4 cis'-2 e'-1>-. r <fis-5 cis'-2 dis'-1>-. r | % bar 10
-  <cis gis e'>8-.-\arpeggio r <gis, fis bis>-.-\arpeggio r <a, e cis'>-.-\arpeggio r <eis b d' eis'>4-( | % bar 11
-  <fis a cis' fis'>8-.-) <d d'>-. <cis cis'>-. <a, a>-. <fis, fis>-. <cis, cis>-. 
-    <d, d>4-> |
-  eis,16->( fis, disis, eis,  fis,-> gis, eis, fis,  gis,-> a, fis, gis,  a,-> b, a, b,)
-  eis,16( fis, disis, eis,  fis, gis, eis, fis,  gis, a, fis, gis,  a, b, a, b,)
-  bis,16( cis ais, bis,  cis dis bis, cis  dis e cis dis   e fis dis e |
-  fis16 gis e fis  gis a gis fis  e dis cis b,  a,-> gis, fis, e,) |
+  <cis-5 gis-3-1 e'>8-.-\arpeggio r <gis, fis bis>-.-\arpeggio r <a, e cis'>-.-\arpeggio r <eis b d' eis'>4->-( | % bar 11
+  <fis-5 a-4 cis' fis'>8-.-) <d d'>-. <cis-4 cis'>-. <a, a>-. <fis,-4 fis>-. <cis,-4 cis>-.  <d,-5 d>4-> | % bar 12
+  eis,16->-3-( fis,-2 disis,-4 eis,  fis,-> gis,-1 eis,-4 fis,  gis,-> a,-1 fis,-4 gis,  a,->-2 b,-1 a,-2 b,-1-) | % bar 13
+  eis,16-3-( fis,-2 disis,-4 eis,  fis, gis,-1 eis,-4 fis,  gis, a,-1 fis,-4 gis,  a,-2 b,-1 a,-4 b,-3-) | % bar 14
+  bis,16-2-( cis-1 aisis,-4 bis,-3  cis-2 dis-1 bis,-4 cis  dis e-1 cis-4 dis e fis-1 dis-4 e | % bar 15
+  fis16 gis-1 e-4 fis  gis-2 a-1 gis fis e-1 dis cis b,-1  a, gis, fis, e,-1-) | % bar 16
 
   \barNumberCheck 17
   dis,8-. r <b dis'>-. r <a cis'>-. r <gis b>-. r |
@@ -367,10 +366,10 @@ dynamics = {
   s8 s4.-\< s4. s16 s-\! | % bar 9
   s1 * 2 |
   s2.-\ff s8.-\f-\> s16-\! | % bar 12
-  s2.-\mf-\< s4-\! | % bar 13
-  s2.\< s4\! |
-  s4\cresc s2\< s4\! |
-  s2.\f s4\sf |
+  s2.-\< s4-\! | % bar 13
+  s2.-\< s4-\! | % bar 14
+  s4-\cresc s2-\< s4-\! |
+  s4 s2-\f s4-\sf |
   
   \barNumberCheck 17
   s1 * 3 |
@@ -440,7 +439,9 @@ dynamics = {
   \barNumberCheck 73
   s1 * 2 |
   s4 s8.\> s16\! s8.\> s16\! s8.\> s16\! |
-  \repeat unfold 3 { s8.\> s16\! s8.\> s16\! s8.\> s16\! s8.\> s16\! | }
+   s8.\> s16\! s8.\> s16\! s8.\> s16\! s8.\> s16\! | 
+   s8.\> s16\! s8.\> s16\! s8.\> s16\! s8.\> s16\! | 
+   s8.\> s16\! s8.\> s16\! s8.\> s16\! s8.\> s16\! | 
   s2 s\ff |
   s1 |
   
@@ -465,6 +466,17 @@ pedal = {
   s1-\sustainOff | % bar 5
   s1 |
   s4 s8.-\sustainOn s16-\sustainOff s4 s8.-\sustainOn s16-\sustainOff | % bar 7
+  s1 * 3 |
+  s4 s8-\sustainOn s4.-\sustainOff s8.-\sustainOn s16-\sustainOff | % bar 11
+  s1 |
+  s2. s8.-\sustainOn s16-\sustainOff | % bar 13
+  s2. s8.-\sustainOn s16-\sustainOff | % bar 14
+  s1 |
+  s2. s4-\sustainOn | % bar 17
+  s1-\sustainOff | % bar 18
+  s2. s4-\sustainOn | % bar 19
+  s1-\sustainOff | % bar 20
+
 }
 
 etude-four-header = \header {
