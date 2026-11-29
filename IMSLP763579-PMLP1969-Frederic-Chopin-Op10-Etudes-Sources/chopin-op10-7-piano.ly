@@ -15,7 +15,6 @@ adjustFingerB = \tweak Y-offset 4 \etc
 global = {
   \time 6/8
   \key c \major
-  %\accidentalStyle piano
 }
 
 rightHand = {

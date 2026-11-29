@@ -11,7 +11,6 @@ sempreLegato = \markup{\italic "sempre legato"}
 global = {
   \time 4/4
   \key a \minor
-  \accidentalStyle piano
 }
 
 rightHandUpper = {
@@ -36,12 +35,6 @@ rightHandUpper = {
   b'16-3 c''-4 b'-3 c''-4  b'-3 c''-4 b'-3 c''-4  b'-3 e''-5 dis''-4 d''-5  cis''-4 c''-5 b'-4 bes'-3 |
   a'16-4^\sempreLegato ais'-3 b'-4 c''-5  cis''-3 d''-4 dis''-3 e''-4  f''-5 fis''-3 g''-4 gis''-5  a''-4 ais''-3 b''-4 c'''-3 |
   cis'''16-3 d'''-4 dis'''-3 e'''-4  f'''-5 e'''-4 dis'''-3 d'''-4  cis'''-3 c'''-5 b''-4 bes''-3  a''-4 gis''-3 b''-5 a''-4 |
-  %a'16 ais' b' c''  cis'' d'' dis'' e''  f'' fis'' g'' gis''  a'' ais'' b'' c''' |
-  %cis'''16 d''' dis''' e'''  f''' e''' dis''' d'''  cis''' c''' b'' bes''  a'' gis'' b'' a'' |
-  %gis''16^\sempreLegato g'' fis'' f''  e'' dis'' f'' e''  dis'' d'' cis'' c''  b' c'' d'' c'' |
-  %b'16 c'' b' c''  b' c'' b' c''  b' e'' dis'' d''  cis'' c'' b' bes' |
-  %a'16 ais' b' c''  cis'' d'' dis'' e''  f'' fis'' g'' gis''  a'' ais'' b'' c''' |
-  %cis'''16 d''' dis''' e'''  f''' e''' dis''' d'''  cis''' c''' b'' bes''  a'' gis'' b'' a'' |
   bes''16-3 b''-4 c'''-5 cis'''-3  \ottava 1 d'''-4 dis'''-3 e'''-4 f'''-5  e'''-4 f'''-5 fis'''-3 g'''-5
     gis'''-3 a'''-4 ais'''-3 b'''-4 |
   a'''16-5 gis'''-4 g'''-5 fis'''-4  f'''-5 e'''-4 es'''-3 d'''-5  cis'''-4 c'''-5 b''-4 bes''-3
@@ -98,13 +91,6 @@ rightHandUpper = {
   a'16-4^\sempreLegato ais'-3 b'-4 c''-5  cis''-3 d''-4 dis''-3 e''-4  f''-5 fis''-3 g''-4 gis''-5  a''-4 ais''-3 b''-4 c'''-3 |
   \barNumberCheck 41
   cis'''16-3 d'''-4 dis'''-3 e'''-4  f'''-5 e'''-4 dis'''-3 d'''-4  cis'''-3 c'''-5 b''-4 bes''-3  a''-4 gis''-3 b''-5 a''-4 |
-  %a'16 ais' b' c''  cis'' d'' dis'' e''  f'' fis'' g'' gis''  a'' ais'' b'' c''' |
-  %cis'''16 d''' dis''' e'''  f''' e''' dis''' d'''  cis''' c''' b'' bes''  a'' gis'' b'' a'' |
-  %gis''16 g'' fis'' f''  e'' dis'' f'' e''  dis'' d'' cis'' c''  b' c'' d'' c'' |
-  %b'16 c'' b' c''  b' c'' b' c''  b' e'' dis'' d''  cis'' c'' b' bes' |
-  %a'16 ais' b' c''  cis'' d'' dis'' e''  f'' fis'' g'' gis''  a'' ais'' b'' c''' |
-  
-  %cis'''16 d''' dis''' e'''  f''' e''' dis''' d'''  cis''' c''' b'' bes''  a'' gis'' b'' a'' |
   bes''16-3 b''-4 c'''-5 cis'''-3  \ottava 1 d'''-4 dis'''-3 e'''-4 f'''-5  e'''-4 f'''-5 fis'''-3 g'''-5
     gis'''-3 a'''-4 ais'''-3 b'''-4 |
   a'''16-5 gis'''-4 g'''-5 fis'''-4  f'''-5 e'''-4 es'''-3 d'''-5  \ottava 0 cis'''-4 c'''-5 b''-4 bes''-3
@@ -381,15 +367,8 @@ etude-two-music = {
   >>
 }
 
-#(define (moment->whole-notes m)
-   (/ (ly:moment-main-numerator m)
-      (ly:moment-main-denominator m)))
 
-barcount = #(moment->whole-notes ((ly:music-property etude-two-music 'length-callback) etude-two-music))
-
-myPartial = #(find-leading-partial etude-two-music )
-#(format #t "partial is ~a \n" myPartial)
-clickTrack = #(make-click-track '( 4 . 4) barcount)
+clickTrack = #(make-click-track '( 4 . 4) (moment->whole-notes ((ly:music-property etude-two-music 'length-callback) etude-two-music)))
 
 etude-two-midi =
     << 

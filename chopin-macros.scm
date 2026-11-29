@@ -25,11 +25,7 @@
             ((music-is-of-type? p-music 'note-event)
 ;    (format #t "note test fired! inchord? ~a\n" p-in-chord)
                 (let* (
-                        (current-result (list (make-music 'NoteEvent
-                                                'pitch (ly:music-property  p-music 'pitch)
-                                                'duration (ly:make-duration 4)
-                                                'articulations  (ly:music-property p-music 'articulations '())
-                                                                                                )))
+                        (current-result (list (make-music 'NoteEvent 'pitch (ly:music-property  p-music 'pitch) 'duration (ly:make-duration 4))))
                         (child-result (structure-10-2-rhythm (cdr p-music-list) p-in-chord)))
                     (if (not p-in-chord)
                         (append current-result skip-item child-result)
@@ -38,5 +34,7 @@
             )
            )))
 
-; (define-music-function (p-music) (ly:music?) (make-music 'SequentialMusic 'elements (structure-10-2-rhythm  (list p-music) #f)))
+(define raconv (define-music-function (p-music) (ly:music?)
+    (make-music 'SequentialMusic 'elements (structure-10-2-rhythm  (list p-music) #f)))
+)
 

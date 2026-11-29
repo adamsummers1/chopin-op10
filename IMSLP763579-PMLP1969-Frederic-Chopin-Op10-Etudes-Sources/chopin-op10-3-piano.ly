@@ -27,7 +27,6 @@ ritenTen = \markup \column { "riten." \italic "ten" }
 global = {
   \time 2/4
   \key e \major
-  \accidentalStyle piano
 }
 
 rightHandUpper = {

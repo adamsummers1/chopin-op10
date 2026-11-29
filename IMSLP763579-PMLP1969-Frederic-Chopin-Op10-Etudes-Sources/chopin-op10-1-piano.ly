@@ -1,17 +1,12 @@
-\version "2.27.4"
+\version "2.27.5"
 \language "nederlands"
 \include "dev-tools.ly"
 #(load-from-path "laban-processing.scm")
 #(load-from-path "click-track-tools.scm")
 
-legatoMark = {
-  \mark \markup \small \italic "legato"
-}
-
 global = {
   \time 4/4
   \key c \major
-  \accidentalStyle piano
 }
 
 rightHand = {
@@ -20,7 +15,6 @@ rightHand = {
   \clef treble
   \global
   \tempo "Allegro" 4 = 176
-  
   \change Staff="lower" \stemUp r16 c-1 g-2 c'-4 \change Staff="upper" \stemNeutral e'->-5 c'-1 g'-2 c''-4  e''->-5 c''-1 g''-2 c'''-4  \ottava 1 e'''->-5 c'''-1 g'''-2 c''''-4 | % bar 2
   e''''16->-5 c''''-4 g'''-2 c'''-1  \ottava 0 e'''->-5 c'''-4 g''-2 c''-1  e''->-5 c''-4 g'-2 c'-1  e'->-5 c'-4 \change Staff="lower" g-2 c-1 | % bar 2
   \caesura \stemUp r16 c-1 a-2 c'-3  \change Staff="upper" \stemNeutral f'-5 c'-1 a'-2 c''-3  f''-5 c''-1 a''-2 c'''-3 \ottava 1 f'''-5 c'''-1 a'''-2 c''''-3 | % bar 3
@@ -75,67 +69,41 @@ rightHand = {
   \change Staff="lower" \stemUp r16 b,-1 e-2 gis-3  \change Staff="upper" \stemNeutral e'-5 b-1 e'-2 gis'-3 e''-5 b'-1 e''-2 gis''-3  \ottava 1 e'''-5 b''-1 e'''-2 gis'''-3 |  % bar 48
   e''''-5 gis'''-3 e'''-2 b''-1  \ottava 0 e'''-5 gis''-3 e''-2 b'-1  e''-5 gis'-3 e'-2 b-1  f'->-5 b-3 \change Staff="lower" g-2 d-1 | % bsr 49
   \barNumberCheck 49
-  %\stemUp r16 c-1 g-2 c'-4  \change Staff="upper" \stemNeutral e'-5 c' g' c''  e'' c'' g'' c''' \ottava 1 e''' c''' g''' c'''' |
-  %e''''16 c'''' g''' c'''  \ottava 0 e''' c''' g'' c''  e'' c'' g' c'  e' c' \change Staff="lower" g c |
-  %\stemUp r16 c a c'  \change Staff="upper" \stemNeutral f' c' a' c''  f'' c'' a'' c''' \ottava 1 f''' c''' a''' c'''' |
-%  e''''16 c'''' a''' c'''  \ottava 0 e''' c''' a'' c''  e'' c'' a' c'  d'-> c' \change Staff="lower" a c |
-%  \stemUp r16 b, g b  \change Staff="upper" \stemNeutral d' b g' b'  d'' b' g'' b''  \ottava 1 d''' b'' g''' a''' |
-  \change Staff="lower" \stemUp r16 \caesura c-1 g-2 c'-4 \change Staff="upper" \stemNeutral e'->-5 c'-1 g'-2 c''-4  e''->-5 c''-1 g''-2 c'''-4  \ottava 1 e'''->-5 c'''-1 g'''-2 c''''-4 | % bar 1
-  e''''16->-5 c''''-4 g'''-2 c'''-1  \ottava 0 e'''->-5 c'''-4 g''-2 c''-1  e''->-5 c''-4 g'-2 c'-1  e'->-5 c'-4 \change Staff="lower" g-2 c-1 | % bar 2
-  \caesura \stemUp r16 c-1 a-2 c'-3  \change Staff="upper" \stemNeutral f'-5 c'-1 a'-2 c''-3  f''-5 c''-1 a''-2 c'''-3 \ottava 1 f'''-5 c'''-1 a'''-2 c''''-3 | % bar 3
-  e''''16-5 c''''-4 a'''-2 c'''-1  \ottava 0 e'''-5 c'''-4 a''-2 c''-1  e''-5 c''-4 a'-2 c'-1  e'-5 c'-4 \change Staff="lower" a-2 c-1 | % bar 4
-  \caesura \stemUp r16 b,-1 g-2 b-4 \change Staff="upper" \stemNeutral d'-5 b-1 g'-2 b'-4  d''-5 b'-1 g''-2 b''-4 \ottava 1 d'''-5 b''-1 g'''-2 a'''-4 | % bar 5
+  \change Staff="lower" \stemUp r16 \caesura c-1 g-2 c'-4 \change Staff="upper" \stemNeutral e'->-5 c'-1 g'-2 c''-4  e''->-5 c''-1 g''-2 c'''-4  \ottava 1 e'''->-5 c'''-1 g'''-2 c''''-4 | % bar 49
+  e''''16->-5 c''''-4 g'''-2 c'''-1  \ottava 0 e'''->-5 c'''-4 g''-2 c''-1  e''->-5 c''-4 g'-2 c'-1  e'->-5 c'-4 \change Staff="lower" g-2 c-1 | % bar 50
+  \caesura \stemUp r16 c-1 a-2 c'-3  \change Staff="upper" \stemNeutral f'-5 c'-1 a'-2 c''-3  f''-5 c''-1 a''-2 c'''-3 \ottava 1 f'''-5 c'''-1 a'''-2 c''''-3 | % bar 51
+  e''''16-5 c''''-4 a'''-2 c'''-1  \ottava 0 e'''-5 c'''-4 a''-2 c''-1  e''-5 c''-4 a'-2 c'-1  e'-5 c'-4 \change Staff="lower" a-2 c-1 | % bar 52
+  \caesura \stemUp r16 b,-1 g-2 b-4 \change Staff="upper" \stemNeutral d'-5 b-1 g'-2 b'-4  d''-5 b'-1 g''-2 b''-4 \ottava 1 d'''-5 b''-1 g'''-2 a'''-4 | % bar 53
 
-  %d''''16 a''' fis''' c'''  \ottava 0 d''' a'' fis'' c''  d'' a' fis' c'  \change Staff="lower" \stemUp d' a fis c |
-  %r16 c f as  \change Staff="upper" \stemNeutral d' c' f' as'  d'' c'' f'' as''  \ottava 1 d''' c''' f''' as''' |
-  
-  %\barNumberCheck 57
-  %r16 c g c'  \change Staff="upper" \stemNeutral e' c' g' c''  e'' c'' g'' c'''  \ottava 1 e''' c''' g''' c'''' |
-  %e''''16 c'''' g''' c'''  \ottava 0 e''' c''' g'' c''  e'' c'' g' c'  e' c' \change Staff="lower" g c |
-  %J\stemUp r16 c-1 f-2 c'-4  \change Staff="upper" \stemNeutral f'-5 c'-1 f' c''  f'' c'' f'' c''' \ottava 1 f''' c''' f''' c'''' |
-
-  d''''16-5 a'''-3 fis'''-2 c'''-1  \ottava 0 d'''-5 a''-3 fis''-2 c''-1  d''-5 a'-3 fis'-2 c'-1 \change Staff="lower" \stemUp d'-5 a-3 fis-2 c-1 | % bar 6
-  \caesura r16 c-1 f-2 as-3  \change Staff="upper" \stemNeutral d'-5 c'-1 f'-2 as'-3  d''-5 c''-1 f''-2 as''-3  \ottava 1 d'''-5 c'''-1 f'''-2 as'''-3 | % bar 7
-  \barNumberCheck 57
-  d''''16-5 g'''-3 f'''-2 b''-1  \ottava 0 d'''-5 g''-3 f''-2 b'-1  d''-5 g'-3 f'-2 b-1  \change Staff="lower" \stemUp dis'^> g-5 f-3 b,-2 |  % bar 8
-  \caesura r16 c-1 g-2 c'-4  \change Staff="upper" \stemNeutral e'-5 c'-1 g'-2 c''-4  e''-5 c''-1 g''-2 c'''-4  \ottava 1 e'''-5 c'''-1 g'''-2 c''''-4 | % bar 9
-  e''''16-5 c''''-4 g'''-2 c'''-1  \ottava 0 e'''-5 c'''-4 g''-2 c''-1  e''-5 c''-4 g'-2 c'-1  e'-5 c'-4 \change Staff="lower" g-2 c-1 | % bar 10
-  \caesura \stemUp r16 c-1 f-2 c'-4  \change Staff="upper" \stemNeutral f'-5 c'-1 f'-2 c''-4  f''-5 c''-1 f''-2 c'''-4 \ottava 1 f'''-5 c'''-1 f'''-2 c''''-4 | % bar 11
-
+  d''''16-5 a'''-3 fis'''-2 c'''-1  \ottava 0 d'''-5 a''-3 fis''-2 c''-1  d''-5 a'-3 fis'-2 c'-1 \change Staff="lower" \stemUp d'-5 a-3 fis-2 c-1 | % bar 54
+  \caesura r16 c-1 f-2 as-3  \change Staff="upper" \stemNeutral d'-5 c'-1 f'-2 as'-3  d''-5 c''-1 f''-2 as''-3  \ottava 1 d'''-5 c'''-1 f'''-2 as'''-3 | % bar 55
+  \barNumberCheck 56
+  d''''16-5 g'''-3 f'''-2 b''-1  \ottava 0 d'''-5 g''-3 f''-2 b'-1  d''-5 g'-3 f'-2 b-1  \change Staff="lower" \stemUp dis'^> g-5 f-3 b,-2 |  % bar 56
+  \caesura r16 c-1 g-2 c'-4  \change Staff="upper" \stemNeutral e'-5 c'-1 g'-2 c''-4  e''-5 c''-1 g''-2 c'''-4  \ottava 1 e'''-5 c'''-1 g'''-2 c''''-4 | % bar  57
+  e''''16-5 c''''-4 g'''-2 c'''-1  \ottava 0 e'''-5 c'''-4 g''-2 c''-1  e''-5 c''-4 g'-2 c'-1  e'-5 c'-4 \change Staff="lower" g-2 c-1 | % bar 58
+  \caesura \stemUp r16 c-1 f-2 c'-4  \change Staff="upper" \stemNeutral f'-5 c'-1 f'-2 c''-4  f''-5 c''-1 f''-2 c'''-4 \ottava 1 f'''-5 c'''-1 f'''-2 c''''-4 | % bar 59
   e''''16-5 c''''-4 fis'''-2 c'''-1  \ottava 0 e'''-5 c'''-4 fis''-2 c''-1  es''-5 c''-4 fis'-2 c'-1  es'-5 c'-4 \change Staff="lower" fis-2 c-1 | % bar 60
   \stemUp r16 \caesura c-1 g-2 c'-4  \change Staff="upper" \stemNeutral d'-5 c'-1 g'-2 c''-4  d''-5 c''-1 g''-2 c'''-4 \ottava 1 d'''-5 c'''-1 g'''-2 c''''-5 | % bar 61
   d''''16-5 b'''-4 g'''-2 b''-1  \ottava 0 d'''-5 b''-4 g''-2 b'-1  d''-5 b'-5 g'-3 b-1  d'-5 b-4 \change Staff="lower" g-2 b,-1 | % bar 62
-  \stemUp r16 c-1 a-2 c'-4  \change Staff="upper" \stemNeutral d'-5 c'-1 a' c''  d'' c'' a'' c'''
-    \ottava 1 d''' c''' a''' c'''' |
-  es''''16-5 c''''-4 a'''-2 c'''-1  \ottava 0 es'''-5 c'''-4 a'' c''  dis''->-5 b'-3 a'-2 b-1
-    dis'->-5 b-3 \change Staff="lower" a-2 b,-1 |
-    
+  \stemUp r16 \caesura  c-1 a-2 c'-4  \change Staff="upper" \stemNeutral d'-5 c'-1 a'-2 c''-4  d''-5 c''-1 a''-2 c'''-4 \ottava 1 d'''-5 c'''-1 a'''-2 c''''-4 | % bar 63
+  es''''16-5 c''''-4 a'''-2 c'''-1  \ottava 0 es'''-5 c'''-4 a''-2 c''-1  dis''->-5 b'-3 a'-2 b-1 dis'->-5 b-3 \change Staff="lower" a-2 b,-1 | % bar 64
   \barNumberCheck 65
-  \stemUp r16 \caesura b,-1 gis-2 b-3  \change Staff="upper" \stemNeutral e'-5 b-1 gis'-2 b'-3  
-    e''-5 b' gis'' b''  \ottava 1 e''' b'' gis''' b''' |
-  e''''16-5 b'''-3 gis'''-2 b''-1  \ottava 0 e''' b'' gis'' b'  e'' b' gis' b  e' b \change Staff="lower" gis b, |
-  \stemUp r16 d-1 a-2 c'-4  \change Staff="upper" \stemNeutral f'-5 d' a' c''  f'' d'' a'' c'''
-    \ottava 1 f''' d''' a''' c'''' |
-  f''''16-5 b'''-3 g'''-2 d'''-1  \ottava 0 f''' b'' g'' d''  f'' b' g' d'  f' b \change Staff="lower" g d |
-  \stemUp r16 c-1 g-2 c'-4  \change Staff="upper" \stemNeutral e'-5 c'-1 g' c'' 
-    e'' c''-1 bes''-2 c'''-3  g'''-5 c''' bes'' g'' |
-  fis'''16 c''' a'' es''  fis'' c'' a' es'  f'' b' gis' d'  f' b \change Staff="lower" gis d |
-  \stemUp r16 c-1 g-2 c'-4  \change Staff="upper" \stemNeutral e'-5 c' g' c''  e'' c'' g'' c'''  
-    e''' c''' g'' c'' |
-  es'''16-5 a''-3 fis''-2 c''-1  es''-5 a' fis' c'  d'' as' f' b
-    \change Staff="lower" \stemUp d' as f b, |
-  
+  \stemUp r16 \caesura b,-1 gis-2 b-3  \change Staff="upper" \stemNeutral e'-5 b-1 gis'-2 b'-3  e''-5 b'-1 gis''-2 b''-3  \ottava 1 e'''-5 b''-1 gis'''-2 b'''-3 | % bar 65
+  e''''16-5 b'''-3 gis'''-2 b''-1  \ottava 0 e'''-5 b''-3 gis''-2 b'-1  e''-5 b'-3 gis'-2 b -1 e'-5 b-3 \change Staff="lower" gis-2 b,-1 | % bar 66
+  \stemUp r16 \caesura d-1 a-2 c'-4  \change Staff="upper" \stemNeutral f'-5 d'-1 a'-2 c''-4  f''-5 d''-1 a''-2 c'''-4 \ottava 1 f'''-5 d'''-1 a'''-2 c''''-4 | % bar 67
+  f''''16-5 b'''-3 g'''-2 d'''-1  \ottava 0 f'''-5 b''-3 g''-2 d''-1  f''-5 b'-3 g'-2 d'-1  f'-5 b-3 \change Staff="lower" g-2 d-1 | % bar 68
+  \stemUp r16 \caesura c-1 g-2 c'-4  \change Staff="upper" \stemNeutral e'-5 c'-1 g'-2 c''-4 e''-5 c''-1 bes''-2 c'''-3  g'''-5 c'''-3 bes''-2 e''-1 | % bar 69
+  fis'''16-5 c'''-3 a''-2 es''-1  fis''-5 c''-3 a'-2 es'-1  f''-5 b'-3 gis'-2 d'-1  f'-5 b-3 \change Staff="lower" gis-2 d-1 | % bar 70
+  \stemUp r16 \caesura c-1 g-2 c'-4  \change Staff="upper" \stemNeutral e'-5 c'-1 g'-2 c''-4  e''-5 c''-1 g''-2 c'''-4  e'''-5 c'''-4 g''-2 c''-1 | % bar 71
+  es'''16-5 a''-3 fis''-2 c''-1  es''-5 a'-3 fis'-2 c'-1  d''-5 as'-3 f'-2 b-1
+    \change Staff="lower" \stemUp d'-5 as-3 f-2 b,-1 | % bar 72
   \barNumberCheck 73
-  r16 bes,-1 e-2 g-3  \change Staff="upper" \stemNeutral des'-5 bes-1 e' g'  des'' bes' e'' g''
-    \ottava 1 des''' bes'' e''' g''' |
-  des''''16-5 fis'''-3 es'''-2 a''-1  \ottava 0 des''' fis'' es'' a'  des'' fis' es' a
-    c'' fis' es' a |
-  r16 as-1 d'-2 f'-3  c''-1 as' d'' f''  c''' as'' d''' f'''  \ottava 1 c'''' f''' d''' as'' |
-  b'''16-5 f'''-3 d'''-2 g''-1  \ottava 0 b''-5 f'' d'' g'  b' f' d' g
-    \change Staff="lower" \stemUp b f d g, |
-  \stemUp r16 g, e g  \change Staff="upper" \stemNeutral c' g e' g'  c'' g' e'' g'' 
-    \ottava 1 c''' g'' e''' g''' |
-  c''''16 g''' e''' g''  \ottava 0 c''' g'' e'' g'  c'' g' e' g  \change Staff="lower" \stemUp c' g e g, |
+  r16 \caesura bes,-1 e-2 g-3  \change Staff="upper" \stemNeutral des'-5 bes-1 e'-2 g'-3  des''-5 bes'-1 e''-2 g''-3 \ottava 1 des'''-5 bes''-1 e'''-2 g'''-3 | % bar 73
+  des''''16-5 fis'''-3 es'''-2 a''-1  \ottava 0 des'''-5 fis''-3 es''-2 a'-1  des''-5 fis'-3 es'-2 a-1 c''-5 fis'-3 es'-2 a-1 | % bar 74
+  r16 \caesura as-1 d'-2 f'-3  c''-5 as'-1 d''-2 f''-3  c'''-5 as''-1 d'''-2 f'''-3  \ottava 1 c''''-5 f'''-3 d'''-2 as''-1 | % bar 75
+  b'''16-5 f'''-3 d'''-2 g''-1  \ottava 0 b''-5 f''-3 d''-2 g'-1  b'-5 f'-3 d'-2 g-1 \change Staff="lower" \stemUp b-5 f-3 d-2 g,-1 | % bar 76
+  \stemUp r16 \caesura g,-1 e-2 g-3  \change Staff="upper" \stemNeutral c'-5 g-1 e'-2 g'-3  c''-5 g'-1 e''-2 g''-3 \ottava 1 c'''-5 g''-1 e'''-2 g'''-3 | % bar 77
+  c''''16-5 g'''-3 e'''-2 g''-1  \ottava 0 c'''-5 g''-3 e''-2 g'-1  c''-5 g'-3 e'-2 g-1  \change Staff="lower" \stemUp c'-5 g-3 e-2 g,-1 |
   \change Staff="upper" R1\fermata |
   \bar "|."
 }
@@ -146,7 +114,6 @@ leftHand = {
   \set Voice.hand = #'left
   \clef bass
   \global
-  
   <c, c>1~ |
   q1 |
   <f,, f,>1 |
@@ -155,7 +122,6 @@ leftHand = {
   <d,, d,>1 |
   <g,, g,>1~ |
   q1 |
-  
   \barNumberCheck 9
   <c, c>1~ |
   q1 |
@@ -165,7 +131,6 @@ leftHand = {
   q1 |
   <c, c>1~ |
   q1 |
-  
   \barNumberCheck 17
   <a,, a,>1 |
   <b,, b,>2 <a,, a,> |
@@ -175,7 +140,6 @@ leftHand = {
   q1 |
   <e,, e,>1~ |
   q1 |
-  
   \barNumberCheck 25
   <a,, a,>1 |
   <d, d>1 |
@@ -185,7 +149,6 @@ leftHand = {
   <ges,, ges,>1 |
   <f,, f,>1 |
   <ces, ces>1 |
-  
   \barNumberCheck 33
   bes,,1~ |
   <bes,, bes,>1 |
@@ -195,7 +158,6 @@ leftHand = {
   <g,, g,>1 |
   c,1 |
   <f,, f,>1 |
-  
   \barNumberCheck 41
   b,,1 |
   <e,, e,>2 <a,, a,> |
@@ -205,8 +167,7 @@ leftHand = {
    <b,, b,>2.  b,,4 |
    <e,, e,>1~ |
   q2. <d,, d,>4 |
-  
-  \barNumberCheck 49
+    \barNumberCheck 49
   <c,, c,>1~ |
   <c, c>1 |
   <f,, f,>1 |
@@ -215,7 +176,6 @@ leftHand = {
   <d,, d,>1 |
   <g,, g,>1~ |
   q1 |
-  
   \barNumberCheck 57
   <c, c>1~ |
   q1 |
@@ -225,7 +185,6 @@ leftHand = {
   q1 |
   <fis,, fis,>1 |
   <f,, f,>1 |
-  
   \barNumberCheck 65
   <e,, e,>1~ |
   <e, e>1 |
@@ -235,7 +194,6 @@ leftHand = {
   <c, c>1 |
   c,1 |
   <g,, g,>1 |
-  
   \barNumberCheck 73
   <g,, g,>1~ |
   q1 |
@@ -248,26 +206,20 @@ leftHand = {
 
 dynamics = {
   \override DynamicTextSpanner.style = #'none
-  
   s1\f |
   s1 * 7 |
-  
   \barNumberCheck 9
   s1 * 8
-  
   \barNumberCheck 17
   s1 * 8
-  
   \barNumberCheck 25
   s1 * 8
-  
   \barNumberCheck 33
   s2 s\cresc |
   s1 |
   s1\f |
   s4 s2.\dim |
   s1 * 4 |
-  
   \barNumberCheck 41
   s1 |
   s2 s\cresc |
@@ -275,20 +227,16 @@ dynamics = {
   s1\f |
   s1 * 2 |
   s4 s8\dim s\> s8. s16\! s4 |
-  
   \barNumberCheck 49
   s1 * 8
-  
   \barNumberCheck 57
   s1 * 8
-  
   \barNumberCheck 65
   s1 * 4
   s2 s4\cresc s8.\> s16\! |
   s8.\> s16\! s8.\> s16\! s8.\> s16\! s4 |
   s4 s2\< s8. s16\! |
   s4\> s8. s16\! s2 |
-  
   \barNumberCheck 73
   s4 s8 s\< s4 s8. s16\! |
   s4 s\> s8. s16\! s4|
@@ -303,12 +251,10 @@ pedal = {
   s1\sustainOn |
   s2 s4. s16 s\sustainOff |
   \repeat unfold 6 { s2\sustainOn s4. s16 s\sustainOff | }
-  
   \barNumberCheck 9
   s1\sustainOn |
   s2 s4. s16 s\sustainOff |
   \repeat unfold 6 { s2\sustainOn s4. s16 s\sustainOff | }
-  
   \barNumberCheck 17
   \repeat unfold 8 { s2\sustainOn s4. s16 s\sustainOff | }
   
@@ -386,7 +332,6 @@ labanRight = #(build-laban-hand 'right (list 5 4 3 2 1) (list rightHand))
 
 labRh = 
   \new Staff = "lab_rh"  \with {
-%      %instrumentName = "lab_RH"
       fontSize = #-2
       \override StaffSymbol.staff-space = #(magstep -2)
       \override Stem.stencil = ##f
@@ -397,12 +342,9 @@ labRh =
       \override Dots.stencil = ##f
       \override TupletBracket.stencil = ##f
       \override TupletNumber.stencil = ##f
-%      % This staff will NOT appear in MIDI
-%      %\consists "Staff_performer"
       \remove "Staff_performer"
       \consists #(make-performer)
       \autoBeamOff
-\override Staff.displayHand = #'right
     }
 << {\global\slurUp #(first labanRight) } \\
 {\override NoteHead.color = cyan \override Slur.color = cyan \global\slurUp #(second labanRight) } \\
@@ -422,13 +364,11 @@ etude-one-music = {
 }
 
 
-%#(define (moment->whole-notes m) (/ (ly:moment-main-numerator m) (ly:moment-main-denominator m)))
 
 barcount = #(moment->whole-notes ((ly:music-property etude-one-music 'length-callback) etude-one-music))
 
 clickTrack = #(make-click-track '( 4 . 4) barcount)
 
-%\displayLilyMusic \clickTrack
 etude-one-midi = 
       << 
         \new Staff = "upper" << \rightHand \dynamics >>

@@ -35,7 +35,7 @@
         },
         {
             "type": "text",
-            "text": "LilyPond 2.27.4               ",
+            "text": "LilyPond 2.27.5               ",
             "time": 0,
             "ticks_absolute": 0
         },
@@ -27270,7 +27270,7 @@
             "type": "note_on",
             "time": 96,
             "channel": 2,
-            "note": 79,
+            "note": 76,
             "velocity": 88,
             "ticks_absolute": 105888
         },
@@ -27316,7 +27316,7 @@
             "type": "note_off",
             "time": 0,
             "channel": 2,
-            "note": 79,
+            "note": 76,
             "velocity": 0,
             "ticks_absolute": 105984
         },

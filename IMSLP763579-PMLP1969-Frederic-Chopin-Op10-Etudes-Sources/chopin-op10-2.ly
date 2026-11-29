@@ -1,4 +1,4 @@
-\version "2.27.2"
+\version "2.27.5"
 
 ekmFont = "Mezza#"
 \include "esmufl.ily"
@@ -19,6 +19,7 @@ ekmFont = "Mezza#"
   >>
 
     \layout {
+      \accidentalStyle Score.default
       \context {
         \Voice
         \consists "Horizontal_bracket_engraver"

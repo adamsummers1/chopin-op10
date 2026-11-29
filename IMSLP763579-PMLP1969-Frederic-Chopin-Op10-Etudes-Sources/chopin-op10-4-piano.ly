@@ -8,7 +8,6 @@
 global = {
   \time 4/4
   \key cis \minor
-  \accidentalStyle piano
 }
 
 rightHand = {
@@ -50,7 +49,7 @@ rightHand = {
   
   \barNumberCheck 9
   cis''16-2-( dis''-3 bis'-1 cis''-2  dis''-3 e''-4 cis''-1 dis''  e'' fis''-4 dis''-1 e''  fis'' gis''-4 e''-1 fis''-2 | % bar 9
-  gis''16-3 a''-4 gis''-2 cis'''-5-) fis''->-1-( gis''-3 fis''-2 cis'''-)  e''->-1-( fis''-3 e''-1 cis'''-)  dis''->-1-( e''-2 dis''-1 cis'''-) | % bar 10
+  gis''16-3 a''-4 gis''-2 cis'''-5-) fis''->-1-( gis''-3 fis''-2 cis'''-5-)  e''->-1-( fis''-3 e''-2 cis'''-5-)  dis''->-1-( e''-2 dis''-1 cis'''-5-) | % bar 10
   << { s16 gis''8 s16 s fis''8 s16 s dis''8 s16 s cis''8 s16 } 
   \\
   { cis''16->-1-( gis''-2 e'''-5 a''-3-)  bis'->-1-( fis''-2 dis'''-5 gis''-3-)
@@ -70,54 +69,51 @@ rightHand = {
   <fis' a'>2. <e' gis'>4 | % bar 15
   dis'2 s4
  }
- >> <cis'' cis'''>4-> | % bar 16
+ >> <cis'' cis'''>4->-( | % bar 16
   
   \barNumberCheck 17
-  fisis'16( gis' eis' fisis'  gis' ais' fisis' gis'  ais' b' gis' ais'  b' cis'' ais' b') |
-  cis''16( dis'' cis'' ais'')  b'( cis'' b' gis'')  ais'( b' ais' fisis'')  gis'( ais' gis' gis'') |
-  <e' ais' cis''>8-. r <dis' gis' b'>-. r <cis' fisis' ais'>-. r <b dis' gis'>-. r |
-  <ais e' fisis'>8-. r <b dis' gis'>-. r <cis' dis' ais'>-. r <es'' es'''>4 |
+  fisis'16-2-) gis'-4-( eis'-1 fisis'-2  gis'-3 ais'-4 fisis'-1 gis'-2  ais'-3 b'-4 gis'-1 ais'  b' cis''-4 ais'-1 b'-2-) | % bar 17
+  cis''16-3-( dis''-4 cis''-2 ais''-5-)  b'->-1-( cis''-3 b'-2 gis''-5-)  ais'->-1-( b'-3 ais'-2 fisis''-5-)  gis'->-1-( ais'-2 gis'-1 gis''-5-) | % bar 18
+  <e'-1 ais'-3 cis''-4>8-. r <dis'-2 gis'-4 b'-5>-. r <cis'-1 fisis'-3 ais'-5>-. r <b-1 dis'-2 gis'-4>-. r |% bar 19
+  <ais-1 e'-3 fisis'-5>8-. r <b-1 dis'-2 gis'-4>-. r <cis'-1 dis'-2 ais'-5>-. r <es'' es'''>4-( | % bar 20
   \key f \minor
-  a'16( bes' gis' a'  bes' c'' a' bes'  c'' des'' bes' c''  des'' es'' c'' des'') |
-  es''16( f'' es'' c''')  des''( es'' des'' bes'')  c''( des'' c'' a'')  bes'( c'' bes' bes'') |
-  <ges' c'' es''>8-. r <f' bes' des''>-. r <es' a' c''>-. r <des' f' bes'>-. r |
-  <ces' f' as'>8-. r <bes es' ges'>-. r <bes des' f'>-. r <bes c' e'>-. r |
+  a'16-3-) bes'-4-( gis'-1 a'-2  bes'-3 c''-4 a'-1 bes'  c'' des''-4 bes'-1 c''  des'' es''-4 c''-1 des''-2-) | % bar 21
+  es''16-3-( f''-4 es''-2 c'''-5-)  des''->-3-( es''-4 des''-2 bes''-5-)  c''->-3-( des''-4 c''-2 a''-5-)  bes'->-1-( c''-2 bes'-1 bes''-5-) | % bar 22
+  <ges'-1 c''-2 es''-4>8-. r <f'-1 bes'-3 des''-5>-. r <es' a' c''-5>-. r <des' f' bes'>-. r |
+  <ces' f' as'-5>8-. r <bes es' ges'-4>-. r <bes-2 des'-3 f'-5>-. r <bes c' e'-5>-. r | % bar 24
   
   \barNumberCheck 25
   \voices 1,2
   <<
     {
-  f'16( ges' e' f'  ges' as' f' ges'  g' as' fis' g') <as' as''>^^ bes' g' as'^~ |
-  as'16( bes' g' as'  a' bes' gis' a'  ais' b' gisis' ais') <b' b''>-^ c'' ais' b'~ |
+  f'16-3-( ges'-4 e'-2 f'-3  ges'-4 as'-5 f'-2 ges'-3  g'-4 as'-5 fis'-2 g'-3-) <as'-1 as''-5>^! bes'-4 g'-2 as'-3^~ | % bar 25
+  as'16-( bes' g'-2 as'-3  a'-4 bes'-5 gis'-2 a'  ais' b'-5 gisis'-2 ais'-3-) <b'-1 b''-5>-! c'' ais' b'~ |
   \key cis \minor
-      b'16( c'' ais' b'  c''-> des'' b' c''  cis''-> d'' bis' cis''  d''-> es'' cis'' d'' | % bar 27
-      dis''16-> e'' cisis'' dis''  e''-> f'' dis'' e''  f''-> ges'' e'' f''  fis''-> g'' fis'' e'') | % bar 28
-      dis''16->( e'' cisis'' dis''  e''-> fis'' dis'' e''  a''-> b'' gis'' a''  d''-> e'' cis'' d'') | % bar 29
-      g''16->( a'' fis'' g''  c''-> d'' b' c''  fis''-> g'' eis'' fis''  b'-> c'' ais' b') | % bar 30
+      b'16-( c''-5 ais'-2 b'-3  c''-4-> des''-5 b'-2 c''-3  cis''-4-> d''-5 bis'-2 cis''-3  d''-4-> es''-5 cis''-2 d''-3 | % bar 27
+      dis''16-4-> e''-5 cisis''-2 dis''-3  e''-4-> f''-5 dis''-2 e''-3  f''-4-> ges''-5 e''-2 f''-3  fis''-4-> g''-5 fis''-2 e''-3-) | % bar 28
+      dis''16-2->( e''-3 cisis''-1 dis''  e''-3-> fis''-4 dis'' e''-1  a''-4-> b'' gis'' a''  d''-3-> e'' cis'' d'') | % bar 29
+      g''16-4->( a'' fis'' g''  c''-3-> d'' b' c''  fis''-4-> g'' eis'' fis''  b'-3-> c'' ais' b'-) | % bar 30
       e''4->-( d''-> c''-> b'-> | % bar 31
       a'4-> g'-> fis'-> e'->-)
     } \\
     {
-  c'4 des' des' s |
-  es'4 e' e' s |
-      fis'4 g' gis' a' | % bar 27
-      ais'4 b' c'' cis'' | % bar 28
-      s4 b' e'' a' | % bar 29
-      d''4 g' c'' fis' | % bar 30
-      b'16 c'' a' b'  a' b' g' a'  g' a' fis' g'  fis' g' e' fis' | % bar 31
+  c'8-1 r des'-1 r des'-1 r s4 | % bar 25
+  es'8-1 r e'-1 r e'-1 r s4 | % bar 26
+      fis'4-1 g'-1 gis'-1 a'-1 | % bar 27
+      ais'4-1 b'-1 c''-1 cis''-1 | % bar 28
+      s4 b' e''-2 a'-1 | % bar 29
+      d''4-2 g'-1 c''-2 fis'-1 | % bar 30
+      b'16-2 c''-3 a'-1 b'-3  a'-2 b'-3 g'-1 a'  g' a' fis' g'  fis' g' e' fis' | % bar 31
       e'16 fis' d' e'  d' e' c' d'  c' d' b c'  b c' a b
     }
   >> | % bar 32
-  
   \barNumberCheck 33
-  \oneVoice <gis! b d' gis'>8 r <b gis' b'>2 \accidentalStyle PianoStaff.default 
-    <gis' b' gis''>4~ |
-  q4 <b' gis'' b''>-. <gis'' b'' gis'''>4.->( <fis'' b'' fis'''>8 \accidentalStyle piano |
-  <eis'' b'' eis'''>8-^) r b''16( cis''' b'' gis''')  gis''( ais'' gis'' eis''')  eis''( fis'' eis'' d''') |
-  d''16( e'' d'' b'')  b'( cis'' b' gis'')  gis'( ais' gis' eis'')  eis'( fis' eis' d'') |
-  <e'! ais' cis''>8 r <cis' ais' cis''>2-> \accidentalStyle PianoStaff.default 
-    <ais' cis'' ais''>4->~ |
-  q4 <cis'' ais''! cis'''>-. <ais'' cis''' ais'''>4.->( <gis'' cis''' gis'''>8 \accidentalStyle piano |
+  <gis! b d' gis'!>8 r <b gis' b'>2-> <gis' b' gis''>4->-~ | % bar 33
+  q4 <b' gis'' b''>-. <gis'' b'' gis'''>4.->( <fis'' b'' fis'''>8 | % bar 34
+  <eis'' b'' eis'''>8-.-) r b''16-1-( cis'''-3 b''-2 gis'''-5-)  gis''-1-( ais''-3 gis''-2 eis'''-5-)  eis''-1-( fis''-3 eis''-2 d'''-5-) | % bar 35
+  d''16-1-( e''-3 d''-2 b''-5-)  b'-1-( cis''-3 b'-2 gis''-5-)  gis'-1-( ais'-3 gis'-2 eis''-5-)  eis'-1-( fis'-3 eis'-2 d''-5-) | % bar 36
+  <e'! ais' cis''>8 r <cis' ais' cis''>2-> <ais' cis'' ais''>4->~ |
+  q4 <cis'' ais''! cis'''>-. <ais'' cis''' ais'''>4.->( <gis'' cis''' gis'''>8 |
   <fisis'' cis''' fisis'''>8-^) r cis'''16->( dis''' cis''' ais''')  ais''->( bis'' ais'' fisis''')
     fisis''->( gis'' fisis'' e''') |
   e''16( fis'' e'' cis''')  cis''( dis'' cis'' ais'')  ais'( bis' ais' fisis'')  fisis'( gis' fisis' e'') |
@@ -250,7 +246,7 @@ leftHand = {
   \barNumberCheck 9 
   <cis' e'>8 r \clef treble <fis'-3 a'-1>-. r <e' gis'>-. r <dis' fis'>-. r | % bar 9
   <cis'-3 e'-1>8-. r \clef bass <a-4 cis'-2 fis'-1>-. r <gis-4 cis'-2 e'-1>-. r <fis-5 cis'-2 dis'-1>-. r | % bar 10
-  <cis-5 gis-3-1 e'>8-.-\arpeggio r <gis, fis bis>-.-\arpeggio r <a, e cis'>-.-\arpeggio r <eis b d' eis'>4->-( | % bar 11
+  <cis-5 gis-3 e'-1>8-.-\arpeggio r <gis,-5 fis-2 bis-1>-.-\arpeggio r <a,-5 e-3 cis'-1>-.-\arpeggio r <eis-5 b-3 d'-2 eis'-1>4->-( | % bar 11
   <fis-5 a-4 cis' fis'>8-.-) <d d'>-. <cis-4 cis'>-. <a, a>-. <fis,-4 fis>-. <cis,-4 cis>-.  <d,-5 d>4-> | % bar 12
   eis,16->-3-( fis,-2 disis,-4 eis,  fis,-> gis,-1 eis,-4 fis,  gis,-> a,-1 fis,-4 gis,  a,->-2 b,-1 a,-2 b,-1-) | % bar 13
   eis,16-3-( fis,-2 disis,-4 eis,  fis, gis,-1 eis,-4 fis,  gis, a,-1 fis,-4 gis,  a,-2 b,-1 a,-4 b,-3-) | % bar 14
@@ -258,24 +254,24 @@ leftHand = {
   fis16 gis-1 e-4 fis  gis-2 a-1 gis fis e-1 dis cis b,-1  a, gis, fis, e,-1-) | % bar 16
 
   \barNumberCheck 17
-  dis,8-. r <b dis'>-. r <a cis'>-. r <gis b>-. r |
-  <dis fisis ais>8-. r <dis gis b>-. r <dis ais cis'>-. r <e e'>4\sf |
-  fisis,16( gis, eis, fisis,  gis, ais, fisis, gis,  ais, b, gis, ais,  b, cis ais, b,) |
-  cis16( dis cis ais)  b,( cis b, gis)  ais,( b, ais, fisis) a,( bes, a, ges) |
+  dis,8-. r <b-4 dis'-2>-. r <a-3 cis'-5>-. r <gis-3 b-1>-. r | % bar 17
+  <dis-5 fisis-2 ais-4>8-. r <dis-5 gis-3 b-1>-. r <dis ais cis'>-. r <e-5 e'-1>4-\fz | % bar 18
+  fisis,16-3-( gis,-2 eis,-4 fisis,-3  gis,-2 ais,-1 fisis,-4 gis,  ais, b,-1 gis,-4 ais,  b, cis-1 ais,-4 b,-3-) | % bar 19
+  cis16-2-( dis-1 cis-3 ais-5-)  b,-4-( cis-2 b,-3 gis-1-)  ais,-4-( b,-2 ais,-3 fisis-1-) a,-4-( bes,-2 a,-3 ges-1-) | % bar 20
   \key f \minor
-  <f, f>8-. r <des' f'>-. r < c' es'>-. r <bes des'>-. r |
-  <f a c'>8-. r <f bes des'>-. r <f c' es'>-. r <ges ges'>4 |
-  a,16( bes, gis, a,  bes, c a, bes,  c des bes, c  des es c des |
-  d16 es cis d  es f d es  f ges e f  ges as f ges) |
+  <f, f>8-. r <des'-3 f'-1>-. r < c'-4 es'-2>-. r <bes-5 des'-3>-. r | % bar 21
+  <f-5 a-3 c'-1>8-. r <f-5 bes-3 des'-2>-. r <f c' es'>-. r <ges ges'>4-\fz | % bar 22
+  a,16-3-( bes,-1 gis,-4 a,-3  bes,-2 c-1 a,-4 bes,  c des-1 bes,-4 c  des es-1 c-4 des-3 | % bar 23
+  d16-2 es-1 cis-4 d  es f-1 d-4 es  f ges-1 e-4 f  ges as-1 f-4 ges-3-) | % bar 24
   
   \barNumberCheck 25
   <f a>8-. r <fes bes>-. r <es bes>-. r <as, as>4-> |
   <as c'>8-. r <g cis'>-. r <fis cis'>-. r <b, b>4-> |
   \key cis \minor
-  <b dis'>4 <b e'> <b eis'> <b fis'> |
+  <b-5 dis'-3>4 <b-5 e'-2> <b-5 eis'-1> <b-5 fis'-3> | % bar 27
   \clef treble <b fisis'>4 <b gis'> <b a'> <b ais'> |
-  <b b'>4 g'16( fis' g' b) c'4 fis'16( eis' fis' a) |
-  b4 \clef bass e'16 dis' e' g a4 dis'16( cisis' dis' fis) |
+  <b b'>8 r g'16-2-( fis'-3 g'-1 b-5-) c'4-4 fis'16-2-( eis'-3 fis'-1 a-5-) | % bar 29
+  b4-4 \clef bass e'16-2-( dis'-3 e'-1 g-5-) a4-4 dis'16-2-( cisis'-3 dis'-1 fis-5-) | %  bar 30
   g16->_( a fis g  fis-> g e fis  e-> fis d e  
     d-> e c d |
   c16-> d b, c  b,-> c a, b,  a,-> b, g, a,  g,-> a, fis, g,) |
@@ -381,8 +377,8 @@ dynamics = {
   s4\< s8. s16\! s2 |
   
   \barNumberCheck 25
-  s4\< s8. s16\! s4 s\sf |
-  s4\< s8. s16\! s4 s\f |
+  s4\< s8. s16\! s4 s-\fz |
+  s4\< s8. s16\! s4 s-\fz |
   % key cs minor
   \revert DynamicTextSpanner.style
   s2 s\cresc |
@@ -391,14 +387,11 @@ dynamics = {
   
   \barNumberCheck 33
   s2.\sf s4\cresc |
-  s2  s4\fp\> s8. s16\!  |
-  s4\f s8.\> s16\! s8.\> s16\! s8.\> s16\! |
-  s8.\> s16\! s8.\> s16\! s8.\> s16\! s8.\> s16\! |
-  s1 |
-  s2 s4\f\> s8. s16\! |
-  s4 s8.\> s16\! s8.\> s16\! s8.\> s16\! |
-  s8.\> s16\! s8.\> s16\! s8.\> s16\! s8.\> s16\! |
-  
+  s2  s2-\fp | % 34
+  s1-\f | % 35
+  s1 * 2 |
+  s2 s2-\f | % 38
+  s1 * 2 |
   \barNumberCheck 41
   \repeat unfold 3 { s8.\< s16\! s4\cresc s8.\> s16\! s8.\> s16\! | }
   s1\cresc |
