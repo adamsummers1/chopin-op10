@@ -8957,7 +8957,7 @@
             "time": 0,
             "channel": 1,
             "note": 45,
-            "velocity": 127,
+            "velocity": 95,
             "ticks_absolute": 24576
         },
         {
@@ -8973,7 +8973,7 @@
             "time": 0,
             "channel": 0,
             "note": 73,
-            "velocity": 127,
+            "velocity": 115,
             "ticks_absolute": 24576
         },
         {
@@ -8981,7 +8981,7 @@
             "time": 0,
             "channel": 0,
             "note": 85,
-            "velocity": 127,
+            "velocity": 115,
             "ticks_absolute": 24576
         },
         {
@@ -8989,7 +8989,7 @@
             "time": 96,
             "channel": 1,
             "note": 44,
-            "velocity": 127,
+            "velocity": 95,
             "ticks_absolute": 24672
         },
         {
@@ -9005,7 +9005,7 @@
             "time": 96,
             "channel": 1,
             "note": 42,
-            "velocity": 127,
+            "velocity": 95,
             "ticks_absolute": 24768
         },
         {
@@ -9021,7 +9021,7 @@
             "time": 96,
             "channel": 1,
             "note": 40,
-            "velocity": 127,
+            "velocity": 95,
             "ticks_absolute": 24864
         },
         {
@@ -9051,7 +9051,7 @@
             "time": 0,
             "channel": 1,
             "note": 39,
-            "velocity": 127,
+            "velocity": 99,
             "ticks_absolute": 24960
         },
         {
@@ -9075,7 +9075,7 @@
             "time": 0,
             "channel": 0,
             "note": 67,
-            "velocity": 127,
+            "velocity": 95,
             "ticks_absolute": 24960
         },
         {
@@ -9123,7 +9123,7 @@
             "time": 0,
             "channel": 0,
             "note": 68,
-            "velocity": 127,
+            "velocity": 95,
             "ticks_absolute": 25056
         },
         {
@@ -9131,7 +9131,7 @@
             "time": 96,
             "channel": 0,
             "note": 65,
-            "velocity": 127,
+            "velocity": 95,
             "ticks_absolute": 25152
         },
         {
@@ -9155,7 +9155,7 @@
             "time": 0,
             "channel": 0,
             "note": 67,
-            "velocity": 127,
+            "velocity": 95,
             "ticks_absolute": 25248
         },
         {
@@ -9185,7 +9185,7 @@
             "time": 0,
             "channel": 1,
             "note": 59,
-            "velocity": 127,
+            "velocity": 99,
             "ticks_absolute": 25344
         },
         {
@@ -9193,7 +9193,7 @@
             "time": 0,
             "channel": 1,
             "note": 63,
-            "velocity": 127,
+            "velocity": 99,
             "ticks_absolute": 25344
         },
         {
@@ -9209,7 +9209,7 @@
             "time": 0,
             "channel": 0,
             "note": 68,
-            "velocity": 127,
+            "velocity": 95,
             "ticks_absolute": 25344
         },
         {
@@ -9249,7 +9249,7 @@
             "time": 0,
             "channel": 0,
             "note": 70,
-            "velocity": 127,
+            "velocity": 95,
             "ticks_absolute": 25440
         },
         {
@@ -9257,7 +9257,7 @@
             "time": 96,
             "channel": 0,
             "note": 67,
-            "velocity": 127,
+            "velocity": 95,
             "ticks_absolute": 25536
         },
         {
@@ -9281,7 +9281,7 @@
             "time": 0,
             "channel": 0,
             "note": 68,
-            "velocity": 127,
+            "velocity": 95,
             "ticks_absolute": 25632
         },
         {
@@ -9318,8 +9318,8 @@
             "type": "note_on",
             "time": 0,
             "channel": 1,
-            "note": 57,
-            "velocity": 127,
+            "note": 58,
+            "velocity": 99,
             "ticks_absolute": 25728
         },
         {
@@ -9327,7 +9327,7 @@
             "time": 0,
             "channel": 1,
             "note": 61,
-            "velocity": 127,
+            "velocity": 99,
             "ticks_absolute": 25728
         },
         {
@@ -9343,14 +9343,14 @@
             "time": 0,
             "channel": 0,
             "note": 70,
-            "velocity": 127,
+            "velocity": 95,
             "ticks_absolute": 25728
         },
         {
             "type": "note_off",
             "time": 96,
             "channel": 1,
-            "note": 57,
+            "note": 58,
             "velocity": 0,
             "ticks_absolute": 25824
         },
@@ -9375,7 +9375,7 @@
             "time": 0,
             "channel": 0,
             "note": 71,
-            "velocity": 127,
+            "velocity": 95,
             "ticks_absolute": 25824
         },
         {
@@ -9383,7 +9383,7 @@
             "time": 96,
             "channel": 0,
             "note": 68,
-            "velocity": 127,
+            "velocity": 95,
             "ticks_absolute": 25920
         },
         {
@@ -9407,7 +9407,7 @@
             "time": 0,
             "channel": 0,
             "note": 70,
-            "velocity": 127,
+            "velocity": 95,
             "ticks_absolute": 26016
         },
         {
@@ -9445,7 +9445,7 @@
             "time": 0,
             "channel": 1,
             "note": 56,
-            "velocity": 127,
+            "velocity": 99,
             "ticks_absolute": 26112
         },
         {
@@ -9453,7 +9453,7 @@
             "time": 0,
             "channel": 1,
             "note": 59,
-            "velocity": 127,
+            "velocity": 99,
             "ticks_absolute": 26112
         },
         {
@@ -9469,7 +9469,7 @@
             "time": 0,
             "channel": 0,
             "note": 71,
-            "velocity": 127,
+            "velocity": 95,
             "ticks_absolute": 26112
         },
         {
@@ -9501,7 +9501,7 @@
             "time": 0,
             "channel": 0,
             "note": 73,
-            "velocity": 127,
+            "velocity": 95,
             "ticks_absolute": 26208
         },
         {
@@ -9509,7 +9509,7 @@
             "time": 96,
             "channel": 0,
             "note": 70,
-            "velocity": 127,
+            "velocity": 95,
             "ticks_absolute": 26304
         },
         {
@@ -9533,7 +9533,7 @@
             "time": 0,
             "channel": 0,
             "note": 71,
-            "velocity": 127,
+            "velocity": 95,
             "ticks_absolute": 26400
         },
         {
@@ -9563,7 +9563,7 @@
             "time": 0,
             "channel": 1,
             "note": 51,
-            "velocity": 127,
+            "velocity": 99,
             "ticks_absolute": 26496
         },
         {
@@ -9571,7 +9571,7 @@
             "time": 0,
             "channel": 1,
             "note": 55,
-            "velocity": 127,
+            "velocity": 99,
             "ticks_absolute": 26496
         },
         {
@@ -9579,7 +9579,7 @@
             "time": 0,
             "channel": 1,
             "note": 58,
-            "velocity": 127,
+            "velocity": 99,
             "ticks_absolute": 26496
         },
         {
@@ -9595,7 +9595,7 @@
             "time": 0,
             "channel": 0,
             "note": 73,
-            "velocity": 127,
+            "velocity": 95,
             "ticks_absolute": 26496
         },
         {
@@ -9643,7 +9643,7 @@
             "time": 0,
             "channel": 0,
             "note": 75,
-            "velocity": 127,
+            "velocity": 95,
             "ticks_absolute": 26592
         },
         {
@@ -9651,7 +9651,7 @@
             "time": 96,
             "channel": 0,
             "note": 73,
-            "velocity": 127,
+            "velocity": 95,
             "ticks_absolute": 26688
         },
         {
@@ -9675,7 +9675,7 @@
             "time": 0,
             "channel": 0,
             "note": 82,
-            "velocity": 127,
+            "velocity": 95,
             "ticks_absolute": 26784
         },
         {
@@ -9705,7 +9705,7 @@
             "time": 0,
             "channel": 1,
             "note": 51,
-            "velocity": 127,
+            "velocity": 99,
             "ticks_absolute": 26880
         },
         {
@@ -9713,7 +9713,7 @@
             "time": 0,
             "channel": 1,
             "note": 56,
-            "velocity": 127,
+            "velocity": 99,
             "ticks_absolute": 26880
         },
         {
@@ -9721,7 +9721,7 @@
             "time": 0,
             "channel": 1,
             "note": 59,
-            "velocity": 127,
+            "velocity": 99,
             "ticks_absolute": 26880
         },
         {
@@ -9729,7 +9729,7 @@
             "time": 0,
             "channel": 0,
             "note": 71,
-            "velocity": 127,
+            "velocity": 115,
             "ticks_absolute": 26880
         },
         {
@@ -9785,7 +9785,7 @@
             "time": 0,
             "channel": 0,
             "note": 73,
-            "velocity": 127,
+            "velocity": 95,
             "ticks_absolute": 26976
         },
         {
@@ -9793,7 +9793,7 @@
             "time": 96,
             "channel": 0,
             "note": 71,
-            "velocity": 127,
+            "velocity": 95,
             "ticks_absolute": 27072
         },
         {
@@ -9817,7 +9817,7 @@
             "time": 0,
             "channel": 0,
             "note": 80,
-            "velocity": 127,
+            "velocity": 95,
             "ticks_absolute": 27168
         },
         {
@@ -9855,7 +9855,7 @@
             "time": 0,
             "channel": 1,
             "note": 51,
-            "velocity": 127,
+            "velocity": 99,
             "ticks_absolute": 27264
         },
         {
@@ -9863,7 +9863,7 @@
             "time": 0,
             "channel": 1,
             "note": 58,
-            "velocity": 127,
+            "velocity": 99,
             "ticks_absolute": 27264
         },
         {
@@ -9871,7 +9871,7 @@
             "time": 0,
             "channel": 1,
             "note": 61,
-            "velocity": 127,
+            "velocity": 99,
             "ticks_absolute": 27264
         },
         {
@@ -9879,7 +9879,7 @@
             "time": 0,
             "channel": 0,
             "note": 70,
-            "velocity": 127,
+            "velocity": 115,
             "ticks_absolute": 27264
         },
         {
@@ -9927,7 +9927,7 @@
             "time": 0,
             "channel": 0,
             "note": 71,
-            "velocity": 127,
+            "velocity": 95,
             "ticks_absolute": 27360
         },
         {
@@ -9935,7 +9935,7 @@
             "time": 96,
             "channel": 0,
             "note": 70,
-            "velocity": 127,
+            "velocity": 95,
             "ticks_absolute": 27456
         },
         {
@@ -9959,7 +9959,7 @@
             "time": 0,
             "channel": 0,
             "note": 79,
-            "velocity": 127,
+            "velocity": 95,
             "ticks_absolute": 27552
         },
         {
@@ -9997,7 +9997,7 @@
             "time": 0,
             "channel": 1,
             "note": 52,
-            "velocity": 90,
+            "velocity": 110,
             "ticks_absolute": 27648
         },
         {
@@ -10005,7 +10005,7 @@
             "time": 0,
             "channel": 1,
             "note": 64,
-            "velocity": 90,
+            "velocity": 110,
             "ticks_absolute": 27648
         },
         {
@@ -10013,7 +10013,7 @@
             "time": 0,
             "channel": 0,
             "note": 68,
-            "velocity": 127,
+            "velocity": 115,
             "ticks_absolute": 27648
         },
         {
@@ -10037,7 +10037,7 @@
             "time": 0,
             "channel": 0,
             "note": 70,
-            "velocity": 127,
+            "velocity": 95,
             "ticks_absolute": 27744
         },
         {
@@ -10045,7 +10045,7 @@
             "time": 96,
             "channel": 0,
             "note": 68,
-            "velocity": 127,
+            "velocity": 95,
             "ticks_absolute": 27840
         },
         {
@@ -10069,7 +10069,7 @@
             "time": 0,
             "channel": 0,
             "note": 80,
-            "velocity": 127,
+            "velocity": 95,
             "ticks_absolute": 27936
         },
         {
@@ -10115,7 +10115,7 @@
             "time": 0,
             "channel": 0,
             "note": 64,
-            "velocity": 127,
+            "velocity": 99,
             "ticks_absolute": 28032
         },
         {
@@ -10131,7 +10131,7 @@
             "time": 0,
             "channel": 0,
             "note": 70,
-            "velocity": 127,
+            "velocity": 99,
             "ticks_absolute": 28032
         },
         {
@@ -10139,7 +10139,7 @@
             "time": 0,
             "channel": 0,
             "note": 73,
-            "velocity": 127,
+            "velocity": 99,
             "ticks_absolute": 28032
         },
         {
@@ -10273,7 +10273,7 @@
             "time": 0,
             "channel": 0,
             "note": 63,
-            "velocity": 127,
+            "velocity": 99,
             "ticks_absolute": 28416
         },
         {
@@ -10281,7 +10281,7 @@
             "time": 0,
             "channel": 0,
             "note": 68,
-            "velocity": 127,
+            "velocity": 99,
             "ticks_absolute": 28416
         },
         {
@@ -10289,7 +10289,7 @@
             "time": 0,
             "channel": 0,
             "note": 71,
-            "velocity": 127,
+            "velocity": 99,
             "ticks_absolute": 28416
         },
         {
@@ -10423,7 +10423,7 @@
             "time": 0,
             "channel": 0,
             "note": 61,
-            "velocity": 127,
+            "velocity": 99,
             "ticks_absolute": 28800
         },
         {
@@ -10431,7 +10431,7 @@
             "time": 0,
             "channel": 0,
             "note": 67,
-            "velocity": 127,
+            "velocity": 99,
             "ticks_absolute": 28800
         },
         {
@@ -10439,7 +10439,7 @@
             "time": 0,
             "channel": 0,
             "note": 70,
-            "velocity": 127,
+            "velocity": 99,
             "ticks_absolute": 28800
         },
         {
@@ -10565,7 +10565,7 @@
             "time": 0,
             "channel": 0,
             "note": 59,
-            "velocity": 127,
+            "velocity": 99,
             "ticks_absolute": 29184
         },
         {
@@ -10573,7 +10573,7 @@
             "time": 0,
             "channel": 0,
             "note": 63,
-            "velocity": 127,
+            "velocity": 99,
             "ticks_absolute": 29184
         },
         {
@@ -10581,7 +10581,7 @@
             "time": 0,
             "channel": 0,
             "note": 68,
-            "velocity": 127,
+            "velocity": 99,
             "ticks_absolute": 29184
         },
         {
@@ -10699,7 +10699,7 @@
             "time": 0,
             "channel": 0,
             "note": 58,
-            "velocity": 127,
+            "velocity": 99,
             "ticks_absolute": 29568
         },
         {
@@ -10707,7 +10707,7 @@
             "time": 0,
             "channel": 0,
             "note": 64,
-            "velocity": 127,
+            "velocity": 99,
             "ticks_absolute": 29568
         },
         {
@@ -10715,7 +10715,7 @@
             "time": 0,
             "channel": 0,
             "note": 67,
-            "velocity": 127,
+            "velocity": 99,
             "ticks_absolute": 29568
         },
         {
@@ -10841,7 +10841,7 @@
             "time": 0,
             "channel": 0,
             "note": 59,
-            "velocity": 127,
+            "velocity": 99,
             "ticks_absolute": 29952
         },
         {
@@ -10849,7 +10849,7 @@
             "time": 0,
             "channel": 0,
             "note": 63,
-            "velocity": 127,
+            "velocity": 99,
             "ticks_absolute": 29952
         },
         {
@@ -10857,7 +10857,7 @@
             "time": 0,
             "channel": 0,
             "note": 68,
-            "velocity": 127,
+            "velocity": 99,
             "ticks_absolute": 29952
         },
         {
@@ -10991,7 +10991,7 @@
             "time": 0,
             "channel": 0,
             "note": 61,
-            "velocity": 127,
+            "velocity": 99,
             "ticks_absolute": 30336
         },
         {
@@ -10999,7 +10999,7 @@
             "time": 0,
             "channel": 0,
             "note": 63,
-            "velocity": 127,
+            "velocity": 99,
             "ticks_absolute": 30336
         },
         {
@@ -11007,7 +11007,7 @@
             "time": 0,
             "channel": 0,
             "note": 70,
-            "velocity": 127,
+            "velocity": 99,
             "ticks_absolute": 30336
         },
         {
@@ -12359,7 +12359,7 @@
             "time": 0,
             "channel": 1,
             "note": 46,
-            "velocity": 91,
+            "velocity": 90,
             "ticks_absolute": 34272
         },
         {
@@ -12391,7 +12391,7 @@
             "time": 96,
             "channel": 1,
             "note": 44,
-            "velocity": 92,
+            "velocity": 91,
             "ticks_absolute": 34368
         },
         {
@@ -12415,7 +12415,7 @@
             "time": 0,
             "channel": 1,
             "note": 45,
-            "velocity": 93,
+            "velocity": 92,
             "ticks_absolute": 34464
         },
         {
@@ -12453,7 +12453,7 @@
             "time": 0,
             "channel": 1,
             "note": 46,
-            "velocity": 95,
+            "velocity": 93,
             "ticks_absolute": 34560
         },
         {
@@ -12501,7 +12501,7 @@
             "time": 0,
             "channel": 1,
             "note": 48,
-            "velocity": 96,
+            "velocity": 94,
             "ticks_absolute": 34656
         },
         {
@@ -12533,7 +12533,7 @@
             "time": 96,
             "channel": 1,
             "note": 45,
-            "velocity": 97,
+            "velocity": 95,
             "ticks_absolute": 34752
         },
         {
@@ -12557,7 +12557,7 @@
             "time": 0,
             "channel": 1,
             "note": 46,
-            "velocity": 98,
+            "velocity": 96,
             "ticks_absolute": 34848
         },
         {
@@ -12603,7 +12603,7 @@
             "time": 0,
             "channel": 1,
             "note": 48,
-            "velocity": 100,
+            "velocity": 97,
             "ticks_absolute": 34944
         },
         {
@@ -12643,7 +12643,7 @@
             "time": 0,
             "channel": 1,
             "note": 49,
-            "velocity": 101,
+            "velocity": 98,
             "ticks_absolute": 35040
         },
         {
@@ -12675,7 +12675,7 @@
             "time": 96,
             "channel": 1,
             "note": 46,
-            "velocity": 102,
+            "velocity": 99,
             "ticks_absolute": 35136
         },
         {
@@ -12699,7 +12699,7 @@
             "time": 0,
             "channel": 1,
             "note": 48,
-            "velocity": 104,
+            "velocity": 100,
             "ticks_absolute": 35232
         },
         {
@@ -12745,7 +12745,7 @@
             "time": 0,
             "channel": 1,
             "note": 49,
-            "velocity": 105,
+            "velocity": 101,
             "ticks_absolute": 35328
         },
         {
@@ -12785,7 +12785,7 @@
             "time": 0,
             "channel": 1,
             "note": 51,
-            "velocity": 106,
+            "velocity": 102,
             "ticks_absolute": 35424
         },
         {
@@ -12817,7 +12817,7 @@
             "time": 96,
             "channel": 1,
             "note": 48,
-            "velocity": 107,
+            "velocity": 103,
             "ticks_absolute": 35520
         },
         {
@@ -12841,7 +12841,7 @@
             "time": 0,
             "channel": 1,
             "note": 49,
-            "velocity": 109,
+            "velocity": 104,
             "ticks_absolute": 35616
         },
         {
@@ -12879,7 +12879,7 @@
             "time": 0,
             "channel": 1,
             "note": 50,
-            "velocity": 109,
+            "velocity": 104,
             "ticks_absolute": 35712
         },
         {
@@ -12927,7 +12927,7 @@
             "time": 0,
             "channel": 1,
             "note": 51,
-            "velocity": 110,
+            "velocity": 105,
             "ticks_absolute": 35808
         },
         {
@@ -12959,7 +12959,7 @@
             "time": 96,
             "channel": 1,
             "note": 49,
-            "velocity": 111,
+            "velocity": 106,
             "ticks_absolute": 35904
         },
         {
@@ -12983,7 +12983,7 @@
             "time": 0,
             "channel": 1,
             "note": 50,
-            "velocity": 112,
+            "velocity": 107,
             "ticks_absolute": 36000
         },
         {
@@ -13021,7 +13021,7 @@
             "time": 0,
             "channel": 1,
             "note": 51,
-            "velocity": 114,
+            "velocity": 108,
             "ticks_absolute": 36096
         },
         {
@@ -13069,7 +13069,7 @@
             "time": 0,
             "channel": 1,
             "note": 53,
-            "velocity": 115,
+            "velocity": 109,
             "ticks_absolute": 36192
         },
         {
@@ -13101,7 +13101,7 @@
             "time": 96,
             "channel": 1,
             "note": 50,
-            "velocity": 116,
+            "velocity": 110,
             "ticks_absolute": 36288
         },
         {
@@ -13125,7 +13125,7 @@
             "time": 0,
             "channel": 1,
             "note": 51,
-            "velocity": 118,
+            "velocity": 111,
             "ticks_absolute": 36384
         },
         {
@@ -13171,7 +13171,7 @@
             "time": 0,
             "channel": 1,
             "note": 53,
-            "velocity": 118,
+            "velocity": 111,
             "ticks_absolute": 36480
         },
         {
@@ -13211,7 +13211,7 @@
             "time": 0,
             "channel": 1,
             "note": 54,
-            "velocity": 118,
+            "velocity": 111,
             "ticks_absolute": 36576
         },
         {
@@ -13243,7 +13243,7 @@
             "time": 96,
             "channel": 1,
             "note": 52,
-            "velocity": 118,
+            "velocity": 111,
             "ticks_absolute": 36672
         },
         {
@@ -13267,7 +13267,7 @@
             "time": 0,
             "channel": 1,
             "note": 53,
-            "velocity": 118,
+            "velocity": 111,
             "ticks_absolute": 36768
         },
         {
@@ -13313,7 +13313,7 @@
             "time": 0,
             "channel": 1,
             "note": 54,
-            "velocity": 118,
+            "velocity": 111,
             "ticks_absolute": 36864
         },
         {
@@ -13353,7 +13353,7 @@
             "time": 0,
             "channel": 1,
             "note": 56,
-            "velocity": 118,
+            "velocity": 111,
             "ticks_absolute": 36960
         },
         {
@@ -13385,7 +13385,7 @@
             "time": 96,
             "channel": 1,
             "note": 53,
-            "velocity": 118,
+            "velocity": 111,
             "ticks_absolute": 37056
         },
         {
@@ -13409,7 +13409,7 @@
             "time": 0,
             "channel": 1,
             "note": 54,
-            "velocity": 118,
+            "velocity": 111,
             "ticks_absolute": 37152
         },
         {
@@ -13439,7 +13439,7 @@
             "time": 0,
             "channel": 1,
             "note": 53,
-            "velocity": 122,
+            "velocity": 115,
             "ticks_absolute": 37248
         },
         {
@@ -13455,7 +13455,7 @@
             "time": 0,
             "channel": 1,
             "note": 57,
-            "velocity": 122,
+            "velocity": 115,
             "ticks_absolute": 37248
         },
         {
@@ -13581,7 +13581,7 @@
             "time": 0,
             "channel": 1,
             "note": 52,
-            "velocity": 127,
+            "velocity": 119,
             "ticks_absolute": 37632
         },
         {
@@ -13589,7 +13589,7 @@
             "time": 0,
             "channel": 1,
             "note": 58,
-            "velocity": 127,
+            "velocity": 119,
             "ticks_absolute": 37632
         },
         {
@@ -13731,7 +13731,7 @@
             "time": 0,
             "channel": 1,
             "note": 51,
-            "velocity": 127,
+            "velocity": 122,
             "ticks_absolute": 38016
         },
         {
@@ -13739,7 +13739,7 @@
             "time": 0,
             "channel": 1,
             "note": 58,
-            "velocity": 127,
+            "velocity": 122,
             "ticks_absolute": 38016
         },
         {
@@ -13873,7 +13873,7 @@
             "time": 0,
             "channel": 1,
             "note": 44,
-            "velocity": 127,
+            "velocity": 110,
             "ticks_absolute": 38400
         },
         {
@@ -13881,7 +13881,7 @@
             "time": 0,
             "channel": 1,
             "note": 56,
-            "velocity": 127,
+            "velocity": 110,
             "ticks_absolute": 38400
         },
         {
@@ -13897,7 +13897,7 @@
             "time": 0,
             "channel": 0,
             "note": 68,
-            "velocity": 127,
+            "velocity": 96,
             "ticks_absolute": 38400
         },
         {
@@ -13905,7 +13905,7 @@
             "time": 0,
             "channel": 0,
             "note": 80,
-            "velocity": 127,
+            "velocity": 96,
             "ticks_absolute": 38400
         },
         {
@@ -13913,7 +13913,7 @@
             "time": 96,
             "channel": 0,
             "note": 70,
-            "velocity": 127,
+            "velocity": 90,
             "ticks_absolute": 38496
         },
         {
@@ -13937,7 +13937,7 @@
             "time": 52,
             "channel": 0,
             "note": 67,
-            "velocity": 127,
+            "velocity": 90,
             "ticks_absolute": 38592
         },
         {
@@ -13961,7 +13961,7 @@
             "time": 0,
             "channel": 0,
             "note": 68,
-            "velocity": 127,
+            "velocity": 90,
             "ticks_absolute": 38688
         },
         {
@@ -14007,7 +14007,7 @@
             "time": 0,
             "channel": 1,
             "note": 56,
-            "velocity": 127,
+            "velocity": 94,
             "ticks_absolute": 38784
         },
         {
@@ -14015,7 +14015,7 @@
             "time": 0,
             "channel": 1,
             "note": 60,
-            "velocity": 127,
+            "velocity": 94,
             "ticks_absolute": 38784
         },
         {
@@ -14023,7 +14023,7 @@
             "time": 0,
             "channel": 0,
             "note": 63,
-            "velocity": 127,
+            "velocity": 90,
             "ticks_absolute": 38784
         },
         {
@@ -14063,7 +14063,7 @@
             "time": 0,
             "channel": 0,
             "note": 70,
-            "velocity": 127,
+            "velocity": 94,
             "ticks_absolute": 38880
         },
         {
@@ -14079,7 +14079,7 @@
             "time": 0,
             "channel": 0,
             "note": 67,
-            "velocity": 127,
+            "velocity": 98,
             "ticks_absolute": 38976
         },
         {
@@ -14103,7 +14103,7 @@
             "time": 0,
             "channel": 0,
             "note": 68,
-            "velocity": 127,
+            "velocity": 102,
             "ticks_absolute": 39072
         },
         {
@@ -14133,7 +14133,7 @@
             "time": 0,
             "channel": 1,
             "note": 55,
-            "velocity": 127,
+            "velocity": 110,
             "ticks_absolute": 39168
         },
         {
@@ -14141,7 +14141,7 @@
             "time": 0,
             "channel": 1,
             "note": 61,
-            "velocity": 127,
+            "velocity": 110,
             "ticks_absolute": 39168
         },
         {
@@ -14149,7 +14149,7 @@
             "time": 0,
             "channel": 0,
             "note": 64,
-            "velocity": 127,
+            "velocity": 106,
             "ticks_absolute": 39168
         },
         {
@@ -14165,7 +14165,7 @@
             "time": 0,
             "channel": 0,
             "note": 69,
-            "velocity": 127,
+            "velocity": 106,
             "ticks_absolute": 39168
         },
         {
@@ -14205,7 +14205,7 @@
             "time": 0,
             "channel": 0,
             "note": 70,
-            "velocity": 127,
+            "velocity": 110,
             "ticks_absolute": 39264
         },
         {
@@ -14221,7 +14221,7 @@
             "time": 0,
             "channel": 0,
             "note": 68,
-            "velocity": 127,
+            "velocity": 114,
             "ticks_absolute": 39360
         },
         {
@@ -14245,7 +14245,7 @@
             "time": 0,
             "channel": 0,
             "note": 69,
-            "velocity": 127,
+            "velocity": 118,
             "ticks_absolute": 39456
         },
         {
@@ -14283,7 +14283,7 @@
             "time": 0,
             "channel": 1,
             "note": 54,
-            "velocity": 127,
+            "velocity": 122,
             "ticks_absolute": 39552
         },
         {
@@ -14291,7 +14291,7 @@
             "time": 0,
             "channel": 1,
             "note": 61,
-            "velocity": 127,
+            "velocity": 122,
             "ticks_absolute": 39552
         },
         {
@@ -14299,7 +14299,7 @@
             "time": 0,
             "channel": 0,
             "note": 64,
-            "velocity": 127,
+            "velocity": 118,
             "ticks_absolute": 39552
         },
         {
@@ -14315,7 +14315,7 @@
             "time": 0,
             "channel": 0,
             "note": 70,
-            "velocity": 127,
+            "velocity": 118,
             "ticks_absolute": 39552
         },
         {
@@ -14347,7 +14347,7 @@
             "time": 0,
             "channel": 0,
             "note": 71,
-            "velocity": 127,
+            "velocity": 118,
             "ticks_absolute": 39648
         },
         {
@@ -14363,7 +14363,7 @@
             "time": 0,
             "channel": 0,
             "note": 69,
-            "velocity": 127,
+            "velocity": 118,
             "ticks_absolute": 39744
         },
         {
@@ -14387,7 +14387,7 @@
             "time": 0,
             "channel": 0,
             "note": 70,
-            "velocity": 127,
+            "velocity": 118,
             "ticks_absolute": 39840
         },
         {
@@ -14425,7 +14425,7 @@
             "time": 0,
             "channel": 1,
             "note": 47,
-            "velocity": 115,
+            "velocity": 110,
             "ticks_absolute": 39936
         },
         {
@@ -14433,7 +14433,7 @@
             "time": 0,
             "channel": 1,
             "note": 59,
-            "velocity": 115,
+            "velocity": 110,
             "ticks_absolute": 39936
         },
         {
@@ -14449,7 +14449,7 @@
             "time": 0,
             "channel": 0,
             "note": 71,
-            "velocity": 101,
+            "velocity": 96,
             "ticks_absolute": 39936
         },
         {
@@ -14457,7 +14457,7 @@
             "time": 0,
             "channel": 0,
             "note": 83,
-            "velocity": 101,
+            "velocity": 96,
             "ticks_absolute": 39936
         },
         {
@@ -14465,7 +14465,7 @@
             "time": 96,
             "channel": 0,
             "note": 72,
-            "velocity": 95,
+            "velocity": 90,
             "ticks_absolute": 40032
         },
         {
@@ -14489,7 +14489,7 @@
             "time": 52,
             "channel": 0,
             "note": 70,
-            "velocity": 95,
+            "velocity": 90,
             "ticks_absolute": 40128
         },
         {
@@ -14513,7 +14513,7 @@
             "time": 0,
             "channel": 0,
             "note": 71,
-            "velocity": 95,
+            "velocity": 90,
             "ticks_absolute": 40224
         },
         {
@@ -14571,7 +14571,7 @@
             "time": 0,
             "channel": 1,
             "note": 59,
-            "velocity": 95,
+            "velocity": 90,
             "ticks_absolute": 40320
         },
         {
@@ -14579,7 +14579,7 @@
             "time": 0,
             "channel": 1,
             "note": 63,
-            "velocity": 95,
+            "velocity": 90,
             "ticks_absolute": 40320
         },
         {
@@ -14587,7 +14587,7 @@
             "time": 0,
             "channel": 0,
             "note": 66,
-            "velocity": 95,
+            "velocity": 90,
             "ticks_absolute": 40320
         },
         {
@@ -14611,7 +14611,7 @@
             "time": 0,
             "channel": 0,
             "note": 72,
-            "velocity": 95,
+            "velocity": 90,
             "ticks_absolute": 40416
         },
         {
@@ -14619,7 +14619,7 @@
             "time": 96,
             "channel": 0,
             "note": 70,
-            "velocity": 95,
+            "velocity": 90,
             "ticks_absolute": 40512
         },
         {
@@ -14643,7 +14643,7 @@
             "time": 0,
             "channel": 0,
             "note": 71,
-            "velocity": 95,
+            "velocity": 90,
             "ticks_absolute": 40608
         },
         {
@@ -14681,7 +14681,7 @@
             "time": 0,
             "channel": 1,
             "note": 59,
-            "velocity": 95,
+            "velocity": 90,
             "ticks_absolute": 40704
         },
         {
@@ -14697,7 +14697,7 @@
             "time": 0,
             "channel": 1,
             "note": 64,
-            "velocity": 95,
+            "velocity": 90,
             "ticks_absolute": 40704
         },
         {
@@ -14713,7 +14713,7 @@
             "time": 0,
             "channel": 0,
             "note": 67,
-            "velocity": 95,
+            "velocity": 90,
             "ticks_absolute": 40704
         },
         {
@@ -14729,7 +14729,7 @@
             "time": 0,
             "channel": 0,
             "note": 72,
-            "velocity": 115,
+            "velocity": 110,
             "ticks_absolute": 40704
         },
         {
@@ -14753,7 +14753,7 @@
             "time": 0,
             "channel": 0,
             "note": 73,
-            "velocity": 95,
+            "velocity": 90,
             "ticks_absolute": 40800
         },
         {
@@ -14761,7 +14761,7 @@
             "time": 96,
             "channel": 0,
             "note": 71,
-            "velocity": 95,
+            "velocity": 90,
             "ticks_absolute": 40896
         },
         {
@@ -14785,7 +14785,7 @@
             "time": 0,
             "channel": 0,
             "note": 72,
-            "velocity": 95,
+            "velocity": 90,
             "ticks_absolute": 40992
         },
         {
@@ -14831,7 +14831,7 @@
             "time": 0,
             "channel": 1,
             "note": 59,
-            "velocity": 95,
+            "velocity": 90,
             "ticks_absolute": 41088
         },
         {
@@ -14847,7 +14847,7 @@
             "time": 0,
             "channel": 1,
             "note": 65,
-            "velocity": 95,
+            "velocity": 90,
             "ticks_absolute": 41088
         },
         {
@@ -14863,7 +14863,7 @@
             "time": 0,
             "channel": 0,
             "note": 68,
-            "velocity": 95,
+            "velocity": 90,
             "ticks_absolute": 41088
         },
         {
@@ -14879,7 +14879,7 @@
             "time": 0,
             "channel": 0,
             "note": 73,
-            "velocity": 115,
+            "velocity": 110,
             "ticks_absolute": 41088
         },
         {
@@ -14895,7 +14895,7 @@
             "time": 0,
             "channel": 0,
             "note": 74,
-            "velocity": 98,
+            "velocity": 93,
             "ticks_absolute": 41184
         },
         {
@@ -14903,7 +14903,7 @@
             "time": 96,
             "channel": 0,
             "note": 72,
-            "velocity": 101,
+            "velocity": 96,
             "ticks_absolute": 41280
         },
         {
@@ -14927,7 +14927,7 @@
             "time": 0,
             "channel": 0,
             "note": 73,
-            "velocity": 103,
+            "velocity": 100,
             "ticks_absolute": 41376
         },
         {
@@ -14973,7 +14973,7 @@
             "time": 0,
             "channel": 1,
             "note": 59,
-            "velocity": 106,
+            "velocity": 103,
             "ticks_absolute": 41472
         },
         {
@@ -14989,7 +14989,7 @@
             "time": 0,
             "channel": 1,
             "note": 66,
-            "velocity": 106,
+            "velocity": 103,
             "ticks_absolute": 41472
         },
         {
@@ -15005,7 +15005,7 @@
             "time": 0,
             "channel": 0,
             "note": 69,
-            "velocity": 106,
+            "velocity": 103,
             "ticks_absolute": 41472
         },
         {
@@ -15021,7 +15021,7 @@
             "time": 0,
             "channel": 0,
             "note": 74,
-            "velocity": 126,
+            "velocity": 123,
             "ticks_absolute": 41472
         },
         {
@@ -15037,7 +15037,7 @@
             "time": 0,
             "channel": 0,
             "note": 75,
-            "velocity": 109,
+            "velocity": 106,
             "ticks_absolute": 41568
         },
         {
@@ -15045,7 +15045,7 @@
             "time": 96,
             "channel": 0,
             "note": 73,
-            "velocity": 112,
+            "velocity": 110,
             "ticks_absolute": 41664
         },
         {
@@ -15069,7 +15069,7 @@
             "time": 0,
             "channel": 0,
             "note": 74,
-            "velocity": 115,
+            "velocity": 113,
             "ticks_absolute": 41760
         },
         {
@@ -15107,7 +15107,7 @@
             "time": 0,
             "channel": 1,
             "note": 59,
-            "velocity": 118,
+            "velocity": 116,
             "ticks_absolute": 41856
         },
         {
@@ -15123,7 +15123,7 @@
             "time": 0,
             "channel": 1,
             "note": 67,
-            "velocity": 118,
+            "velocity": 116,
             "ticks_absolute": 41856
         },
         {
@@ -15139,7 +15139,7 @@
             "time": 0,
             "channel": 0,
             "note": 70,
-            "velocity": 118,
+            "velocity": 116,
             "ticks_absolute": 41856
         },
         {
@@ -15179,7 +15179,7 @@
             "time": 0,
             "channel": 0,
             "note": 76,
-            "velocity": 121,
+            "velocity": 120,
             "ticks_absolute": 41952
         },
         {
@@ -15187,7 +15187,7 @@
             "time": 96,
             "channel": 0,
             "note": 74,
-            "velocity": 124,
+            "velocity": 123,
             "ticks_absolute": 42048
         },
         {
@@ -19063,7 +19063,7 @@
             "time": 0,
             "channel": 1,
             "note": 50,
-            "velocity": 85,
+            "velocity": 90,
             "ticks_absolute": 51936
         },
         {
@@ -19071,7 +19071,7 @@
             "time": 96,
             "channel": 1,
             "note": 48,
-            "velocity": 81,
+            "velocity": 90,
             "ticks_absolute": 52032
         },
         {
@@ -19095,7 +19095,7 @@
             "time": 0,
             "channel": 1,
             "note": 49,
-            "velocity": 77,
+            "velocity": 90,
             "ticks_absolute": 52128
         },
         {
@@ -19141,7 +19141,7 @@
             "time": 0,
             "channel": 1,
             "note": 49,
-            "velocity": 73,
+            "velocity": 90,
             "ticks_absolute": 52224
         },
         {
@@ -19157,7 +19157,7 @@
             "time": 0,
             "channel": 1,
             "note": 50,
-            "velocity": 69,
+            "velocity": 90,
             "ticks_absolute": 52320
         },
         {
@@ -19165,7 +19165,7 @@
             "time": 96,
             "channel": 1,
             "note": 48,
-            "velocity": 65,
+            "velocity": 90,
             "ticks_absolute": 52416
         },
         {
@@ -19181,7 +19181,7 @@
             "time": 0,
             "channel": 0,
             "note": 78,
-            "velocity": 65,
+            "velocity": 90,
             "ticks_absolute": 52416
         },
         {
@@ -19205,7 +19205,7 @@
             "time": 0,
             "channel": 0,
             "note": 83,
-            "velocity": 65,
+            "velocity": 90,
             "ticks_absolute": 52416
         },
         {
@@ -19213,7 +19213,7 @@
             "time": 0,
             "channel": 0,
             "note": 90,
-            "velocity": 65,
+            "velocity": 90,
             "ticks_absolute": 52416
         },
         {
@@ -19237,7 +19237,7 @@
             "time": 0,
             "channel": 1,
             "note": 49,
-            "velocity": 61,
+            "velocity": 90,
             "ticks_absolute": 52512
         },
         {
@@ -19291,7 +19291,7 @@
             "time": 0,
             "channel": 0,
             "note": 77,
-            "velocity": 127,
+            "velocity": 99,
             "ticks_absolute": 52608
         },
         {
@@ -19315,7 +19315,7 @@
             "time": 0,
             "channel": 0,
             "note": 83,
-            "velocity": 127,
+            "velocity": 99,
             "ticks_absolute": 52608
         },
         {
@@ -19323,7 +19323,7 @@
             "time": 0,
             "channel": 0,
             "note": 89,
-            "velocity": 127,
+            "velocity": 99,
             "ticks_absolute": 52608
         },
         {
@@ -19336,19 +19336,11 @@
         },
         {
             "type": "note_off",
-            "time": 192,
-            "channel": 1,
-            "note": 50,
-            "velocity": 0,
-            "ticks_absolute": 52800
-        },
-        {
-            "type": "note_off",
-            "time": 0,
+            "time": 96,
             "channel": 0,
             "note": 77,
             "velocity": 0,
-            "ticks_absolute": 52800
+            "ticks_absolute": 52704
         },
         {
             "type": "note_off",
@@ -19356,13 +19348,21 @@
             "channel": 0,
             "note": 83,
             "velocity": 0,
-            "ticks_absolute": 52800
+            "ticks_absolute": 52704
         },
         {
             "type": "note_off",
             "time": 0,
             "channel": 0,
             "note": 89,
+            "velocity": 0,
+            "ticks_absolute": 52704
+        },
+        {
+            "type": "note_off",
+            "time": 96,
+            "channel": 1,
+            "note": 50,
             "velocity": 0,
             "ticks_absolute": 52800
         },
@@ -19401,7 +19401,7 @@
             "time": 0,
             "channel": 1,
             "note": 80,
-            "velocity": 95,
+            "velocity": 115,
             "ticks_absolute": 52992
         },
         {
@@ -19409,7 +19409,7 @@
             "time": 0,
             "channel": 0,
             "note": 83,
-            "velocity": 95,
+            "velocity": 115,
             "ticks_absolute": 52992
         },
         {
@@ -19417,7 +19417,7 @@
             "time": 96,
             "channel": 1,
             "note": 74,
-            "velocity": 93,
+            "velocity": 95,
             "ticks_absolute": 53088
         },
         {
@@ -19441,7 +19441,7 @@
             "time": 0,
             "channel": 0,
             "note": 85,
-            "velocity": 93,
+            "velocity": 95,
             "ticks_absolute": 53088
         },
         {
@@ -19449,7 +19449,7 @@
             "time": 96,
             "channel": 1,
             "note": 71,
-            "velocity": 92,
+            "velocity": 95,
             "ticks_absolute": 53184
         },
         {
@@ -19465,7 +19465,7 @@
             "time": 0,
             "channel": 0,
             "note": 83,
-            "velocity": 92,
+            "velocity": 95,
             "ticks_absolute": 53184
         },
         {
@@ -19481,7 +19481,7 @@
             "time": 96,
             "channel": 1,
             "note": 65,
-            "velocity": 91,
+            "velocity": 95,
             "ticks_absolute": 53280
         },
         {
@@ -19505,7 +19505,7 @@
             "time": 0,
             "channel": 0,
             "note": 92,
-            "velocity": 91,
+            "velocity": 95,
             "ticks_absolute": 53280
         },
         {
@@ -19551,7 +19551,7 @@
             "time": 0,
             "channel": 1,
             "note": 77,
-            "velocity": 91,
+            "velocity": 115,
             "ticks_absolute": 53376
         },
         {
@@ -19559,7 +19559,7 @@
             "time": 0,
             "channel": 0,
             "note": 80,
-            "velocity": 91,
+            "velocity": 115,
             "ticks_absolute": 53376
         },
         {
@@ -19575,7 +19575,7 @@
             "time": 96,
             "channel": 1,
             "note": 71,
-            "velocity": 89,
+            "velocity": 95,
             "ticks_absolute": 53472
         },
         {
@@ -19599,7 +19599,7 @@
             "time": 0,
             "channel": 0,
             "note": 82,
-            "velocity": 89,
+            "velocity": 95,
             "ticks_absolute": 53472
         },
         {
@@ -19607,7 +19607,7 @@
             "time": 96,
             "channel": 1,
             "note": 68,
-            "velocity": 88,
+            "velocity": 95,
             "ticks_absolute": 53568
         },
         {
@@ -19623,7 +19623,7 @@
             "time": 0,
             "channel": 0,
             "note": 80,
-            "velocity": 88,
+            "velocity": 95,
             "ticks_absolute": 53568
         },
         {
@@ -19639,7 +19639,7 @@
             "time": 96,
             "channel": 1,
             "note": 62,
-            "velocity": 87,
+            "velocity": 95,
             "ticks_absolute": 53664
         },
         {
@@ -19663,7 +19663,7 @@
             "time": 0,
             "channel": 0,
             "note": 89,
-            "velocity": 87,
+            "velocity": 95,
             "ticks_absolute": 53664
         },
         {
@@ -19709,7 +19709,7 @@
             "time": 0,
             "channel": 1,
             "note": 74,
-            "velocity": 87,
+            "velocity": 115,
             "ticks_absolute": 53760
         },
         {
@@ -19717,7 +19717,7 @@
             "time": 0,
             "channel": 0,
             "note": 77,
-            "velocity": 87,
+            "velocity": 115,
             "ticks_absolute": 53760
         },
         {
@@ -19733,7 +19733,7 @@
             "time": 96,
             "channel": 1,
             "note": 68,
-            "velocity": 85,
+            "velocity": 95,
             "ticks_absolute": 53856
         },
         {
@@ -19757,7 +19757,7 @@
             "time": 0,
             "channel": 0,
             "note": 78,
-            "velocity": 85,
+            "velocity": 95,
             "ticks_absolute": 53856
         },
         {
@@ -19765,7 +19765,7 @@
             "time": 96,
             "channel": 1,
             "note": 65,
-            "velocity": 84,
+            "velocity": 95,
             "ticks_absolute": 53952
         },
         {
@@ -19781,7 +19781,7 @@
             "time": 0,
             "channel": 0,
             "note": 77,
-            "velocity": 84,
+            "velocity": 95,
             "ticks_absolute": 53952
         },
         {
@@ -19797,7 +19797,7 @@
             "time": 96,
             "channel": 1,
             "note": 59,
-            "velocity": 83,
+            "velocity": 95,
             "ticks_absolute": 54048
         },
         {
@@ -19821,7 +19821,7 @@
             "time": 0,
             "channel": 0,
             "note": 86,
-            "velocity": 83,
+            "velocity": 95,
             "ticks_absolute": 54048
         },
         {
@@ -19859,7 +19859,7 @@
             "time": 0,
             "channel": 1,
             "note": 71,
-            "velocity": 83,
+            "velocity": 115,
             "ticks_absolute": 54144
         },
         {
@@ -19867,7 +19867,7 @@
             "time": 0,
             "channel": 0,
             "note": 74,
-            "velocity": 83,
+            "velocity": 115,
             "ticks_absolute": 54144
         },
         {
@@ -19891,7 +19891,7 @@
             "time": 96,
             "channel": 1,
             "note": 65,
-            "velocity": 81,
+            "velocity": 95,
             "ticks_absolute": 54240
         },
         {
@@ -19915,7 +19915,7 @@
             "time": 0,
             "channel": 0,
             "note": 76,
-            "velocity": 81,
+            "velocity": 95,
             "ticks_absolute": 54240
         },
         {
@@ -19923,7 +19923,7 @@
             "time": 96,
             "channel": 1,
             "note": 62,
-            "velocity": 80,
+            "velocity": 95,
             "ticks_absolute": 54336
         },
         {
@@ -19939,7 +19939,7 @@
             "time": 0,
             "channel": 0,
             "note": 74,
-            "velocity": 80,
+            "velocity": 95,
             "ticks_absolute": 54336
         },
         {
@@ -19955,7 +19955,7 @@
             "time": 96,
             "channel": 1,
             "note": 56,
-            "velocity": 78,
+            "velocity": 95,
             "ticks_absolute": 54432
         },
         {
@@ -19979,7 +19979,7 @@
             "time": 0,
             "channel": 0,
             "note": 83,
-            "velocity": 78,
+            "velocity": 95,
             "ticks_absolute": 54432
         },
         {
@@ -20017,7 +20017,7 @@
             "time": 0,
             "channel": 1,
             "note": 68,
-            "velocity": 78,
+            "velocity": 115,
             "ticks_absolute": 54528
         },
         {
@@ -20025,7 +20025,7 @@
             "time": 0,
             "channel": 0,
             "note": 71,
-            "velocity": 78,
+            "velocity": 115,
             "ticks_absolute": 54528
         },
         {
@@ -20049,7 +20049,7 @@
             "time": 96,
             "channel": 1,
             "note": 62,
-            "velocity": 77,
+            "velocity": 95,
             "ticks_absolute": 54624
         },
         {
@@ -20073,7 +20073,7 @@
             "time": 0,
             "channel": 0,
             "note": 73,
-            "velocity": 77,
+            "velocity": 95,
             "ticks_absolute": 54624
         },
         {
@@ -20081,7 +20081,7 @@
             "time": 96,
             "channel": 1,
             "note": 59,
-            "velocity": 76,
+            "velocity": 95,
             "ticks_absolute": 54720
         },
         {
@@ -20097,7 +20097,7 @@
             "time": 0,
             "channel": 0,
             "note": 71,
-            "velocity": 76,
+            "velocity": 95,
             "ticks_absolute": 54720
         },
         {
@@ -20113,7 +20113,7 @@
             "time": 96,
             "channel": 1,
             "note": 53,
-            "velocity": 74,
+            "velocity": 95,
             "ticks_absolute": 54816
         },
         {
@@ -20137,7 +20137,7 @@
             "time": 0,
             "channel": 0,
             "note": 80,
-            "velocity": 74,
+            "velocity": 95,
             "ticks_absolute": 54816
         },
         {
@@ -20183,7 +20183,7 @@
             "time": 0,
             "channel": 1,
             "note": 65,
-            "velocity": 74,
+            "velocity": 115,
             "ticks_absolute": 54912
         },
         {
@@ -20191,7 +20191,7 @@
             "time": 0,
             "channel": 0,
             "note": 68,
-            "velocity": 74,
+            "velocity": 115,
             "ticks_absolute": 54912
         },
         {
@@ -20207,7 +20207,7 @@
             "time": 96,
             "channel": 1,
             "note": 59,
-            "velocity": 73,
+            "velocity": 95,
             "ticks_absolute": 55008
         },
         {
@@ -20231,7 +20231,7 @@
             "time": 0,
             "channel": 0,
             "note": 70,
-            "velocity": 73,
+            "velocity": 95,
             "ticks_absolute": 55008
         },
         {
@@ -20239,7 +20239,7 @@
             "time": 96,
             "channel": 1,
             "note": 56,
-            "velocity": 72,
+            "velocity": 95,
             "ticks_absolute": 55104
         },
         {
@@ -20255,7 +20255,7 @@
             "time": 0,
             "channel": 0,
             "note": 68,
-            "velocity": 72,
+            "velocity": 95,
             "ticks_absolute": 55104
         },
         {
@@ -20271,7 +20271,7 @@
             "time": 96,
             "channel": 1,
             "note": 50,
-            "velocity": 70,
+            "velocity": 95,
             "ticks_absolute": 55200
         },
         {
@@ -20295,7 +20295,7 @@
             "time": 0,
             "channel": 0,
             "note": 77,
-            "velocity": 70,
+            "velocity": 95,
             "ticks_absolute": 55200
         },
         {
@@ -20341,7 +20341,7 @@
             "time": 0,
             "channel": 1,
             "note": 62,
-            "velocity": 70,
+            "velocity": 115,
             "ticks_absolute": 55296
         },
         {
@@ -20349,7 +20349,7 @@
             "time": 0,
             "channel": 0,
             "note": 65,
-            "velocity": 70,
+            "velocity": 115,
             "ticks_absolute": 55296
         },
         {
@@ -20365,7 +20365,7 @@
             "time": 96,
             "channel": 1,
             "note": 56,
-            "velocity": 69,
+            "velocity": 95,
             "ticks_absolute": 55392
         },
         {
@@ -20389,7 +20389,7 @@
             "time": 0,
             "channel": 0,
             "note": 66,
-            "velocity": 69,
+            "velocity": 95,
             "ticks_absolute": 55392
         },
         {
@@ -20397,7 +20397,7 @@
             "time": 96,
             "channel": 1,
             "note": 53,
-            "velocity": 68,
+            "velocity": 95,
             "ticks_absolute": 55488
         },
         {
@@ -20413,7 +20413,7 @@
             "time": 0,
             "channel": 0,
             "note": 65,
-            "velocity": 68,
+            "velocity": 95,
             "ticks_absolute": 55488
         },
         {
@@ -20429,7 +20429,7 @@
             "time": 96,
             "channel": 1,
             "note": 47,
-            "velocity": 66,
+            "velocity": 95,
             "ticks_absolute": 55584
         },
         {
@@ -20453,7 +20453,7 @@
             "time": 0,
             "channel": 0,
             "note": 74,
-            "velocity": 66,
+            "velocity": 95,
             "ticks_absolute": 55584
         },
         {
@@ -20483,7 +20483,7 @@
             "time": 0,
             "channel": 1,
             "note": 43,
-            "velocity": 66,
+            "velocity": 95,
             "ticks_absolute": 55680
         },
         {
@@ -20499,7 +20499,7 @@
             "time": 0,
             "channel": 0,
             "note": 64,
-            "velocity": 66,
+            "velocity": 95,
             "ticks_absolute": 55680
         },
         {
@@ -20507,7 +20507,7 @@
             "time": 0,
             "channel": 0,
             "note": 70,
-            "velocity": 66,
+            "velocity": 95,
             "ticks_absolute": 55680
         },
         {
@@ -20515,7 +20515,7 @@
             "time": 0,
             "channel": 0,
             "note": 73,
-            "velocity": 66,
+            "velocity": 95,
             "ticks_absolute": 55680
         },
         {
@@ -20593,7 +20593,7 @@
             "time": 0,
             "channel": 1,
             "note": 51,
-            "velocity": 86,
+            "velocity": 115,
             "ticks_absolute": 56064
         },
         {
@@ -20601,7 +20601,7 @@
             "time": 0,
             "channel": 0,
             "note": 61,
-            "velocity": 86,
+            "velocity": 115,
             "ticks_absolute": 56064
         },
         {
@@ -20609,7 +20609,7 @@
             "time": 0,
             "channel": 0,
             "note": 70,
-            "velocity": 86,
+            "velocity": 115,
             "ticks_absolute": 56064
         },
         {
@@ -20617,7 +20617,7 @@
             "time": 0,
             "channel": 0,
             "note": 73,
-            "velocity": 86,
+            "velocity": 115,
             "ticks_absolute": 56064
         },
         {
@@ -20641,7 +20641,7 @@
             "time": 0,
             "channel": 1,
             "note": 52,
-            "velocity": 66,
+            "velocity": 95,
             "ticks_absolute": 56160
         },
         {
@@ -20649,7 +20649,7 @@
             "time": 96,
             "channel": 1,
             "note": 50,
-            "velocity": 66,
+            "velocity": 95,
             "ticks_absolute": 56256
         },
         {
@@ -20673,7 +20673,7 @@
             "time": 0,
             "channel": 1,
             "note": 51,
-            "velocity": 66,
+            "velocity": 95,
             "ticks_absolute": 56352
         },
         {
@@ -20719,7 +20719,7 @@
             "time": 0,
             "channel": 1,
             "note": 51,
-            "velocity": 86,
+            "velocity": 115,
             "ticks_absolute": 56448
         },
         {
@@ -20735,7 +20735,7 @@
             "time": 0,
             "channel": 1,
             "note": 52,
-            "velocity": 66,
+            "velocity": 95,
             "ticks_absolute": 56544
         },
         {
@@ -20743,7 +20743,7 @@
             "time": 96,
             "channel": 1,
             "note": 50,
-            "velocity": 66,
+            "velocity": 95,
             "ticks_absolute": 56640
         },
         {
@@ -20767,7 +20767,7 @@
             "time": 0,
             "channel": 1,
             "note": 51,
-            "velocity": 66,
+            "velocity": 95,
             "ticks_absolute": 56736
         },
         {
@@ -20813,7 +20813,7 @@
             "time": 0,
             "channel": 1,
             "note": 51,
-            "velocity": 86,
+            "velocity": 115,
             "ticks_absolute": 56832
         },
         {
@@ -20837,7 +20837,7 @@
             "time": 0,
             "channel": 0,
             "note": 70,
-            "velocity": 86,
+            "velocity": 115,
             "ticks_absolute": 56832
         },
         {
@@ -20853,7 +20853,7 @@
             "time": 0,
             "channel": 0,
             "note": 73,
-            "velocity": 86,
+            "velocity": 115,
             "ticks_absolute": 56832
         },
         {
@@ -20861,7 +20861,7 @@
             "time": 0,
             "channel": 0,
             "note": 82,
-            "velocity": 86,
+            "velocity": 115,
             "ticks_absolute": 56832
         },
         {
@@ -20877,7 +20877,7 @@
             "time": 0,
             "channel": 1,
             "note": 52,
-            "velocity": 66,
+            "velocity": 95,
             "ticks_absolute": 56928
         },
         {
@@ -20885,7 +20885,7 @@
             "time": 96,
             "channel": 1,
             "note": 50,
-            "velocity": 66,
+            "velocity": 95,
             "ticks_absolute": 57024
         },
         {
@@ -20909,7 +20909,7 @@
             "time": 0,
             "channel": 1,
             "note": 51,
-            "velocity": 66,
+            "velocity": 95,
             "ticks_absolute": 57120
         },
         {
@@ -20947,7 +20947,7 @@
             "time": 0,
             "channel": 1,
             "note": 51,
-            "velocity": 86,
+            "velocity": 115,
             "ticks_absolute": 57216
         },
         {
@@ -20971,7 +20971,7 @@
             "time": 0,
             "channel": 1,
             "note": 52,
-            "velocity": 66,
+            "velocity": 95,
             "ticks_absolute": 57312
         },
         {
@@ -20979,7 +20979,7 @@
             "time": 96,
             "channel": 1,
             "note": 50,
-            "velocity": 66,
+            "velocity": 95,
             "ticks_absolute": 57408
         },
         {
@@ -21003,7 +21003,7 @@
             "time": 0,
             "channel": 1,
             "note": 51,
-            "velocity": 66,
+            "velocity": 95,
             "ticks_absolute": 57504
         },
         {
@@ -21041,7 +21041,7 @@
             "time": 0,
             "channel": 1,
             "note": 51,
-            "velocity": 86,
+            "velocity": 115,
             "ticks_absolute": 57600
         },
         {
@@ -21065,7 +21065,7 @@
             "time": 0,
             "channel": 0,
             "note": 73,
-            "velocity": 70,
+            "velocity": 99,
             "ticks_absolute": 57600
         },
         {
@@ -21089,7 +21089,7 @@
             "time": 0,
             "channel": 0,
             "note": 82,
-            "velocity": 70,
+            "velocity": 99,
             "ticks_absolute": 57600
         },
         {
@@ -21097,7 +21097,7 @@
             "time": 0,
             "channel": 0,
             "note": 85,
-            "velocity": 70,
+            "velocity": 99,
             "ticks_absolute": 57600
         },
         {
@@ -21113,7 +21113,7 @@
             "time": 0,
             "channel": 1,
             "note": 52,
-            "velocity": 66,
+            "velocity": 104,
             "ticks_absolute": 57696
         },
         {
@@ -21121,7 +21121,7 @@
             "time": 96,
             "channel": 1,
             "note": 50,
-            "velocity": 66,
+            "velocity": 114,
             "ticks_absolute": 57792
         },
         {
@@ -21169,7 +21169,7 @@
             "time": 0,
             "channel": 1,
             "note": 51,
-            "velocity": 66,
+            "velocity": 123,
             "ticks_absolute": 57888
         },
         {
@@ -21255,7 +21255,7 @@
             "time": 0,
             "channel": 1,
             "note": 52,
-            "velocity": 94,
+            "velocity": 95,
             "ticks_absolute": 58080
         },
         {
@@ -21263,7 +21263,7 @@
             "time": 96,
             "channel": 1,
             "note": 50,
-            "velocity": 93,
+            "velocity": 95,
             "ticks_absolute": 58176
         },
         {
@@ -21287,7 +21287,7 @@
             "time": 0,
             "channel": 1,
             "note": 51,
-            "velocity": 92,
+            "velocity": 89,
             "ticks_absolute": 58272
         },
         {
@@ -21333,7 +21333,7 @@
             "time": 0,
             "channel": 1,
             "note": 51,
-            "velocity": 111,
+            "velocity": 103,
             "ticks_absolute": 58368
         },
         {
@@ -21349,7 +21349,7 @@
             "time": 0,
             "channel": 1,
             "note": 52,
-            "velocity": 90,
+            "velocity": 78,
             "ticks_absolute": 58464
         },
         {
@@ -21357,7 +21357,7 @@
             "time": 96,
             "channel": 1,
             "note": 50,
-            "velocity": 89,
+            "velocity": 72,
             "ticks_absolute": 58560
         },
         {
@@ -21373,7 +21373,7 @@
             "time": 0,
             "channel": 0,
             "note": 80,
-            "velocity": 89,
+            "velocity": 72,
             "ticks_absolute": 58560
         },
         {
@@ -21397,7 +21397,7 @@
             "time": 0,
             "channel": 0,
             "note": 85,
-            "velocity": 89,
+            "velocity": 72,
             "ticks_absolute": 58560
         },
         {
@@ -21405,7 +21405,7 @@
             "time": 0,
             "channel": 0,
             "note": 92,
-            "velocity": 89,
+            "velocity": 72,
             "ticks_absolute": 58560
         },
         {
@@ -21429,7 +21429,7 @@
             "time": 0,
             "channel": 1,
             "note": 51,
-            "velocity": 88,
+            "velocity": 66,
             "ticks_absolute": 58656
         },
         {
@@ -21467,7 +21467,7 @@
             "time": 0,
             "channel": 1,
             "note": 52,
-            "velocity": 88,
+            "velocity": 95,
             "ticks_absolute": 58752
         },
         {
@@ -21483,7 +21483,7 @@
             "time": 0,
             "channel": 0,
             "note": 79,
-            "velocity": 127,
+            "velocity": 99,
             "ticks_absolute": 58752
         },
         {
@@ -21507,7 +21507,7 @@
             "time": 0,
             "channel": 0,
             "note": 85,
-            "velocity": 127,
+            "velocity": 99,
             "ticks_absolute": 58752
         },
         {
@@ -21515,7 +21515,7 @@
             "time": 0,
             "channel": 0,
             "note": 91,
-            "velocity": 127,
+            "velocity": 99,
             "ticks_absolute": 58752
         },
         {
@@ -21528,19 +21528,11 @@
         },
         {
             "type": "note_off",
-            "time": 192,
-            "channel": 1,
-            "note": 52,
-            "velocity": 0,
-            "ticks_absolute": 58944
-        },
-        {
-            "type": "note_off",
-            "time": 0,
+            "time": 96,
             "channel": 0,
             "note": 79,
             "velocity": 0,
-            "ticks_absolute": 58944
+            "ticks_absolute": 58848
         },
         {
             "type": "note_off",
@@ -21548,13 +21540,21 @@
             "channel": 0,
             "note": 85,
             "velocity": 0,
-            "ticks_absolute": 58944
+            "ticks_absolute": 58848
         },
         {
             "type": "note_off",
             "time": 0,
             "channel": 0,
             "note": 91,
+            "velocity": 0,
+            "ticks_absolute": 58848
+        },
+        {
+            "type": "note_off",
+            "time": 96,
+            "channel": 1,
+            "note": 52,
             "velocity": 0,
             "ticks_absolute": 58944
         },
@@ -21593,7 +21593,7 @@
             "time": 0,
             "channel": 1,
             "note": 79,
-            "velocity": 88,
+            "velocity": 95,
             "ticks_absolute": 59136
         },
         {
@@ -21601,7 +21601,7 @@
             "time": 0,
             "channel": 0,
             "note": 85,
-            "velocity": 108,
+            "velocity": 115,
             "ticks_absolute": 59136
         },
         {
@@ -21609,7 +21609,7 @@
             "time": 96,
             "channel": 1,
             "note": 73,
-            "velocity": 87,
+            "velocity": 95,
             "ticks_absolute": 59232
         },
         {
@@ -21633,7 +21633,7 @@
             "time": 0,
             "channel": 0,
             "note": 87,
-            "velocity": 87,
+            "velocity": 95,
             "ticks_absolute": 59232
         },
         {
@@ -21641,7 +21641,7 @@
             "time": 96,
             "channel": 1,
             "note": 70,
-            "velocity": 86,
+            "velocity": 95,
             "ticks_absolute": 59328
         },
         {
@@ -21657,7 +21657,7 @@
             "time": 0,
             "channel": 0,
             "note": 85,
-            "velocity": 86,
+            "velocity": 95,
             "ticks_absolute": 59328
         },
         {
@@ -21673,7 +21673,7 @@
             "time": 96,
             "channel": 1,
             "note": 64,
-            "velocity": 85,
+            "velocity": 95,
             "ticks_absolute": 59424
         },
         {
@@ -21697,7 +21697,7 @@
             "time": 0,
             "channel": 0,
             "note": 94,
-            "velocity": 85,
+            "velocity": 95,
             "ticks_absolute": 59424
         },
         {
@@ -21743,7 +21743,7 @@
             "time": 0,
             "channel": 1,
             "note": 76,
-            "velocity": 85,
+            "velocity": 95,
             "ticks_absolute": 59520
         },
         {
@@ -21751,7 +21751,7 @@
             "time": 0,
             "channel": 0,
             "note": 82,
-            "velocity": 105,
+            "velocity": 115,
             "ticks_absolute": 59520
         },
         {
@@ -21767,7 +21767,7 @@
             "time": 96,
             "channel": 1,
             "note": 70,
-            "velocity": 84,
+            "velocity": 95,
             "ticks_absolute": 59616
         },
         {
@@ -21791,7 +21791,7 @@
             "time": 0,
             "channel": 0,
             "note": 84,
-            "velocity": 84,
+            "velocity": 95,
             "ticks_absolute": 59616
         },
         {
@@ -21799,7 +21799,7 @@
             "time": 96,
             "channel": 1,
             "note": 67,
-            "velocity": 83,
+            "velocity": 95,
             "ticks_absolute": 59712
         },
         {
@@ -21815,7 +21815,7 @@
             "time": 0,
             "channel": 0,
             "note": 82,
-            "velocity": 83,
+            "velocity": 95,
             "ticks_absolute": 59712
         },
         {
@@ -21831,7 +21831,7 @@
             "time": 96,
             "channel": 1,
             "note": 61,
-            "velocity": 81,
+            "velocity": 95,
             "ticks_absolute": 59808
         },
         {
@@ -21855,7 +21855,7 @@
             "time": 0,
             "channel": 0,
             "note": 91,
-            "velocity": 81,
+            "velocity": 95,
             "ticks_absolute": 59808
         },
         {
@@ -21901,7 +21901,7 @@
             "time": 0,
             "channel": 1,
             "note": 73,
-            "velocity": 81,
+            "velocity": 95,
             "ticks_absolute": 59904
         },
         {
@@ -21909,7 +21909,7 @@
             "time": 0,
             "channel": 0,
             "note": 79,
-            "velocity": 101,
+            "velocity": 115,
             "ticks_absolute": 59904
         },
         {
@@ -21925,7 +21925,7 @@
             "time": 96,
             "channel": 1,
             "note": 67,
-            "velocity": 80,
+            "velocity": 95,
             "ticks_absolute": 60000
         },
         {
@@ -21949,7 +21949,7 @@
             "time": 0,
             "channel": 0,
             "note": 80,
-            "velocity": 80,
+            "velocity": 95,
             "ticks_absolute": 60000
         },
         {
@@ -21957,7 +21957,7 @@
             "time": 96,
             "channel": 1,
             "note": 64,
-            "velocity": 79,
+            "velocity": 95,
             "ticks_absolute": 60096
         },
         {
@@ -21973,7 +21973,7 @@
             "time": 0,
             "channel": 0,
             "note": 79,
-            "velocity": 79,
+            "velocity": 95,
             "ticks_absolute": 60096
         },
         {
@@ -21989,7 +21989,7 @@
             "time": 96,
             "channel": 1,
             "note": 58,
-            "velocity": 78,
+            "velocity": 95,
             "ticks_absolute": 60192
         },
         {
@@ -22013,7 +22013,7 @@
             "time": 0,
             "channel": 0,
             "note": 88,
-            "velocity": 78,
+            "velocity": 95,
             "ticks_absolute": 60192
         },
         {
@@ -22051,7 +22051,7 @@
             "time": 0,
             "channel": 1,
             "note": 70,
-            "velocity": 78,
+            "velocity": 95,
             "ticks_absolute": 60288
         },
         {
@@ -22067,7 +22067,7 @@
             "time": 0,
             "channel": 0,
             "note": 76,
-            "velocity": 78,
+            "velocity": 95,
             "ticks_absolute": 60288
         },
         {
@@ -22083,7 +22083,7 @@
             "time": 96,
             "channel": 1,
             "note": 64,
-            "velocity": 77,
+            "velocity": 95,
             "ticks_absolute": 60384
         },
         {
@@ -22107,7 +22107,7 @@
             "time": 0,
             "channel": 0,
             "note": 78,
-            "velocity": 77,
+            "velocity": 95,
             "ticks_absolute": 60384
         },
         {
@@ -22115,7 +22115,7 @@
             "time": 96,
             "channel": 1,
             "note": 61,
-            "velocity": 76,
+            "velocity": 95,
             "ticks_absolute": 60480
         },
         {
@@ -22131,7 +22131,7 @@
             "time": 0,
             "channel": 0,
             "note": 76,
-            "velocity": 76,
+            "velocity": 95,
             "ticks_absolute": 60480
         },
         {
@@ -22147,7 +22147,7 @@
             "time": 96,
             "channel": 1,
             "note": 55,
-            "velocity": 75,
+            "velocity": 95,
             "ticks_absolute": 60576
         },
         {
@@ -22171,7 +22171,7 @@
             "time": 0,
             "channel": 0,
             "note": 85,
-            "velocity": 75,
+            "velocity": 95,
             "ticks_absolute": 60576
         },
         {
@@ -22209,7 +22209,7 @@
             "time": 0,
             "channel": 1,
             "note": 67,
-            "velocity": 75,
+            "velocity": 95,
             "ticks_absolute": 60672
         },
         {
@@ -22217,7 +22217,7 @@
             "time": 0,
             "channel": 0,
             "note": 73,
-            "velocity": 75,
+            "velocity": 95,
             "ticks_absolute": 60672
         },
         {
@@ -22241,7 +22241,7 @@
             "time": 96,
             "channel": 1,
             "note": 61,
-            "velocity": 74,
+            "velocity": 95,
             "ticks_absolute": 60768
         },
         {
@@ -22265,7 +22265,7 @@
             "time": 0,
             "channel": 0,
             "note": 75,
-            "velocity": 74,
+            "velocity": 95,
             "ticks_absolute": 60768
         },
         {
@@ -22273,7 +22273,7 @@
             "time": 96,
             "channel": 1,
             "note": 58,
-            "velocity": 73,
+            "velocity": 95,
             "ticks_absolute": 60864
         },
         {
@@ -22289,7 +22289,7 @@
             "time": 0,
             "channel": 0,
             "note": 73,
-            "velocity": 73,
+            "velocity": 95,
             "ticks_absolute": 60864
         },
         {
@@ -22305,7 +22305,7 @@
             "time": 96,
             "channel": 1,
             "note": 52,
-            "velocity": 72,
+            "velocity": 95,
             "ticks_absolute": 60960
         },
         {
@@ -22329,7 +22329,7 @@
             "time": 0,
             "channel": 0,
             "note": 82,
-            "velocity": 72,
+            "velocity": 95,
             "ticks_absolute": 60960
         },
         {
@@ -22375,7 +22375,7 @@
             "time": 0,
             "channel": 1,
             "note": 64,
-            "velocity": 72,
+            "velocity": 95,
             "ticks_absolute": 61056
         },
         {
@@ -22383,7 +22383,7 @@
             "time": 0,
             "channel": 0,
             "note": 70,
-            "velocity": 72,
+            "velocity": 95,
             "ticks_absolute": 61056
         },
         {
@@ -22399,7 +22399,7 @@
             "time": 96,
             "channel": 1,
             "note": 58,
-            "velocity": 71,
+            "velocity": 95,
             "ticks_absolute": 61152
         },
         {
@@ -22423,7 +22423,7 @@
             "time": 0,
             "channel": 0,
             "note": 72,
-            "velocity": 71,
+            "velocity": 95,
             "ticks_absolute": 61152
         },
         {
@@ -22431,7 +22431,7 @@
             "time": 96,
             "channel": 1,
             "note": 55,
-            "velocity": 70,
+            "velocity": 95,
             "ticks_absolute": 61248
         },
         {
@@ -22447,7 +22447,7 @@
             "time": 0,
             "channel": 0,
             "note": 70,
-            "velocity": 70,
+            "velocity": 95,
             "ticks_absolute": 61248
         },
         {
@@ -22463,7 +22463,7 @@
             "time": 96,
             "channel": 1,
             "note": 49,
-            "velocity": 69,
+            "velocity": 95,
             "ticks_absolute": 61344
         },
         {
@@ -22487,7 +22487,7 @@
             "time": 0,
             "channel": 0,
             "note": 79,
-            "velocity": 69,
+            "velocity": 95,
             "ticks_absolute": 61344
         },
         {
@@ -22533,7 +22533,7 @@
             "time": 0,
             "channel": 1,
             "note": 61,
-            "velocity": 69,
+            "velocity": 95,
             "ticks_absolute": 61440
         },
         {
@@ -22541,7 +22541,7 @@
             "time": 0,
             "channel": 0,
             "note": 67,
-            "velocity": 69,
+            "velocity": 95,
             "ticks_absolute": 61440
         },
         {
@@ -22557,7 +22557,7 @@
             "time": 96,
             "channel": 1,
             "note": 55,
-            "velocity": 68,
+            "velocity": 95,
             "ticks_absolute": 61536
         },
         {
@@ -22581,7 +22581,7 @@
             "time": 0,
             "channel": 0,
             "note": 68,
-            "velocity": 68,
+            "velocity": 95,
             "ticks_absolute": 61536
         },
         {
@@ -22589,7 +22589,7 @@
             "time": 96,
             "channel": 1,
             "note": 52,
-            "velocity": 67,
+            "velocity": 95,
             "ticks_absolute": 61632
         },
         {
@@ -22605,7 +22605,7 @@
             "time": 0,
             "channel": 0,
             "note": 67,
-            "velocity": 67,
+            "velocity": 95,
             "ticks_absolute": 61632
         },
         {
@@ -22621,7 +22621,7 @@
             "time": 96,
             "channel": 1,
             "note": 46,
-            "velocity": 66,
+            "velocity": 95,
             "ticks_absolute": 61728
         },
         {
@@ -22645,7 +22645,7 @@
             "time": 0,
             "channel": 0,
             "note": 76,
-            "velocity": 66,
+            "velocity": 95,
             "ticks_absolute": 61728
         },
         {
@@ -22683,7 +22683,7 @@
             "time": 0,
             "channel": 1,
             "note": 47,
-            "velocity": 66,
+            "velocity": 95,
             "ticks_absolute": 61824
         },
         {
@@ -22691,7 +22691,7 @@
             "time": 0,
             "channel": 0,
             "note": 63,
-            "velocity": 66,
+            "velocity": 95,
             "ticks_absolute": 61824
         },
         {
@@ -22723,7 +22723,7 @@
             "time": 0,
             "channel": 1,
             "note": 51,
-            "velocity": 70,
+            "velocity": 95,
             "ticks_absolute": 61920
         },
         {
@@ -22739,7 +22739,7 @@
             "time": 0,
             "channel": 0,
             "note": 75,
-            "velocity": 70,
+            "velocity": 95,
             "ticks_absolute": 61920
         },
         {
@@ -22755,7 +22755,7 @@
             "time": 0,
             "channel": 1,
             "note": 55,
-            "velocity": 74,
+            "velocity": 95,
             "ticks_absolute": 62016
         },
         {
@@ -22771,7 +22771,7 @@
             "time": 0,
             "channel": 0,
             "note": 76,
-            "velocity": 74,
+            "velocity": 95,
             "ticks_absolute": 62016
         },
         {
@@ -22787,7 +22787,7 @@
             "time": 0,
             "channel": 1,
             "note": 56,
-            "velocity": 78,
+            "velocity": 95,
             "ticks_absolute": 62112
         },
         {
@@ -22795,7 +22795,7 @@
             "time": 0,
             "channel": 0,
             "note": 75,
-            "velocity": 78,
+            "velocity": 95,
             "ticks_absolute": 62112
         },
         {
@@ -22841,7 +22841,7 @@
             "time": 0,
             "channel": 1,
             "note": 58,
-            "velocity": 78,
+            "velocity": 95,
             "ticks_absolute": 62208
         },
         {
@@ -22849,7 +22849,7 @@
             "time": 0,
             "channel": 0,
             "note": 73,
-            "velocity": 78,
+            "velocity": 95,
             "ticks_absolute": 62208
         },
         {
@@ -22881,7 +22881,7 @@
             "time": 0,
             "channel": 1,
             "note": 59,
-            "velocity": 83,
+            "velocity": 95,
             "ticks_absolute": 62304
         },
         {
@@ -22889,7 +22889,7 @@
             "time": 0,
             "channel": 0,
             "note": 71,
-            "velocity": 83,
+            "velocity": 95,
             "ticks_absolute": 62304
         },
         {
@@ -22913,7 +22913,7 @@
             "time": 0,
             "channel": 1,
             "note": 61,
-            "velocity": 87,
+            "velocity": 95,
             "ticks_absolute": 62400
         },
         {
@@ -22921,7 +22921,7 @@
             "time": 0,
             "channel": 0,
             "note": 70,
-            "velocity": 87,
+            "velocity": 95,
             "ticks_absolute": 62400
         },
         {
@@ -22945,7 +22945,7 @@
             "time": 0,
             "channel": 1,
             "note": 63,
-            "velocity": 91,
+            "velocity": 95,
             "ticks_absolute": 62496
         },
         {
@@ -22953,7 +22953,7 @@
             "time": 0,
             "channel": 0,
             "note": 68,
-            "velocity": 91,
+            "velocity": 95,
             "ticks_absolute": 62496
         },
         {
@@ -23007,7 +23007,7 @@
             "time": 0,
             "channel": 1,
             "note": 64,
-            "velocity": 95,
+            "velocity": 96,
             "ticks_absolute": 62592
         },
         {
@@ -23015,7 +23015,7 @@
             "time": 0,
             "channel": 0,
             "note": 67,
-            "velocity": 95,
+            "velocity": 96,
             "ticks_absolute": 62592
         },
         {
@@ -23031,7 +23031,7 @@
             "time": 96,
             "channel": 1,
             "note": 58,
-            "velocity": 90,
+            "velocity": 96,
             "ticks_absolute": 62688
         },
         {
@@ -23055,7 +23055,7 @@
             "time": 0,
             "channel": 0,
             "note": 68,
-            "velocity": 90,
+            "velocity": 96,
             "ticks_absolute": 62688
         },
         {
@@ -23063,7 +23063,7 @@
             "time": 96,
             "channel": 1,
             "note": 55,
-            "velocity": 85,
+            "velocity": 96,
             "ticks_absolute": 62784
         },
         {
@@ -23079,7 +23079,7 @@
             "time": 0,
             "channel": 0,
             "note": 67,
-            "velocity": 85,
+            "velocity": 96,
             "ticks_absolute": 62784
         },
         {
@@ -23095,7 +23095,7 @@
             "time": 96,
             "channel": 1,
             "note": 49,
-            "velocity": 80,
+            "velocity": 96,
             "ticks_absolute": 62880
         },
         {
@@ -23119,7 +23119,7 @@
             "time": 0,
             "channel": 0,
             "note": 76,
-            "velocity": 80,
+            "velocity": 96,
             "ticks_absolute": 62880
         },
         {
@@ -23165,7 +23165,7 @@
             "time": 0,
             "channel": 1,
             "note": 61,
-            "velocity": 80,
+            "velocity": 96,
             "ticks_absolute": 62976
         },
         {
@@ -23173,7 +23173,7 @@
             "time": 0,
             "channel": 0,
             "note": 64,
-            "velocity": 80,
+            "velocity": 96,
             "ticks_absolute": 62976
         },
         {
@@ -23189,7 +23189,7 @@
             "time": 96,
             "channel": 1,
             "note": 55,
-            "velocity": 76,
+            "velocity": 96,
             "ticks_absolute": 63072
         },
         {
@@ -23213,7 +23213,7 @@
             "time": 0,
             "channel": 0,
             "note": 66,
-            "velocity": 76,
+            "velocity": 96,
             "ticks_absolute": 63072
         },
         {
@@ -23221,7 +23221,7 @@
             "time": 96,
             "channel": 1,
             "note": 52,
-            "velocity": 71,
+            "velocity": 96,
             "ticks_absolute": 63168
         },
         {
@@ -23237,7 +23237,7 @@
             "time": 0,
             "channel": 0,
             "note": 64,
-            "velocity": 71,
+            "velocity": 96,
             "ticks_absolute": 63168
         },
         {
@@ -23253,7 +23253,7 @@
             "time": 96,
             "channel": 1,
             "note": 46,
-            "velocity": 66,
+            "velocity": 96,
             "ticks_absolute": 63264
         },
         {
@@ -23277,7 +23277,7 @@
             "time": 0,
             "channel": 0,
             "note": 73,
-            "velocity": 66,
+            "velocity": 96,
             "ticks_absolute": 63264
         },
         {
@@ -23315,7 +23315,7 @@
             "time": 0,
             "channel": 1,
             "note": 47,
-            "velocity": 66,
+            "velocity": 96,
             "ticks_absolute": 63360
         },
         {
@@ -23323,7 +23323,7 @@
             "time": 0,
             "channel": 0,
             "note": 63,
-            "velocity": 66,
+            "velocity": 96,
             "ticks_absolute": 63360
         },
         {
@@ -23355,7 +23355,7 @@
             "time": 0,
             "channel": 1,
             "note": 51,
-            "velocity": 70,
+            "velocity": 96,
             "ticks_absolute": 63456
         },
         {
@@ -23371,7 +23371,7 @@
             "time": 0,
             "channel": 0,
             "note": 75,
-            "velocity": 70,
+            "velocity": 96,
             "ticks_absolute": 63456
         },
         {
@@ -23387,7 +23387,7 @@
             "time": 0,
             "channel": 1,
             "note": 55,
-            "velocity": 74,
+            "velocity": 97,
             "ticks_absolute": 63552
         },
         {
@@ -23403,7 +23403,7 @@
             "time": 0,
             "channel": 0,
             "note": 76,
-            "velocity": 74,
+            "velocity": 97,
             "ticks_absolute": 63552
         },
         {
@@ -23419,7 +23419,7 @@
             "time": 0,
             "channel": 1,
             "note": 56,
-            "velocity": 78,
+            "velocity": 97,
             "ticks_absolute": 63648
         },
         {
@@ -23427,7 +23427,7 @@
             "time": 0,
             "channel": 0,
             "note": 75,
-            "velocity": 78,
+            "velocity": 97,
             "ticks_absolute": 63648
         },
         {
@@ -23473,7 +23473,7 @@
             "time": 0,
             "channel": 1,
             "note": 58,
-            "velocity": 78,
+            "velocity": 97,
             "ticks_absolute": 63744
         },
         {
@@ -23481,7 +23481,7 @@
             "time": 0,
             "channel": 0,
             "note": 73,
-            "velocity": 78,
+            "velocity": 97,
             "ticks_absolute": 63744
         },
         {
@@ -23513,7 +23513,7 @@
             "time": 0,
             "channel": 1,
             "note": 59,
-            "velocity": 83,
+            "velocity": 97,
             "ticks_absolute": 63840
         },
         {
@@ -23521,7 +23521,7 @@
             "time": 0,
             "channel": 0,
             "note": 71,
-            "velocity": 83,
+            "velocity": 97,
             "ticks_absolute": 63840
         },
         {
@@ -23545,7 +23545,7 @@
             "time": 0,
             "channel": 1,
             "note": 61,
-            "velocity": 87,
+            "velocity": 97,
             "ticks_absolute": 63936
         },
         {
@@ -23553,7 +23553,7 @@
             "time": 0,
             "channel": 0,
             "note": 70,
-            "velocity": 87,
+            "velocity": 97,
             "ticks_absolute": 63936
         },
         {
@@ -23577,7 +23577,7 @@
             "time": 0,
             "channel": 1,
             "note": 63,
-            "velocity": 91,
+            "velocity": 97,
             "ticks_absolute": 64032
         },
         {
@@ -23585,7 +23585,7 @@
             "time": 0,
             "channel": 0,
             "note": 68,
-            "velocity": 91,
+            "velocity": 97,
             "ticks_absolute": 64032
         },
         {
@@ -23639,7 +23639,7 @@
             "time": 0,
             "channel": 1,
             "note": 66,
-            "velocity": 95,
+            "velocity": 97,
             "ticks_absolute": 64128
         },
         {
@@ -23655,7 +23655,7 @@
             "time": 0,
             "channel": 0,
             "note": 69,
-            "velocity": 95,
+            "velocity": 97,
             "ticks_absolute": 64128
         },
         {
@@ -23663,7 +23663,7 @@
             "time": 96,
             "channel": 1,
             "note": 60,
-            "velocity": 90,
+            "velocity": 97,
             "ticks_absolute": 64224
         },
         {
@@ -23687,7 +23687,7 @@
             "time": 0,
             "channel": 0,
             "note": 70,
-            "velocity": 90,
+            "velocity": 97,
             "ticks_absolute": 64224
         },
         {
@@ -23695,7 +23695,7 @@
             "time": 96,
             "channel": 1,
             "note": 57,
-            "velocity": 85,
+            "velocity": 97,
             "ticks_absolute": 64320
         },
         {
@@ -23711,7 +23711,7 @@
             "time": 0,
             "channel": 0,
             "note": 69,
-            "velocity": 85,
+            "velocity": 97,
             "ticks_absolute": 64320
         },
         {
@@ -23727,7 +23727,7 @@
             "time": 96,
             "channel": 1,
             "note": 51,
-            "velocity": 80,
+            "velocity": 97,
             "ticks_absolute": 64416
         },
         {
@@ -23751,7 +23751,7 @@
             "time": 0,
             "channel": 0,
             "note": 78,
-            "velocity": 80,
+            "velocity": 97,
             "ticks_absolute": 64416
         },
         {
@@ -23797,7 +23797,7 @@
             "time": 0,
             "channel": 1,
             "note": 63,
-            "velocity": 80,
+            "velocity": 97,
             "ticks_absolute": 64512
         },
         {
@@ -23805,7 +23805,7 @@
             "time": 0,
             "channel": 0,
             "note": 66,
-            "velocity": 80,
+            "velocity": 97,
             "ticks_absolute": 64512
         },
         {
@@ -23821,7 +23821,7 @@
             "time": 96,
             "channel": 1,
             "note": 57,
-            "velocity": 76,
+            "velocity": 98,
             "ticks_absolute": 64608
         },
         {
@@ -23845,7 +23845,7 @@
             "time": 0,
             "channel": 0,
             "note": 68,
-            "velocity": 76,
+            "velocity": 98,
             "ticks_absolute": 64608
         },
         {
@@ -23853,7 +23853,7 @@
             "time": 96,
             "channel": 1,
             "note": 54,
-            "velocity": 71,
+            "velocity": 98,
             "ticks_absolute": 64704
         },
         {
@@ -23869,7 +23869,7 @@
             "time": 0,
             "channel": 0,
             "note": 66,
-            "velocity": 71,
+            "velocity": 98,
             "ticks_absolute": 64704
         },
         {
@@ -23885,7 +23885,7 @@
             "time": 96,
             "channel": 1,
             "note": 48,
-            "velocity": 66,
+            "velocity": 98,
             "ticks_absolute": 64800
         },
         {
@@ -23909,7 +23909,7 @@
             "time": 0,
             "channel": 0,
             "note": 75,
-            "velocity": 66,
+            "velocity": 98,
             "ticks_absolute": 64800
         },
         {
@@ -23947,7 +23947,7 @@
             "time": 0,
             "channel": 1,
             "note": 49,
-            "velocity": 66,
+            "velocity": 98,
             "ticks_absolute": 64896
         },
         {
@@ -23955,7 +23955,7 @@
             "time": 0,
             "channel": 0,
             "note": 65,
-            "velocity": 66,
+            "velocity": 98,
             "ticks_absolute": 64896
         },
         {
@@ -23987,7 +23987,7 @@
             "time": 0,
             "channel": 1,
             "note": 53,
-            "velocity": 70,
+            "velocity": 98,
             "ticks_absolute": 64992
         },
         {
@@ -24003,7 +24003,7 @@
             "time": 0,
             "channel": 0,
             "note": 77,
-            "velocity": 70,
+            "velocity": 98,
             "ticks_absolute": 64992
         },
         {
@@ -24019,7 +24019,7 @@
             "time": 0,
             "channel": 1,
             "note": 57,
-            "velocity": 74,
+            "velocity": 98,
             "ticks_absolute": 65088
         },
         {
@@ -24035,7 +24035,7 @@
             "time": 0,
             "channel": 0,
             "note": 78,
-            "velocity": 74,
+            "velocity": 98,
             "ticks_absolute": 65088
         },
         {
@@ -24051,7 +24051,7 @@
             "time": 0,
             "channel": 1,
             "note": 58,
-            "velocity": 78,
+            "velocity": 98,
             "ticks_absolute": 65184
         },
         {
@@ -24059,7 +24059,7 @@
             "time": 0,
             "channel": 0,
             "note": 77,
-            "velocity": 78,
+            "velocity": 98,
             "ticks_absolute": 65184
         },
         {
@@ -24105,7 +24105,7 @@
             "time": 0,
             "channel": 1,
             "note": 60,
-            "velocity": 78,
+            "velocity": 98,
             "ticks_absolute": 65280
         },
         {
@@ -24113,7 +24113,7 @@
             "time": 0,
             "channel": 0,
             "note": 75,
-            "velocity": 78,
+            "velocity": 98,
             "ticks_absolute": 65280
         },
         {
@@ -24145,7 +24145,7 @@
             "time": 0,
             "channel": 1,
             "note": 61,
-            "velocity": 83,
+            "velocity": 98,
             "ticks_absolute": 65376
         },
         {
@@ -24153,7 +24153,7 @@
             "time": 0,
             "channel": 0,
             "note": 73,
-            "velocity": 83,
+            "velocity": 98,
             "ticks_absolute": 65376
         },
         {
@@ -24177,7 +24177,7 @@
             "time": 0,
             "channel": 1,
             "note": 63,
-            "velocity": 87,
+            "velocity": 98,
             "ticks_absolute": 65472
         },
         {
@@ -24185,7 +24185,7 @@
             "time": 0,
             "channel": 0,
             "note": 72,
-            "velocity": 87,
+            "velocity": 98,
             "ticks_absolute": 65472
         },
         {
@@ -24209,7 +24209,7 @@
             "time": 0,
             "channel": 1,
             "note": 65,
-            "velocity": 91,
+            "velocity": 98,
             "ticks_absolute": 65568
         },
         {
@@ -24217,7 +24217,7 @@
             "time": 0,
             "channel": 0,
             "note": 70,
-            "velocity": 91,
+            "velocity": 98,
             "ticks_absolute": 65568
         },
         {
@@ -24271,7 +24271,7 @@
             "time": 0,
             "channel": 1,
             "note": 68,
-            "velocity": 95,
+            "velocity": 99,
             "ticks_absolute": 65664
         },
         {
@@ -24287,7 +24287,7 @@
             "time": 0,
             "channel": 0,
             "note": 71,
-            "velocity": 95,
+            "velocity": 99,
             "ticks_absolute": 65664
         },
         {
@@ -24295,7 +24295,7 @@
             "time": 96,
             "channel": 1,
             "note": 62,
-            "velocity": 91,
+            "velocity": 99,
             "ticks_absolute": 65760
         },
         {
@@ -24319,7 +24319,7 @@
             "time": 0,
             "channel": 0,
             "note": 73,
-            "velocity": 91,
+            "velocity": 99,
             "ticks_absolute": 65760
         },
         {
@@ -24327,7 +24327,7 @@
             "time": 96,
             "channel": 1,
             "note": 59,
-            "velocity": 87,
+            "velocity": 99,
             "ticks_absolute": 65856
         },
         {
@@ -24343,7 +24343,7 @@
             "time": 0,
             "channel": 0,
             "note": 71,
-            "velocity": 87,
+            "velocity": 99,
             "ticks_absolute": 65856
         },
         {
@@ -24359,7 +24359,7 @@
             "time": 96,
             "channel": 1,
             "note": 53,
-            "velocity": 84,
+            "velocity": 99,
             "ticks_absolute": 65952
         },
         {
@@ -24383,7 +24383,7 @@
             "time": 0,
             "channel": 0,
             "note": 80,
-            "velocity": 84,
+            "velocity": 99,
             "ticks_absolute": 65952
         },
         {
@@ -24429,7 +24429,7 @@
             "time": 0,
             "channel": 1,
             "note": 65,
-            "velocity": 84,
+            "velocity": 99,
             "ticks_absolute": 66048
         },
         {
@@ -24437,7 +24437,7 @@
             "time": 0,
             "channel": 0,
             "note": 68,
-            "velocity": 84,
+            "velocity": 99,
             "ticks_absolute": 66048
         },
         {
@@ -24453,7 +24453,7 @@
             "time": 96,
             "channel": 1,
             "note": 59,
-            "velocity": 80,
+            "velocity": 99,
             "ticks_absolute": 66144
         },
         {
@@ -24477,7 +24477,7 @@
             "time": 0,
             "channel": 0,
             "note": 70,
-            "velocity": 80,
+            "velocity": 99,
             "ticks_absolute": 66144
         },
         {
@@ -24485,7 +24485,7 @@
             "time": 96,
             "channel": 1,
             "note": 56,
-            "velocity": 76,
+            "velocity": 99,
             "ticks_absolute": 66240
         },
         {
@@ -24501,7 +24501,7 @@
             "time": 0,
             "channel": 0,
             "note": 68,
-            "velocity": 76,
+            "velocity": 99,
             "ticks_absolute": 66240
         },
         {
@@ -24517,7 +24517,7 @@
             "time": 96,
             "channel": 1,
             "note": 50,
-            "velocity": 73,
+            "velocity": 99,
             "ticks_absolute": 66336
         },
         {
@@ -24541,7 +24541,7 @@
             "time": 0,
             "channel": 0,
             "note": 77,
-            "velocity": 73,
+            "velocity": 99,
             "ticks_absolute": 66336
         },
         {
@@ -24579,7 +24579,7 @@
             "time": 0,
             "channel": 1,
             "note": 69,
-            "velocity": 73,
+            "velocity": 99,
             "ticks_absolute": 66432
         },
         {
@@ -24587,7 +24587,7 @@
             "time": 0,
             "channel": 0,
             "note": 72,
-            "velocity": 73,
+            "velocity": 99,
             "ticks_absolute": 66432
         },
         {
@@ -24611,7 +24611,7 @@
             "time": 96,
             "channel": 1,
             "note": 63,
-            "velocity": 74,
+            "velocity": 99,
             "ticks_absolute": 66528
         },
         {
@@ -24635,7 +24635,7 @@
             "time": 0,
             "channel": 0,
             "note": 73,
-            "velocity": 74,
+            "velocity": 99,
             "ticks_absolute": 66528
         },
         {
@@ -24643,7 +24643,7 @@
             "time": 96,
             "channel": 1,
             "note": 60,
-            "velocity": 76,
+            "velocity": 100,
             "ticks_absolute": 66624
         },
         {
@@ -24659,7 +24659,7 @@
             "time": 0,
             "channel": 0,
             "note": 72,
-            "velocity": 76,
+            "velocity": 100,
             "ticks_absolute": 66624
         },
         {
@@ -24675,7 +24675,7 @@
             "time": 96,
             "channel": 1,
             "note": 54,
-            "velocity": 78,
+            "velocity": 100,
             "ticks_absolute": 66720
         },
         {
@@ -24699,7 +24699,7 @@
             "time": 0,
             "channel": 0,
             "note": 81,
-            "velocity": 78,
+            "velocity": 100,
             "ticks_absolute": 66720
         },
         {
@@ -24737,7 +24737,7 @@
             "time": 0,
             "channel": 1,
             "note": 66,
-            "velocity": 80,
+            "velocity": 100,
             "ticks_absolute": 66816
         },
         {
@@ -24745,7 +24745,7 @@
             "time": 0,
             "channel": 0,
             "note": 69,
-            "velocity": 80,
+            "velocity": 100,
             "ticks_absolute": 66816
         },
         {
@@ -24769,7 +24769,7 @@
             "time": 96,
             "channel": 1,
             "note": 60,
-            "velocity": 81,
+            "velocity": 100,
             "ticks_absolute": 66912
         },
         {
@@ -24793,7 +24793,7 @@
             "time": 0,
             "channel": 0,
             "note": 70,
-            "velocity": 81,
+            "velocity": 100,
             "ticks_absolute": 66912
         },
         {
@@ -24801,7 +24801,7 @@
             "time": 96,
             "channel": 1,
             "note": 57,
-            "velocity": 83,
+            "velocity": 100,
             "ticks_absolute": 67008
         },
         {
@@ -24817,7 +24817,7 @@
             "time": 0,
             "channel": 0,
             "note": 69,
-            "velocity": 83,
+            "velocity": 100,
             "ticks_absolute": 67008
         },
         {
@@ -24833,7 +24833,7 @@
             "time": 96,
             "channel": 1,
             "note": 51,
-            "velocity": 85,
+            "velocity": 100,
             "ticks_absolute": 67104
         },
         {
@@ -24857,7 +24857,7 @@
             "time": 0,
             "channel": 0,
             "note": 78,
-            "velocity": 85,
+            "velocity": 100,
             "ticks_absolute": 67104
         },
         {
@@ -24903,7 +24903,7 @@
             "time": 0,
             "channel": 1,
             "note": 70,
-            "velocity": 87,
+            "velocity": 100,
             "ticks_absolute": 67200
         },
         {
@@ -24911,7 +24911,7 @@
             "time": 0,
             "channel": 0,
             "note": 73,
-            "velocity": 87,
+            "velocity": 100,
             "ticks_absolute": 67200
         },
         {
@@ -24927,7 +24927,7 @@
             "time": 96,
             "channel": 1,
             "note": 64,
-            "velocity": 89,
+            "velocity": 100,
             "ticks_absolute": 67296
         },
         {
@@ -24951,7 +24951,7 @@
             "time": 0,
             "channel": 0,
             "note": 75,
-            "velocity": 89,
+            "velocity": 100,
             "ticks_absolute": 67296
         },
         {
@@ -24959,7 +24959,7 @@
             "time": 96,
             "channel": 1,
             "note": 61,
-            "velocity": 90,
+            "velocity": 100,
             "ticks_absolute": 67392
         },
         {
@@ -24975,7 +24975,7 @@
             "time": 0,
             "channel": 0,
             "note": 73,
-            "velocity": 90,
+            "velocity": 100,
             "ticks_absolute": 67392
         },
         {
@@ -24991,7 +24991,7 @@
             "time": 96,
             "channel": 1,
             "note": 55,
-            "velocity": 92,
+            "velocity": 101,
             "ticks_absolute": 67488
         },
         {
@@ -25015,7 +25015,7 @@
             "time": 0,
             "channel": 0,
             "note": 82,
-            "velocity": 92,
+            "velocity": 101,
             "ticks_absolute": 67488
         },
         {
@@ -25061,7 +25061,7 @@
             "time": 0,
             "channel": 1,
             "note": 67,
-            "velocity": 94,
+            "velocity": 101,
             "ticks_absolute": 67584
         },
         {
@@ -25069,7 +25069,7 @@
             "time": 0,
             "channel": 0,
             "note": 70,
-            "velocity": 94,
+            "velocity": 101,
             "ticks_absolute": 67584
         },
         {
@@ -25085,7 +25085,7 @@
             "time": 96,
             "channel": 1,
             "note": 61,
-            "velocity": 96,
+            "velocity": 101,
             "ticks_absolute": 67680
         },
         {
@@ -25109,7 +25109,7 @@
             "time": 0,
             "channel": 0,
             "note": 72,
-            "velocity": 96,
+            "velocity": 101,
             "ticks_absolute": 67680
         },
         {
@@ -25117,7 +25117,7 @@
             "time": 96,
             "channel": 1,
             "note": 58,
-            "velocity": 98,
+            "velocity": 101,
             "ticks_absolute": 67776
         },
         {
@@ -25133,7 +25133,7 @@
             "time": 0,
             "channel": 0,
             "note": 70,
-            "velocity": 98,
+            "velocity": 101,
             "ticks_absolute": 67776
         },
         {
@@ -25149,7 +25149,7 @@
             "time": 96,
             "channel": 1,
             "note": 52,
-            "velocity": 99,
+            "velocity": 101,
             "ticks_absolute": 67872
         },
         {
@@ -25173,7 +25173,7 @@
             "time": 0,
             "channel": 0,
             "note": 79,
-            "velocity": 99,
+            "velocity": 101,
             "ticks_absolute": 67872
         },
         {
@@ -26331,7 +26331,7 @@
             "time": 0,
             "channel": 1,
             "note": 36,
-            "velocity": 127,
+            "velocity": 90,
             "ticks_absolute": 71040
         },
         {
@@ -26347,7 +26347,7 @@
             "time": 0,
             "channel": 1,
             "note": 48,
-            "velocity": 127,
+            "velocity": 90,
             "ticks_absolute": 71040
         },
         {
@@ -26363,7 +26363,7 @@
             "time": 0,
             "channel": 0,
             "note": 56,
-            "velocity": 127,
+            "velocity": 90,
             "ticks_absolute": 71040
         },
         {
@@ -26379,7 +26379,7 @@
             "time": 0,
             "channel": 0,
             "note": 63,
-            "velocity": 127,
+            "velocity": 90,
             "ticks_absolute": 71040
         },
         {
@@ -26387,7 +26387,7 @@
             "time": 0,
             "channel": 0,
             "note": 66,
-            "velocity": 127,
+            "velocity": 90,
             "ticks_absolute": 71040
         },
         {
@@ -26395,7 +26395,7 @@
             "time": 0,
             "channel": 0,
             "note": 68,
-            "velocity": 127,
+            "velocity": 90,
             "ticks_absolute": 71040
         },
         {
@@ -28135,16 +28135,16 @@
             "ticks_absolute": 77184
         },
         {
-            "type": "note_off",
-            "time": 96,
-            "channel": 1,
-            "note": 37,
-            "velocity": 0,
-            "ticks_absolute": 77280
+            "type": "note_on",
+            "time": 0,
+            "channel": 0,
+            "note": 85,
+            "velocity": 95,
+            "ticks_absolute": 77184
         },
         {
             "type": "note_off",
-            "time": 0,
+            "time": 96,
             "channel": 0,
             "note": 73,
             "velocity": 0,
@@ -28159,8 +28159,24 @@
             "ticks_absolute": 77280
         },
         {
-            "type": "note_on",
+            "type": "note_off",
+            "time": 0,
+            "channel": 0,
+            "note": 85,
+            "velocity": 0,
+            "ticks_absolute": 77280
+        },
+        {
+            "type": "note_off",
             "time": 96,
+            "channel": 1,
+            "note": 37,
+            "velocity": 0,
+            "ticks_absolute": 77376
+        },
+        {
+            "type": "note_on",
+            "time": 0,
             "channel": 0,
             "note": 72,
             "velocity": 95,
@@ -28633,6 +28649,22 @@
         {
             "type": "note_off",
             "time": 96,
+            "channel": 1,
+            "note": 61,
+            "velocity": 0,
+            "ticks_absolute": 78816
+        },
+        {
+            "type": "note_off",
+            "time": 0,
+            "channel": 1,
+            "note": 64,
+            "velocity": 0,
+            "ticks_absolute": 78816
+        },
+        {
+            "type": "note_off",
+            "time": 0,
             "channel": 0,
             "note": 80,
             "velocity": 0,
@@ -28647,24 +28679,8 @@
             "ticks_absolute": 78816
         },
         {
-            "type": "note_off",
-            "time": 96,
-            "channel": 1,
-            "note": 61,
-            "velocity": 0,
-            "ticks_absolute": 78912
-        },
-        {
-            "type": "note_off",
-            "time": 0,
-            "channel": 1,
-            "note": 64,
-            "velocity": 0,
-            "ticks_absolute": 78912
-        },
-        {
             "type": "note_on",
-            "time": 0,
+            "time": 96,
             "channel": 0,
             "note": 80,
             "velocity": 95,
@@ -29169,6 +29185,14 @@
         {
             "type": "note_on",
             "time": 0,
+            "channel": 0,
+            "note": 73,
+            "velocity": 115,
+            "ticks_absolute": 80256
+        },
+        {
+            "type": "note_on",
+            "time": 0,
             "channel": 9,
             "note": 75,
             "velocity": 90,
@@ -29207,6 +29231,14 @@
             "ticks_absolute": 80352
         },
         {
+            "type": "note_off",
+            "time": 0,
+            "channel": 0,
+            "note": 73,
+            "velocity": 0,
+            "ticks_absolute": 80352
+        },
+        {
             "type": "note_on",
             "time": 0,
             "channel": 0,
@@ -29215,10 +29247,34 @@
             "ticks_absolute": 80352
         },
         {
+            "type": "note_on",
+            "time": 96,
+            "channel": 0,
+            "note": 88,
+            "velocity": 95,
+            "ticks_absolute": 80448
+        },
+        {
             "type": "note_off",
-            "time": 192,
+            "time": 96,
             "channel": 0,
             "note": 80,
+            "velocity": 0,
+            "ticks_absolute": 80544
+        },
+        {
+            "type": "note_on",
+            "time": 0,
+            "channel": 0,
+            "note": 81,
+            "velocity": 95,
+            "ticks_absolute": 80544
+        },
+        {
+            "type": "note_off",
+            "time": 0,
+            "channel": 0,
+            "note": 88,
             "velocity": 0,
             "ticks_absolute": 80544
         },
@@ -29269,10 +29325,26 @@
             "ticks_absolute": 80640
         },
         {
+            "type": "note_on",
+            "time": 0,
+            "channel": 0,
+            "note": 72,
+            "velocity": 115,
+            "ticks_absolute": 80640
+        },
+        {
             "type": "note_off",
             "time": 0,
             "channel": 9,
             "note": 75,
+            "velocity": 0,
+            "ticks_absolute": 80640
+        },
+        {
+            "type": "note_off",
+            "time": 0,
+            "channel": 0,
+            "note": 81,
             "velocity": 0,
             "ticks_absolute": 80640
         },
@@ -29301,6 +29373,14 @@
             "ticks_absolute": 80736
         },
         {
+            "type": "note_off",
+            "time": 0,
+            "channel": 0,
+            "note": 72,
+            "velocity": 0,
+            "ticks_absolute": 80736
+        },
+        {
             "type": "note_on",
             "time": 0,
             "channel": 0,
@@ -29309,10 +29389,34 @@
             "ticks_absolute": 80736
         },
         {
+            "type": "note_on",
+            "time": 96,
+            "channel": 0,
+            "note": 87,
+            "velocity": 95,
+            "ticks_absolute": 80832
+        },
+        {
             "type": "note_off",
-            "time": 192,
+            "time": 96,
             "channel": 0,
             "note": 78,
+            "velocity": 0,
+            "ticks_absolute": 80928
+        },
+        {
+            "type": "note_on",
+            "time": 0,
+            "channel": 0,
+            "note": 80,
+            "velocity": 95,
+            "ticks_absolute": 80928
+        },
+        {
+            "type": "note_off",
+            "time": 0,
+            "channel": 0,
+            "note": 87,
             "velocity": 0,
             "ticks_absolute": 80928
         },
@@ -29371,6 +29475,22 @@
             "ticks_absolute": 81024
         },
         {
+            "type": "note_on",
+            "time": 0,
+            "channel": 0,
+            "note": 68,
+            "velocity": 115,
+            "ticks_absolute": 81024
+        },
+        {
+            "type": "note_off",
+            "time": 0,
+            "channel": 0,
+            "note": 80,
+            "velocity": 0,
+            "ticks_absolute": 81024
+        },
+        {
             "type": "note_off",
             "time": 96,
             "channel": 1,
@@ -29395,6 +29515,14 @@
             "ticks_absolute": 81120
         },
         {
+            "type": "note_off",
+            "time": 0,
+            "channel": 0,
+            "note": 68,
+            "velocity": 0,
+            "ticks_absolute": 81120
+        },
+        {
             "type": "note_on",
             "time": 0,
             "channel": 0,
@@ -29403,10 +29531,34 @@
             "ticks_absolute": 81120
         },
         {
+            "type": "note_on",
+            "time": 96,
+            "channel": 0,
+            "note": 85,
+            "velocity": 95,
+            "ticks_absolute": 81216
+        },
+        {
             "type": "note_off",
-            "time": 192,
+            "time": 96,
             "channel": 0,
             "note": 76,
+            "velocity": 0,
+            "ticks_absolute": 81312
+        },
+        {
+            "type": "note_on",
+            "time": 0,
+            "channel": 0,
+            "note": 78,
+            "velocity": 95,
+            "ticks_absolute": 81312
+        },
+        {
+            "type": "note_off",
+            "time": 0,
+            "channel": 0,
+            "note": 85,
             "velocity": 0,
             "ticks_absolute": 81312
         },
@@ -29458,17 +29610,81 @@
         },
         {
             "type": "note_on",
+            "time": 0,
+            "channel": 0,
+            "note": 68,
+            "velocity": 115,
+            "ticks_absolute": 81408
+        },
+        {
+            "type": "note_off",
+            "time": 0,
+            "channel": 0,
+            "note": 78,
+            "velocity": 0,
+            "ticks_absolute": 81408
+        },
+        {
+            "type": "note_off",
             "time": 96,
+            "channel": 1,
+            "note": 44,
+            "velocity": 0,
+            "ticks_absolute": 81504
+        },
+        {
+            "type": "note_off",
+            "time": 0,
+            "channel": 1,
+            "note": 56,
+            "velocity": 0,
+            "ticks_absolute": 81504
+        },
+        {
+            "type": "note_off",
+            "time": 0,
+            "channel": 0,
+            "note": 68,
+            "velocity": 0,
+            "ticks_absolute": 81504
+        },
+        {
+            "type": "note_on",
+            "time": 0,
             "channel": 0,
             "note": 75,
             "velocity": 95,
             "ticks_absolute": 81504
         },
         {
+            "type": "note_on",
+            "time": 96,
+            "channel": 0,
+            "note": 84,
+            "velocity": 95,
+            "ticks_absolute": 81600
+        },
+        {
             "type": "note_off",
-            "time": 192,
+            "time": 96,
             "channel": 0,
             "note": 75,
+            "velocity": 0,
+            "ticks_absolute": 81696
+        },
+        {
+            "type": "note_on",
+            "time": 0,
+            "channel": 0,
+            "note": 76,
+            "velocity": 95,
+            "ticks_absolute": 81696
+        },
+        {
+            "type": "note_off",
+            "time": 0,
+            "channel": 0,
+            "note": 84,
             "velocity": 0,
             "ticks_absolute": 81696
         },
@@ -29503,14 +29719,6 @@
             "ticks_absolute": 81792
         },
         {
-            "type": "note_off",
-            "time": 0,
-            "channel": 1,
-            "note": 44,
-            "velocity": 0,
-            "ticks_absolute": 81792
-        },
-        {
             "type": "note_on",
             "time": 0,
             "channel": 1,
@@ -29519,19 +29727,11 @@
             "ticks_absolute": 81792
         },
         {
-            "type": "note_off",
-            "time": 0,
-            "channel": 1,
-            "note": 56,
-            "velocity": 0,
-            "ticks_absolute": 81792
-        },
-        {
             "type": "note_on",
             "time": 0,
             "channel": 0,
             "note": 73,
-            "velocity": 127,
+            "velocity": 99,
             "ticks_absolute": 81792
         },
         {
@@ -29543,16 +29743,40 @@
             "ticks_absolute": 81792
         },
         {
+            "type": "note_off",
+            "time": 0,
+            "channel": 0,
+            "note": 76,
+            "velocity": 0,
+            "ticks_absolute": 81792
+        },
+        {
             "type": "note_on",
             "time": 0,
             "channel": 0,
             "note": 85,
-            "velocity": 127,
+            "velocity": 99,
             "ticks_absolute": 81792
         },
         {
             "type": "note_off",
-            "time": 192,
+            "time": 96,
+            "channel": 0,
+            "note": 73,
+            "velocity": 0,
+            "ticks_absolute": 81888
+        },
+        {
+            "type": "note_off",
+            "time": 0,
+            "channel": 0,
+            "note": 85,
+            "velocity": 0,
+            "ticks_absolute": 81888
+        },
+        {
+            "type": "note_off",
+            "time": 96,
             "channel": 1,
             "note": 37,
             "velocity": 0,
@@ -29588,22 +29812,6 @@
             "channel": 0,
             "note": 69,
             "velocity": 95,
-            "ticks_absolute": 81984
-        },
-        {
-            "type": "note_off",
-            "time": 0,
-            "channel": 0,
-            "note": 73,
-            "velocity": 0,
-            "ticks_absolute": 81984
-        },
-        {
-            "type": "note_off",
-            "time": 0,
-            "channel": 0,
-            "note": 85,
-            "velocity": 0,
             "ticks_absolute": 81984
         },
         {
@@ -31323,7 +31531,7 @@
             "time": 0,
             "channel": 0,
             "note": 59,
-            "velocity": 99,
+            "velocity": 95,
             "ticks_absolute": 86400
         },
         {
@@ -31331,7 +31539,7 @@
             "time": 0,
             "channel": 0,
             "note": 63,
-            "velocity": 99,
+            "velocity": 95,
             "ticks_absolute": 86400
         },
         {
@@ -31339,7 +31547,7 @@
             "time": 0,
             "channel": 0,
             "note": 68,
-            "velocity": 99,
+            "velocity": 95,
             "ticks_absolute": 86400
         },
         {
@@ -31347,7 +31555,7 @@
             "time": 0,
             "channel": 0,
             "note": 71,
-            "velocity": 99,
+            "velocity": 95,
             "ticks_absolute": 86400
         },
         {
@@ -31376,11 +31584,19 @@
         },
         {
             "type": "note_off",
-            "time": 0,
+            "time": 96,
             "channel": 0,
             "note": 59,
             "velocity": 0,
-            "ticks_absolute": 86496
+            "ticks_absolute": 86592
+        },
+        {
+            "type": "note_on",
+            "time": 0,
+            "channel": 1,
+            "note": 59,
+            "velocity": 95,
+            "ticks_absolute": 86592
         },
         {
             "type": "note_off",
@@ -31388,7 +31604,7 @@
             "channel": 0,
             "note": 63,
             "velocity": 0,
-            "ticks_absolute": 86496
+            "ticks_absolute": 86592
         },
         {
             "type": "note_off",
@@ -31396,7 +31612,7 @@
             "channel": 0,
             "note": 68,
             "velocity": 0,
-            "ticks_absolute": 86496
+            "ticks_absolute": 86592
         },
         {
             "type": "note_off",
@@ -31404,14 +31620,6 @@
             "channel": 0,
             "note": 71,
             "velocity": 0,
-            "ticks_absolute": 86496
-        },
-        {
-            "type": "note_on",
-            "time": 96,
-            "channel": 1,
-            "note": 59,
-            "velocity": 95,
             "ticks_absolute": 86592
         },
         {
@@ -31481,7 +31689,7 @@
             "time": 0,
             "channel": 0,
             "note": 75,
-            "velocity": 115,
+            "velocity": 95,
             "ticks_absolute": 86784
         },
         {
@@ -31497,7 +31705,7 @@
             "time": 0,
             "channel": 0,
             "note": 82,
-            "velocity": 115,
+            "velocity": 95,
             "ticks_absolute": 86784
         },
         {
@@ -31505,7 +31713,7 @@
             "time": 0,
             "channel": 0,
             "note": 87,
-            "velocity": 115,
+            "velocity": 95,
             "ticks_absolute": 86784
         },
         {
@@ -31967,16 +32175,8 @@
             "ticks_absolute": 88128
         },
         {
-            "type": "note_off",
-            "time": 96,
-            "channel": 0,
-            "note": 64,
-            "velocity": 0,
-            "ticks_absolute": 88224
-        },
-        {
             "type": "note_on",
-            "time": 0,
+            "time": 96,
             "channel": 0,
             "note": 67,
             "velocity": 95,
@@ -32032,6 +32232,14 @@
             "type": "note_off",
             "time": 0,
             "channel": 0,
+            "note": 64,
+            "velocity": 0,
+            "ticks_absolute": 88320
+        },
+        {
+            "type": "note_off",
+            "time": 0,
+            "channel": 0,
             "note": 67,
             "velocity": 0,
             "ticks_absolute": 88320
@@ -32045,16 +32253,8 @@
             "ticks_absolute": 88320
         },
         {
-            "type": "note_off",
-            "time": 96,
-            "channel": 0,
-            "note": 63,
-            "velocity": 0,
-            "ticks_absolute": 88416
-        },
-        {
             "type": "note_on",
-            "time": 0,
+            "time": 96,
             "channel": 0,
             "note": 68,
             "velocity": 95,
@@ -32065,6 +32265,14 @@
             "time": 96,
             "channel": 1,
             "note": 59,
+            "velocity": 0,
+            "ticks_absolute": 88512
+        },
+        {
+            "type": "note_off",
+            "time": 0,
+            "channel": 0,
+            "note": 63,
             "velocity": 0,
             "ticks_absolute": 88512
         },
@@ -32093,16 +32301,8 @@
             "ticks_absolute": 88512
         },
         {
-            "type": "note_off",
-            "time": 96,
-            "channel": 0,
-            "note": 67,
-            "velocity": 0,
-            "ticks_absolute": 88608
-        },
-        {
             "type": "note_on",
-            "time": 0,
+            "time": 96,
             "channel": 0,
             "note": 70,
             "velocity": 95,
@@ -32166,21 +32366,21 @@
             "type": "note_off",
             "time": 0,
             "channel": 0,
-            "note": 70,
+            "note": 67,
             "velocity": 0,
             "ticks_absolute": 88704
         },
         {
             "type": "note_off",
-            "time": 96,
+            "time": 0,
             "channel": 0,
-            "note": 66,
+            "note": 70,
             "velocity": 0,
-            "ticks_absolute": 88800
+            "ticks_absolute": 88704
         },
         {
             "type": "note_on",
-            "time": 0,
+            "time": 96,
             "channel": 0,
             "note": 71,
             "velocity": 95,
@@ -32191,6 +32391,14 @@
             "time": 96,
             "channel": 1,
             "note": 63,
+            "velocity": 0,
+            "ticks_absolute": 88896
+        },
+        {
+            "type": "note_off",
+            "time": 0,
+            "channel": 0,
+            "note": 66,
             "velocity": 0,
             "ticks_absolute": 88896
         },
@@ -32219,16 +32427,8 @@
             "ticks_absolute": 88896
         },
         {
-            "type": "note_off",
-            "time": 96,
-            "channel": 0,
-            "note": 69,
-            "velocity": 0,
-            "ticks_absolute": 88992
-        },
-        {
             "type": "note_on",
-            "time": 0,
+            "time": 96,
             "channel": 0,
             "note": 72,
             "velocity": 95,
@@ -32292,21 +32492,21 @@
             "type": "note_off",
             "time": 0,
             "channel": 0,
-            "note": 72,
+            "note": 69,
             "velocity": 0,
             "ticks_absolute": 89088
         },
         {
             "type": "note_off",
-            "time": 96,
+            "time": 0,
             "channel": 0,
-            "note": 68,
+            "note": 72,
             "velocity": 0,
-            "ticks_absolute": 89184
+            "ticks_absolute": 89088
         },
         {
             "type": "note_on",
-            "time": 0,
+            "time": 96,
             "channel": 0,
             "note": 73,
             "velocity": 95,
@@ -32317,7 +32517,7 @@
             "time": 96,
             "channel": 1,
             "note": 56,
-            "velocity": 115,
+            "velocity": 119,
             "ticks_absolute": 89280
         },
         {
@@ -32325,7 +32525,7 @@
             "time": 0,
             "channel": 1,
             "note": 63,
-            "velocity": 115,
+            "velocity": 119,
             "ticks_absolute": 89280
         },
         {
@@ -32341,7 +32541,15 @@
             "time": 0,
             "channel": 1,
             "note": 66,
-            "velocity": 115,
+            "velocity": 119,
+            "ticks_absolute": 89280
+        },
+        {
+            "type": "note_off",
+            "time": 0,
+            "channel": 0,
+            "note": 68,
+            "velocity": 0,
             "ticks_absolute": 89280
         },
         {
@@ -32363,8 +32571,24 @@
         {
             "type": "note_off",
             "time": 96,
-            "channel": 0,
-            "note": 72,
+            "channel": 1,
+            "note": 56,
+            "velocity": 0,
+            "ticks_absolute": 89376
+        },
+        {
+            "type": "note_off",
+            "time": 0,
+            "channel": 1,
+            "note": 63,
+            "velocity": 0,
+            "ticks_absolute": 89376
+        },
+        {
+            "type": "note_off",
+            "time": 0,
+            "channel": 1,
+            "note": 66,
             "velocity": 0,
             "ticks_absolute": 89376
         },
@@ -32399,27 +32623,11 @@
             "ticks_absolute": 89472
         },
         {
-            "type": "note_off",
-            "time": 0,
-            "channel": 1,
-            "note": 56,
-            "velocity": 0,
-            "ticks_absolute": 89472
-        },
-        {
             "type": "note_on",
             "time": 0,
             "channel": 1,
             "note": 61,
-            "velocity": 99,
-            "ticks_absolute": 89472
-        },
-        {
-            "type": "note_off",
-            "time": 0,
-            "channel": 1,
-            "note": 63,
-            "velocity": 0,
+            "velocity": 95,
             "ticks_absolute": 89472
         },
         {
@@ -32427,14 +32635,14 @@
             "time": 0,
             "channel": 1,
             "note": 64,
-            "velocity": 99,
+            "velocity": 95,
             "ticks_absolute": 89472
         },
         {
             "type": "note_off",
             "time": 0,
-            "channel": 1,
-            "note": 66,
+            "channel": 0,
+            "note": 72,
             "velocity": 0,
             "ticks_absolute": 89472
         },
@@ -32465,22 +32673,6 @@
         {
             "type": "note_off",
             "time": 96,
-            "channel": 1,
-            "note": 61,
-            "velocity": 0,
-            "ticks_absolute": 89568
-        },
-        {
-            "type": "note_off",
-            "time": 0,
-            "channel": 1,
-            "note": 64,
-            "velocity": 0,
-            "ticks_absolute": 89568
-        },
-        {
-            "type": "note_off",
-            "time": 0,
             "channel": 0,
             "note": 73,
             "velocity": 0,
@@ -32495,8 +32687,24 @@
             "ticks_absolute": 89568
         },
         {
-            "type": "note_on",
+            "type": "note_off",
             "time": 96,
+            "channel": 1,
+            "note": 61,
+            "velocity": 0,
+            "ticks_absolute": 89664
+        },
+        {
+            "type": "note_off",
+            "time": 0,
+            "channel": 1,
+            "note": 64,
+            "velocity": 0,
+            "ticks_absolute": 89664
+        },
+        {
+            "type": "note_on",
+            "time": 0,
             "channel": 0,
             "note": 72,
             "velocity": 96,
@@ -33089,7 +33297,7 @@
             "time": 0,
             "channel": 0,
             "note": 78,
-            "velocity": 101,
+            "velocity": 121,
             "ticks_absolute": 91392
         },
         {
@@ -33231,7 +33439,7 @@
             "time": 0,
             "channel": 0,
             "note": 76,
-            "velocity": 101,
+            "velocity": 121,
             "ticks_absolute": 91776
         },
         {
@@ -33373,7 +33581,7 @@
             "time": 0,
             "channel": 0,
             "note": 75,
-            "velocity": 101,
+            "velocity": 121,
             "ticks_absolute": 92160
         },
         {
@@ -33505,6 +33713,14 @@
         {
             "type": "note_on",
             "time": 0,
+            "channel": 0,
+            "note": 73,
+            "velocity": 121,
+            "ticks_absolute": 92544
+        },
+        {
+            "type": "note_on",
+            "time": 0,
             "channel": 9,
             "note": 75,
             "velocity": 90,
@@ -33543,6 +33759,14 @@
             "ticks_absolute": 92640
         },
         {
+            "type": "note_off",
+            "time": 0,
+            "channel": 0,
+            "note": 73,
+            "velocity": 0,
+            "ticks_absolute": 92640
+        },
+        {
             "type": "note_on",
             "time": 0,
             "channel": 0,
@@ -33551,10 +33775,34 @@
             "ticks_absolute": 92640
         },
         {
+            "type": "note_on",
+            "time": 96,
+            "channel": 0,
+            "note": 88,
+            "velocity": 101,
+            "ticks_absolute": 92736
+        },
+        {
             "type": "note_off",
-            "time": 192,
+            "time": 96,
             "channel": 0,
             "note": 80,
+            "velocity": 0,
+            "ticks_absolute": 92832
+        },
+        {
+            "type": "note_on",
+            "time": 0,
+            "channel": 0,
+            "note": 81,
+            "velocity": 101,
+            "ticks_absolute": 92832
+        },
+        {
+            "type": "note_off",
+            "time": 0,
+            "channel": 0,
+            "note": 88,
             "velocity": 0,
             "ticks_absolute": 92832
         },
@@ -33605,10 +33853,26 @@
             "ticks_absolute": 92928
         },
         {
+            "type": "note_on",
+            "time": 0,
+            "channel": 0,
+            "note": 72,
+            "velocity": 121,
+            "ticks_absolute": 92928
+        },
+        {
             "type": "note_off",
             "time": 0,
             "channel": 9,
             "note": 75,
+            "velocity": 0,
+            "ticks_absolute": 92928
+        },
+        {
+            "type": "note_off",
+            "time": 0,
+            "channel": 0,
+            "note": 81,
             "velocity": 0,
             "ticks_absolute": 92928
         },
@@ -33637,6 +33901,14 @@
             "ticks_absolute": 93024
         },
         {
+            "type": "note_off",
+            "time": 0,
+            "channel": 0,
+            "note": 72,
+            "velocity": 0,
+            "ticks_absolute": 93024
+        },
+        {
             "type": "note_on",
             "time": 0,
             "channel": 0,
@@ -33645,10 +33917,34 @@
             "ticks_absolute": 93024
         },
         {
+            "type": "note_on",
+            "time": 96,
+            "channel": 0,
+            "note": 87,
+            "velocity": 101,
+            "ticks_absolute": 93120
+        },
+        {
             "type": "note_off",
-            "time": 192,
+            "time": 96,
             "channel": 0,
             "note": 78,
+            "velocity": 0,
+            "ticks_absolute": 93216
+        },
+        {
+            "type": "note_on",
+            "time": 0,
+            "channel": 0,
+            "note": 80,
+            "velocity": 101,
+            "ticks_absolute": 93216
+        },
+        {
+            "type": "note_off",
+            "time": 0,
+            "channel": 0,
+            "note": 87,
             "velocity": 0,
             "ticks_absolute": 93216
         },
@@ -33707,6 +34003,22 @@
             "ticks_absolute": 93312
         },
         {
+            "type": "note_on",
+            "time": 0,
+            "channel": 0,
+            "note": 69,
+            "velocity": 121,
+            "ticks_absolute": 93312
+        },
+        {
+            "type": "note_off",
+            "time": 0,
+            "channel": 0,
+            "note": 80,
+            "velocity": 0,
+            "ticks_absolute": 93312
+        },
+        {
             "type": "note_off",
             "time": 96,
             "channel": 1,
@@ -33731,6 +34043,14 @@
             "ticks_absolute": 93408
         },
         {
+            "type": "note_off",
+            "time": 0,
+            "channel": 0,
+            "note": 69,
+            "velocity": 0,
+            "ticks_absolute": 93408
+        },
+        {
             "type": "note_on",
             "time": 0,
             "channel": 0,
@@ -33739,10 +34059,34 @@
             "ticks_absolute": 93408
         },
         {
+            "type": "note_on",
+            "time": 96,
+            "channel": 0,
+            "note": 85,
+            "velocity": 101,
+            "ticks_absolute": 93504
+        },
+        {
             "type": "note_off",
-            "time": 192,
+            "time": 96,
             "channel": 0,
             "note": 75,
+            "velocity": 0,
+            "ticks_absolute": 93600
+        },
+        {
+            "type": "note_on",
+            "time": 0,
+            "channel": 0,
+            "note": 76,
+            "velocity": 101,
+            "ticks_absolute": 93600
+        },
+        {
+            "type": "note_off",
+            "time": 0,
+            "channel": 0,
+            "note": 85,
             "velocity": 0,
             "ticks_absolute": 93600
         },
@@ -33810,17 +34154,65 @@
         },
         {
             "type": "note_on",
+            "time": 0,
+            "channel": 0,
+            "note": 68,
+            "velocity": 121,
+            "ticks_absolute": 93696
+        },
+        {
+            "type": "note_off",
+            "time": 0,
+            "channel": 0,
+            "note": 76,
+            "velocity": 0,
+            "ticks_absolute": 93696
+        },
+        {
+            "type": "note_off",
             "time": 96,
+            "channel": 0,
+            "note": 68,
+            "velocity": 0,
+            "ticks_absolute": 93792
+        },
+        {
+            "type": "note_on",
+            "time": 0,
             "channel": 0,
             "note": 73,
             "velocity": 101,
             "ticks_absolute": 93792
         },
         {
+            "type": "note_on",
+            "time": 96,
+            "channel": 0,
+            "note": 83,
+            "velocity": 101,
+            "ticks_absolute": 93888
+        },
+        {
             "type": "note_off",
-            "time": 192,
+            "time": 96,
             "channel": 0,
             "note": 73,
+            "velocity": 0,
+            "ticks_absolute": 93984
+        },
+        {
+            "type": "note_on",
+            "time": 0,
+            "channel": 0,
+            "note": 74,
+            "velocity": 101,
+            "ticks_absolute": 93984
+        },
+        {
+            "type": "note_off",
+            "time": 0,
+            "channel": 0,
+            "note": 83,
             "velocity": 0,
             "ticks_absolute": 93984
         },
@@ -33916,6 +34308,14 @@
             "channel": 0,
             "note": 69,
             "velocity": 101,
+            "ticks_absolute": 94080
+        },
+        {
+            "type": "note_off",
+            "time": 0,
+            "channel": 0,
+            "note": 74,
+            "velocity": 0,
             "ticks_absolute": 94080
         },
         {
@@ -34279,7 +34679,7 @@
             "time": 0,
             "channel": 0,
             "note": 81,
-            "velocity": 99,
+            "velocity": 97,
             "ticks_absolute": 94944
         },
         {
@@ -34311,7 +34711,7 @@
             "time": 0,
             "channel": 0,
             "note": 78,
-            "velocity": 97,
+            "velocity": 93,
             "ticks_absolute": 95040
         },
         {
@@ -34343,7 +34743,7 @@
             "time": 0,
             "channel": 0,
             "note": 73,
-            "velocity": 95,
+            "velocity": 89,
             "ticks_absolute": 95136
         },
         {
@@ -34405,7 +34805,7 @@
             "time": 0,
             "channel": 0,
             "note": 69,
-            "velocity": 93,
+            "velocity": 85,
             "ticks_absolute": 95232
         },
         {
@@ -34421,7 +34821,7 @@
             "time": 96,
             "channel": 0,
             "note": 66,
-            "velocity": 92,
+            "velocity": 81,
             "ticks_absolute": 95328
         },
         {
@@ -34437,7 +34837,7 @@
             "time": 96,
             "channel": 0,
             "note": 62,
-            "velocity": 90,
+            "velocity": 77,
             "ticks_absolute": 95424
         },
         {
@@ -34453,7 +34853,7 @@
             "time": 96,
             "channel": 0,
             "note": 57,
-            "velocity": 88,
+            "velocity": 73,
             "ticks_absolute": 95520
         },
         {
@@ -34522,8 +34922,24 @@
             "type": "note_on",
             "time": 0,
             "channel": 0,
+            "note": 59,
+            "velocity": 73,
+            "ticks_absolute": 95616
+        },
+        {
+            "type": "note_on",
+            "time": 0,
+            "channel": 0,
+            "note": 62,
+            "velocity": 73,
+            "ticks_absolute": 95616
+        },
+        {
+            "type": "note_on",
+            "time": 0,
+            "channel": 0,
             "note": 68,
-            "velocity": 88,
+            "velocity": 73,
             "ticks_absolute": 95616
         },
         {
@@ -34625,7 +35041,7 @@
             "time": 0,
             "channel": 0,
             "note": 66,
-            "velocity": 80,
+            "velocity": 74,
             "ticks_absolute": 96000
         },
         {
@@ -34743,7 +35159,7 @@
             "time": 0,
             "channel": 0,
             "note": 65,
-            "velocity": 80,
+            "velocity": 75,
             "ticks_absolute": 96384
         },
         {
@@ -34849,6 +35265,38 @@
             "ticks_absolute": 96768
         },
         {
+            "type": "note_on",
+            "time": 0,
+            "channel": 0,
+            "note": 57,
+            "velocity": 77,
+            "ticks_absolute": 96768
+        },
+        {
+            "type": "note_off",
+            "time": 0,
+            "channel": 0,
+            "note": 59,
+            "velocity": 0,
+            "ticks_absolute": 96768
+        },
+        {
+            "type": "note_off",
+            "time": 0,
+            "channel": 0,
+            "note": 62,
+            "velocity": 0,
+            "ticks_absolute": 96768
+        },
+        {
+            "type": "note_on",
+            "time": 0,
+            "channel": 0,
+            "note": 62,
+            "velocity": 77,
+            "ticks_absolute": 96768
+        },
+        {
             "type": "note_off",
             "time": 0,
             "channel": 0,
@@ -34861,7 +35309,7 @@
             "time": 0,
             "channel": 0,
             "note": 66,
-            "velocity": 100,
+            "velocity": 77,
             "ticks_absolute": 96768
         },
         {
@@ -34954,6 +35402,38 @@
             "type": "note_off",
             "time": 0,
             "channel": 0,
+            "note": 57,
+            "velocity": 0,
+            "ticks_absolute": 97152
+        },
+        {
+            "type": "note_on",
+            "time": 0,
+            "channel": 0,
+            "note": 59,
+            "velocity": 77,
+            "ticks_absolute": 97152
+        },
+        {
+            "type": "note_off",
+            "time": 0,
+            "channel": 0,
+            "note": 62,
+            "velocity": 0,
+            "ticks_absolute": 97152
+        },
+        {
+            "type": "note_on",
+            "time": 0,
+            "channel": 0,
+            "note": 62,
+            "velocity": 77,
+            "ticks_absolute": 97152
+        },
+        {
+            "type": "note_off",
+            "time": 0,
+            "channel": 0,
             "note": 66,
             "velocity": 0,
             "ticks_absolute": 97152
@@ -34963,7 +35443,7 @@
             "time": 0,
             "channel": 0,
             "note": 68,
-            "velocity": 80,
+            "velocity": 77,
             "ticks_absolute": 97152
         },
         {
@@ -35065,7 +35545,7 @@
             "time": 0,
             "channel": 0,
             "note": 66,
-            "velocity": 73,
+            "velocity": 78,
             "ticks_absolute": 97536
         },
         {
@@ -35183,7 +35663,7 @@
             "time": 0,
             "channel": 0,
             "note": 65,
-            "velocity": 73,
+            "velocity": 79,
             "ticks_absolute": 97920
         },
         {
@@ -35292,6 +35772,30 @@
             "type": "note_off",
             "time": 0,
             "channel": 0,
+            "note": 59,
+            "velocity": 0,
+            "ticks_absolute": 98304
+        },
+        {
+            "type": "note_on",
+            "time": 0,
+            "channel": 0,
+            "note": 61,
+            "velocity": 81,
+            "ticks_absolute": 98304
+        },
+        {
+            "type": "note_off",
+            "time": 0,
+            "channel": 0,
+            "note": 62,
+            "velocity": 0,
+            "ticks_absolute": 98304
+        },
+        {
+            "type": "note_off",
+            "time": 0,
+            "channel": 0,
             "note": 65,
             "velocity": 0,
             "ticks_absolute": 98304
@@ -35301,7 +35805,7 @@
             "time": 0,
             "channel": 0,
             "note": 66,
-            "velocity": 93,
+            "velocity": 81,
             "ticks_absolute": 98304
         },
         {
@@ -35394,6 +35898,14 @@
             "type": "note_off",
             "time": 0,
             "channel": 0,
+            "note": 61,
+            "velocity": 0,
+            "ticks_absolute": 98688
+        },
+        {
+            "type": "note_off",
+            "time": 0,
+            "channel": 0,
             "note": 66,
             "velocity": 0,
             "ticks_absolute": 98688
@@ -35402,8 +35914,24 @@
             "type": "note_on",
             "time": 0,
             "channel": 0,
+            "note": 66,
+            "velocity": 81,
+            "ticks_absolute": 98688
+        },
+        {
+            "type": "note_on",
+            "time": 0,
+            "channel": 0,
+            "note": 69,
+            "velocity": 81,
+            "ticks_absolute": 98688
+        },
+        {
+            "type": "note_on",
+            "time": 0,
+            "channel": 0,
             "note": 75,
-            "velocity": 73,
+            "velocity": 81,
             "ticks_absolute": 98688
         },
         {
@@ -35505,7 +36033,7 @@
             "time": 0,
             "channel": 0,
             "note": 73,
-            "velocity": 74,
+            "velocity": 82,
             "ticks_absolute": 99072
         },
         {
@@ -35623,7 +36151,7 @@
             "time": 0,
             "channel": 0,
             "note": 72,
-            "velocity": 76,
+            "velocity": 84,
             "ticks_absolute": 99456
         },
         {
@@ -35729,6 +36257,38 @@
             "ticks_absolute": 99840
         },
         {
+            "type": "note_on",
+            "time": 0,
+            "channel": 0,
+            "note": 64,
+            "velocity": 85,
+            "ticks_absolute": 99840
+        },
+        {
+            "type": "note_off",
+            "time": 0,
+            "channel": 0,
+            "note": 66,
+            "velocity": 0,
+            "ticks_absolute": 99840
+        },
+        {
+            "type": "note_off",
+            "time": 0,
+            "channel": 0,
+            "note": 69,
+            "velocity": 0,
+            "ticks_absolute": 99840
+        },
+        {
+            "type": "note_on",
+            "time": 0,
+            "channel": 0,
+            "note": 69,
+            "velocity": 85,
+            "ticks_absolute": 99840
+        },
+        {
             "type": "note_off",
             "time": 0,
             "channel": 0,
@@ -35741,7 +36301,7 @@
             "time": 0,
             "channel": 0,
             "note": 73,
-            "velocity": 98,
+            "velocity": 85,
             "ticks_absolute": 99840
         },
         {
@@ -35834,6 +36394,38 @@
             "type": "note_off",
             "time": 0,
             "channel": 0,
+            "note": 64,
+            "velocity": 0,
+            "ticks_absolute": 100224
+        },
+        {
+            "type": "note_on",
+            "time": 0,
+            "channel": 0,
+            "note": 66,
+            "velocity": 86,
+            "ticks_absolute": 100224
+        },
+        {
+            "type": "note_off",
+            "time": 0,
+            "channel": 0,
+            "note": 69,
+            "velocity": 0,
+            "ticks_absolute": 100224
+        },
+        {
+            "type": "note_on",
+            "time": 0,
+            "channel": 0,
+            "note": 69,
+            "velocity": 86,
+            "ticks_absolute": 100224
+        },
+        {
+            "type": "note_off",
+            "time": 0,
+            "channel": 0,
             "note": 73,
             "velocity": 0,
             "ticks_absolute": 100224
@@ -35843,7 +36435,7 @@
             "time": 0,
             "channel": 0,
             "note": 75,
-            "velocity": 80,
+            "velocity": 86,
             "ticks_absolute": 100224
         },
         {
@@ -35945,7 +36537,7 @@
             "time": 0,
             "channel": 0,
             "note": 73,
-            "velocity": 80,
+            "velocity": 86,
             "ticks_absolute": 100608
         },
         {
@@ -36063,7 +36655,7 @@
             "time": 0,
             "channel": 0,
             "note": 72,
-            "velocity": 82,
+            "velocity": 88,
             "ticks_absolute": 100992
         },
         {
@@ -36172,8 +36764,40 @@
             "type": "note_on",
             "time": 0,
             "channel": 0,
+            "note": 60,
+            "velocity": 89,
+            "ticks_absolute": 101376
+        },
+        {
+            "type": "note_off",
+            "time": 0,
+            "channel": 0,
+            "note": 66,
+            "velocity": 0,
+            "ticks_absolute": 101376
+        },
+        {
+            "type": "note_on",
+            "time": 0,
+            "channel": 0,
+            "note": 68,
+            "velocity": 89,
+            "ticks_absolute": 101376
+        },
+        {
+            "type": "note_off",
+            "time": 0,
+            "channel": 0,
+            "note": 69,
+            "velocity": 0,
+            "ticks_absolute": 101376
+        },
+        {
+            "type": "note_on",
+            "time": 0,
+            "channel": 0,
             "note": 71,
-            "velocity": 104,
+            "velocity": 109,
             "ticks_absolute": 101376
         },
         {
@@ -36189,7 +36813,7 @@
             "time": 0,
             "channel": 0,
             "note": 73,
-            "velocity": 104,
+            "velocity": 109,
             "ticks_absolute": 101376
         },
         {
@@ -36279,11 +36903,19 @@
             "ticks_absolute": 101760
         },
         {
+            "type": "note_off",
+            "time": 0,
+            "channel": 0,
+            "note": 60,
+            "velocity": 0,
+            "ticks_absolute": 101760
+        },
+        {
             "type": "note_on",
             "time": 0,
             "channel": 0,
             "note": 61,
-            "velocity": 86,
+            "velocity": 90,
             "ticks_absolute": 101760
         },
         {
@@ -36291,7 +36923,15 @@
             "time": 0,
             "channel": 0,
             "note": 66,
-            "velocity": 86,
+            "velocity": 90,
+            "ticks_absolute": 101760
+        },
+        {
+            "type": "note_off",
+            "time": 0,
+            "channel": 0,
+            "note": 68,
+            "velocity": 0,
             "ticks_absolute": 101760
         },
         {
@@ -36299,7 +36939,7 @@
             "time": 0,
             "channel": 0,
             "note": 69,
-            "velocity": 86,
+            "velocity": 90,
             "ticks_absolute": 101760
         },
         {
@@ -36323,7 +36963,7 @@
             "time": 0,
             "channel": 0,
             "note": 73,
-            "velocity": 86,
+            "velocity": 90,
             "ticks_absolute": 101760
         },
         {
@@ -36433,7 +37073,7 @@
             "time": 0,
             "channel": 0,
             "note": 65,
-            "velocity": 88,
+            "velocity": 92,
             "ticks_absolute": 102144
         },
         {
@@ -36457,7 +37097,7 @@
             "time": 0,
             "channel": 0,
             "note": 71,
-            "velocity": 88,
+            "velocity": 92,
             "ticks_absolute": 102144
         },
         {
@@ -36473,7 +37113,7 @@
             "time": 0,
             "channel": 0,
             "note": 73,
-            "velocity": 88,
+            "velocity": 92,
             "ticks_absolute": 102144
         },
         {
@@ -36591,7 +37231,7 @@
             "time": 0,
             "channel": 0,
             "note": 66,
-            "velocity": 90,
+            "velocity": 93,
             "ticks_absolute": 102528
         },
         {
@@ -36599,7 +37239,7 @@
             "time": 0,
             "channel": 0,
             "note": 69,
-            "velocity": 90,
+            "velocity": 93,
             "ticks_absolute": 102528
         },
         {
@@ -36623,7 +37263,7 @@
             "time": 0,
             "channel": 0,
             "note": 73,
-            "velocity": 90,
+            "velocity": 93,
             "ticks_absolute": 102528
         },
         {
@@ -36733,7 +37373,7 @@
             "time": 0,
             "channel": 0,
             "note": 66,
-            "velocity": 92,
+            "velocity": 94,
             "ticks_absolute": 102912
         },
         {
@@ -36749,7 +37389,7 @@
             "time": 0,
             "channel": 0,
             "note": 69,
-            "velocity": 92,
+            "velocity": 94,
             "ticks_absolute": 102912
         },
         {
@@ -36765,7 +37405,7 @@
             "time": 0,
             "channel": 0,
             "note": 75,
-            "velocity": 92,
+            "velocity": 94,
             "ticks_absolute": 102912
         },
         {
@@ -36859,7 +37499,7 @@
             "time": 0,
             "channel": 0,
             "note": 64,
-            "velocity": 94,
+            "velocity": 96,
             "ticks_absolute": 103296
         },
         {
@@ -36875,7 +37515,7 @@
             "time": 0,
             "channel": 0,
             "note": 68,
-            "velocity": 94,
+            "velocity": 96,
             "ticks_absolute": 103296
         },
         {
@@ -36907,7 +37547,7 @@
             "time": 0,
             "channel": 0,
             "note": 76,
-            "velocity": 94,
+            "velocity": 96,
             "ticks_absolute": 103296
         },
         {
@@ -36993,7 +37633,7 @@
             "time": 0,
             "channel": 0,
             "note": 63,
-            "velocity": 96,
+            "velocity": 97,
             "ticks_absolute": 103680
         },
         {
@@ -37017,7 +37657,7 @@
             "time": 0,
             "channel": 0,
             "note": 68,
-            "velocity": 96,
+            "velocity": 97,
             "ticks_absolute": 103680
         },
         {
@@ -37025,7 +37665,7 @@
             "time": 0,
             "channel": 0,
             "note": 72,
-            "velocity": 96,
+            "velocity": 97,
             "ticks_absolute": 103680
         },
         {
@@ -37049,7 +37689,7 @@
             "time": 0,
             "channel": 0,
             "note": 78,
-            "velocity": 96,
+            "velocity": 97,
             "ticks_absolute": 103680
         },
         {
@@ -37065,7 +37705,7 @@
             "time": 0,
             "channel": 0,
             "note": 64,
-            "velocity": 96,
+            "velocity": 98,
             "ticks_absolute": 103776
         },
         {
@@ -37073,7 +37713,7 @@
             "time": 96,
             "channel": 0,
             "note": 61,
-            "velocity": 97,
+            "velocity": 98,
             "ticks_absolute": 103872
         },
         {
@@ -37097,7 +37737,7 @@
             "time": 0,
             "channel": 0,
             "note": 63,
-            "velocity": 97,
+            "velocity": 98,
             "ticks_absolute": 103968
         },
         {
@@ -37143,7 +37783,7 @@
             "time": 0,
             "channel": 0,
             "note": 64,
-            "velocity": 98,
+            "velocity": 99,
             "ticks_absolute": 104064
         },
         {
@@ -37159,7 +37799,7 @@
             "time": 0,
             "channel": 0,
             "note": 68,
-            "velocity": 98,
+            "velocity": 99,
             "ticks_absolute": 104064
         },
         {
@@ -37175,7 +37815,7 @@
             "time": 0,
             "channel": 0,
             "note": 73,
-            "velocity": 98,
+            "velocity": 99,
             "ticks_absolute": 104064
         },
         {
@@ -37191,7 +37831,7 @@
             "time": 0,
             "channel": 0,
             "note": 80,
-            "velocity": 98,
+            "velocity": 99,
             "ticks_absolute": 104064
         },
         {
@@ -37207,7 +37847,7 @@
             "time": 0,
             "channel": 0,
             "note": 66,
-            "velocity": 98,
+            "velocity": 99,
             "ticks_absolute": 104160
         },
         {
@@ -37239,7 +37879,7 @@
             "time": 0,
             "channel": 0,
             "note": 64,
-            "velocity": 99,
+            "velocity": 100,
             "ticks_absolute": 104352
         },
         {
@@ -40985,7 +41625,7 @@
             "time": 96,
             "channel": 1,
             "note": 67,
-            "velocity": 126,
+            "velocity": 124,
             "ticks_absolute": 114528
         },
         {
@@ -41009,7 +41649,7 @@
             "time": 0,
             "channel": 0,
             "note": 81,
-            "velocity": 126,
+            "velocity": 124,
             "ticks_absolute": 114528
         },
         {
@@ -41025,7 +41665,7 @@
             "time": 0,
             "channel": 1,
             "note": 68,
-            "velocity": 125,
+            "velocity": 121,
             "ticks_absolute": 114624
         },
         {
@@ -41033,7 +41673,7 @@
             "time": 0,
             "channel": 0,
             "note": 80,
-            "velocity": 125,
+            "velocity": 121,
             "ticks_absolute": 114624
         },
         {
@@ -41049,7 +41689,7 @@
             "time": 96,
             "channel": 1,
             "note": 56,
-            "velocity": 125,
+            "velocity": 118,
             "ticks_absolute": 114720
         },
         {
@@ -41073,7 +41713,7 @@
             "time": 0,
             "channel": 0,
             "note": 88,
-            "velocity": 125,
+            "velocity": 118,
             "ticks_absolute": 114720
         },
         {
@@ -41119,7 +41759,7 @@
             "time": 0,
             "channel": 1,
             "note": 67,
-            "velocity": 125,
+            "velocity": 118,
             "ticks_absolute": 114816
         },
         {
@@ -41127,7 +41767,7 @@
             "time": 0,
             "channel": 0,
             "note": 79,
-            "velocity": 125,
+            "velocity": 118,
             "ticks_absolute": 114816
         },
         {
@@ -41143,7 +41783,7 @@
             "time": 96,
             "channel": 1,
             "note": 66,
-            "velocity": 124,
+            "velocity": 115,
             "ticks_absolute": 114912
         },
         {
@@ -41167,7 +41807,7 @@
             "time": 0,
             "channel": 0,
             "note": 80,
-            "velocity": 124,
+            "velocity": 115,
             "ticks_absolute": 114912
         },
         {
@@ -41183,7 +41823,7 @@
             "time": 0,
             "channel": 1,
             "note": 67,
-            "velocity": 124,
+            "velocity": 112,
             "ticks_absolute": 115008
         },
         {
@@ -41191,7 +41831,7 @@
             "time": 0,
             "channel": 0,
             "note": 79,
-            "velocity": 124,
+            "velocity": 112,
             "ticks_absolute": 115008
         },
         {
@@ -41207,7 +41847,7 @@
             "time": 96,
             "channel": 1,
             "note": 56,
-            "velocity": 123,
+            "velocity": 110,
             "ticks_absolute": 115104
         },
         {
@@ -41231,7 +41871,7 @@
             "time": 0,
             "channel": 0,
             "note": 88,
-            "velocity": 123,
+            "velocity": 110,
             "ticks_absolute": 115104
         },
         {
@@ -41277,7 +41917,7 @@
             "time": 0,
             "channel": 1,
             "note": 66,
-            "velocity": 123,
+            "velocity": 110,
             "ticks_absolute": 115200
         },
         {
@@ -41285,7 +41925,7 @@
             "time": 0,
             "channel": 0,
             "note": 78,
-            "velocity": 123,
+            "velocity": 110,
             "ticks_absolute": 115200
         },
         {
@@ -41301,7 +41941,7 @@
             "time": 96,
             "channel": 1,
             "note": 65,
-            "velocity": 123,
+            "velocity": 107,
             "ticks_absolute": 115296
         },
         {
@@ -41325,7 +41965,7 @@
             "time": 0,
             "channel": 0,
             "note": 80,
-            "velocity": 123,
+            "velocity": 107,
             "ticks_absolute": 115296
         },
         {
@@ -41341,7 +41981,7 @@
             "time": 0,
             "channel": 1,
             "note": 66,
-            "velocity": 122,
+            "velocity": 104,
             "ticks_absolute": 115392
         },
         {
@@ -41349,7 +41989,7 @@
             "time": 0,
             "channel": 0,
             "note": 78,
-            "velocity": 122,
+            "velocity": 104,
             "ticks_absolute": 115392
         },
         {
@@ -41365,7 +42005,7 @@
             "time": 96,
             "channel": 1,
             "note": 56,
-            "velocity": 121,
+            "velocity": 101,
             "ticks_absolute": 115488
         },
         {
@@ -41389,7 +42029,7 @@
             "time": 0,
             "channel": 0,
             "note": 87,
-            "velocity": 121,
+            "velocity": 101,
             "ticks_absolute": 115488
         },
         {
@@ -41427,7 +42067,7 @@
             "time": 0,
             "channel": 1,
             "note": 65,
-            "velocity": 121,
+            "velocity": 101,
             "ticks_absolute": 115584
         },
         {
@@ -41443,7 +42083,7 @@
             "time": 0,
             "channel": 0,
             "note": 77,
-            "velocity": 121,
+            "velocity": 101,
             "ticks_absolute": 115584
         },
         {
@@ -41459,7 +42099,7 @@
             "time": 96,
             "channel": 1,
             "note": 64,
-            "velocity": 121,
+            "velocity": 101,
             "ticks_absolute": 115680
         },
         {
@@ -41483,7 +42123,7 @@
             "time": 0,
             "channel": 0,
             "note": 78,
-            "velocity": 121,
+            "velocity": 101,
             "ticks_absolute": 115680
         },
         {
@@ -41499,7 +42139,7 @@
             "time": 0,
             "channel": 1,
             "note": 65,
-            "velocity": 120,
+            "velocity": 101,
             "ticks_absolute": 115776
         },
         {
@@ -41507,7 +42147,7 @@
             "time": 0,
             "channel": 0,
             "note": 77,
-            "velocity": 120,
+            "velocity": 101,
             "ticks_absolute": 115776
         },
         {
@@ -41523,7 +42163,7 @@
             "time": 96,
             "channel": 1,
             "note": 56,
-            "velocity": 120,
+            "velocity": 101,
             "ticks_absolute": 115872
         },
         {
@@ -41547,7 +42187,7 @@
             "time": 0,
             "channel": 0,
             "note": 86,
-            "velocity": 120,
+            "velocity": 101,
             "ticks_absolute": 115872
         },
         {
@@ -41585,7 +42225,7 @@
             "time": 0,
             "channel": 1,
             "note": 64,
-            "velocity": 120,
+            "velocity": 101,
             "ticks_absolute": 115968
         },
         {
@@ -41601,7 +42241,7 @@
             "time": 0,
             "channel": 0,
             "note": 76,
-            "velocity": 120,
+            "velocity": 101,
             "ticks_absolute": 115968
         },
         {
@@ -41617,7 +42257,7 @@
             "time": 96,
             "channel": 1,
             "note": 63,
-            "velocity": 119,
+            "velocity": 101,
             "ticks_absolute": 116064
         },
         {
@@ -41641,7 +42281,7 @@
             "time": 0,
             "channel": 0,
             "note": 78,
-            "velocity": 119,
+            "velocity": 101,
             "ticks_absolute": 116064
         },
         {
@@ -41657,7 +42297,7 @@
             "time": 0,
             "channel": 1,
             "note": 64,
-            "velocity": 119,
+            "velocity": 101,
             "ticks_absolute": 116160
         },
         {
@@ -41665,7 +42305,7 @@
             "time": 0,
             "channel": 0,
             "note": 76,
-            "velocity": 119,
+            "velocity": 101,
             "ticks_absolute": 116160
         },
         {
@@ -41681,7 +42321,7 @@
             "time": 96,
             "channel": 1,
             "note": 56,
-            "velocity": 118,
+            "velocity": 101,
             "ticks_absolute": 116256
         },
         {
@@ -41705,7 +42345,7 @@
             "time": 0,
             "channel": 0,
             "note": 85,
-            "velocity": 118,
+            "velocity": 101,
             "ticks_absolute": 116256
         },
         {
@@ -41751,7 +42391,7 @@
             "time": 0,
             "channel": 1,
             "note": 63,
-            "velocity": 118,
+            "velocity": 101,
             "ticks_absolute": 116352
         },
         {
@@ -41759,7 +42399,7 @@
             "time": 0,
             "channel": 0,
             "note": 75,
-            "velocity": 118,
+            "velocity": 101,
             "ticks_absolute": 116352
         },
         {
@@ -41775,7 +42415,7 @@
             "time": 96,
             "channel": 1,
             "note": 62,
-            "velocity": 117,
+            "velocity": 101,
             "ticks_absolute": 116448
         },
         {
@@ -41799,7 +42439,7 @@
             "time": 0,
             "channel": 0,
             "note": 76,
-            "velocity": 117,
+            "velocity": 101,
             "ticks_absolute": 116448
         },
         {
@@ -41815,7 +42455,7 @@
             "time": 0,
             "channel": 1,
             "note": 63,
-            "velocity": 117,
+            "velocity": 101,
             "ticks_absolute": 116544
         },
         {
@@ -41823,7 +42463,7 @@
             "time": 0,
             "channel": 0,
             "note": 75,
-            "velocity": 117,
+            "velocity": 101,
             "ticks_absolute": 116544
         },
         {
@@ -41839,7 +42479,7 @@
             "time": 96,
             "channel": 1,
             "note": 56,
-            "velocity": 116,
+            "velocity": 101,
             "ticks_absolute": 116640
         },
         {
@@ -41863,7 +42503,7 @@
             "time": 0,
             "channel": 0,
             "note": 84,
-            "velocity": 116,
+            "velocity": 101,
             "ticks_absolute": 116640
         },
         {
@@ -41909,7 +42549,7 @@
             "time": 0,
             "channel": 1,
             "note": 62,
-            "velocity": 116,
+            "velocity": 101,
             "ticks_absolute": 116736
         },
         {
@@ -41917,7 +42557,7 @@
             "time": 0,
             "channel": 0,
             "note": 74,
-            "velocity": 116,
+            "velocity": 101,
             "ticks_absolute": 116736
         },
         {
@@ -41933,7 +42573,7 @@
             "time": 96,
             "channel": 1,
             "note": 61,
-            "velocity": 116,
+            "velocity": 101,
             "ticks_absolute": 116832
         },
         {
@@ -41957,7 +42597,7 @@
             "time": 0,
             "channel": 0,
             "note": 75,
-            "velocity": 116,
+            "velocity": 101,
             "ticks_absolute": 116832
         },
         {
@@ -41973,7 +42613,7 @@
             "time": 0,
             "channel": 1,
             "note": 62,
-            "velocity": 115,
+            "velocity": 101,
             "ticks_absolute": 116928
         },
         {
@@ -41981,7 +42621,7 @@
             "time": 0,
             "channel": 0,
             "note": 74,
-            "velocity": 115,
+            "velocity": 101,
             "ticks_absolute": 116928
         },
         {
@@ -41997,7 +42637,7 @@
             "time": 96,
             "channel": 1,
             "note": 56,
-            "velocity": 115,
+            "velocity": 101,
             "ticks_absolute": 117024
         },
         {
@@ -42021,7 +42661,7 @@
             "time": 0,
             "channel": 0,
             "note": 83,
-            "velocity": 115,
+            "velocity": 101,
             "ticks_absolute": 117024
         },
         {
@@ -42059,7 +42699,7 @@
             "time": 0,
             "channel": 1,
             "note": 61,
-            "velocity": 115,
+            "velocity": 101,
             "ticks_absolute": 117120
         },
         {
@@ -42067,7 +42707,7 @@
             "time": 0,
             "channel": 0,
             "note": 73,
-            "velocity": 115,
+            "velocity": 101,
             "ticks_absolute": 117120
         },
         {
@@ -42091,7 +42731,7 @@
             "time": 96,
             "channel": 1,
             "note": 60,
-            "velocity": 114,
+            "velocity": 101,
             "ticks_absolute": 117216
         },
         {
@@ -42115,7 +42755,7 @@
             "time": 0,
             "channel": 0,
             "note": 74,
-            "velocity": 114,
+            "velocity": 101,
             "ticks_absolute": 117216
         },
         {
@@ -42131,7 +42771,7 @@
             "time": 0,
             "channel": 1,
             "note": 61,
-            "velocity": 114,
+            "velocity": 101,
             "ticks_absolute": 117312
         },
         {
@@ -42139,7 +42779,7 @@
             "time": 0,
             "channel": 0,
             "note": 73,
-            "velocity": 114,
+            "velocity": 101,
             "ticks_absolute": 117312
         },
         {
@@ -42155,7 +42795,7 @@
             "time": 96,
             "channel": 1,
             "note": 44,
-            "velocity": 113,
+            "velocity": 101,
             "ticks_absolute": 117408
         },
         {
@@ -42179,7 +42819,7 @@
             "time": 0,
             "channel": 0,
             "note": 82,
-            "velocity": 113,
+            "velocity": 101,
             "ticks_absolute": 117408
         },
         {
@@ -42217,7 +42857,7 @@
             "time": 0,
             "channel": 1,
             "note": 60,
-            "velocity": 113,
+            "velocity": 101,
             "ticks_absolute": 117504
         },
         {
@@ -42225,7 +42865,7 @@
             "time": 0,
             "channel": 0,
             "note": 72,
-            "velocity": 113,
+            "velocity": 101,
             "ticks_absolute": 117504
         },
         {
@@ -42249,7 +42889,7 @@
             "time": 96,
             "channel": 1,
             "note": 59,
-            "velocity": 112,
+            "velocity": 101,
             "ticks_absolute": 117600
         },
         {
@@ -42273,7 +42913,7 @@
             "time": 0,
             "channel": 0,
             "note": 73,
-            "velocity": 112,
+            "velocity": 101,
             "ticks_absolute": 117600
         },
         {
@@ -42289,7 +42929,7 @@
             "time": 0,
             "channel": 1,
             "note": 60,
-            "velocity": 112,
+            "velocity": 101,
             "ticks_absolute": 117696
         },
         {
@@ -42297,7 +42937,7 @@
             "time": 0,
             "channel": 0,
             "note": 72,
-            "velocity": 112,
+            "velocity": 101,
             "ticks_absolute": 117696
         },
         {
@@ -42313,7 +42953,7 @@
             "time": 96,
             "channel": 1,
             "note": 44,
-            "velocity": 111,
+            "velocity": 101,
             "ticks_absolute": 117792
         },
         {
@@ -42337,7 +42977,7 @@
             "time": 0,
             "channel": 0,
             "note": 81,
-            "velocity": 111,
+            "velocity": 101,
             "ticks_absolute": 117792
         },
         {
@@ -42383,7 +43023,7 @@
             "time": 0,
             "channel": 1,
             "note": 59,
-            "velocity": 111,
+            "velocity": 101,
             "ticks_absolute": 117888
         },
         {
@@ -42391,7 +43031,7 @@
             "time": 0,
             "channel": 0,
             "note": 71,
-            "velocity": 111,
+            "velocity": 101,
             "ticks_absolute": 117888
         },
         {
@@ -42407,7 +43047,7 @@
             "time": 96,
             "channel": 1,
             "note": 58,
-            "velocity": 111,
+            "velocity": 101,
             "ticks_absolute": 117984
         },
         {
@@ -42431,7 +43071,7 @@
             "time": 0,
             "channel": 0,
             "note": 72,
-            "velocity": 111,
+            "velocity": 101,
             "ticks_absolute": 117984
         },
         {
@@ -42447,7 +43087,7 @@
             "time": 0,
             "channel": 1,
             "note": 59,
-            "velocity": 110,
+            "velocity": 101,
             "ticks_absolute": 118080
         },
         {
@@ -42455,7 +43095,7 @@
             "time": 0,
             "channel": 0,
             "note": 71,
-            "velocity": 110,
+            "velocity": 101,
             "ticks_absolute": 118080
         },
         {
@@ -42471,7 +43111,7 @@
             "time": 96,
             "channel": 1,
             "note": 44,
-            "velocity": 110,
+            "velocity": 101,
             "ticks_absolute": 118176
         },
         {
@@ -42495,7 +43135,7 @@
             "time": 0,
             "channel": 0,
             "note": 80,
-            "velocity": 110,
+            "velocity": 101,
             "ticks_absolute": 118176
         },
         {
@@ -42541,7 +43181,7 @@
             "time": 0,
             "channel": 1,
             "note": 58,
-            "velocity": 110,
+            "velocity": 101,
             "ticks_absolute": 118272
         },
         {
@@ -42549,7 +43189,7 @@
             "time": 0,
             "channel": 0,
             "note": 70,
-            "velocity": 110,
+            "velocity": 101,
             "ticks_absolute": 118272
         },
         {
@@ -42565,7 +43205,7 @@
             "time": 96,
             "channel": 1,
             "note": 57,
-            "velocity": 109,
+            "velocity": 101,
             "ticks_absolute": 118368
         },
         {
@@ -42589,7 +43229,7 @@
             "time": 0,
             "channel": 0,
             "note": 71,
-            "velocity": 109,
+            "velocity": 101,
             "ticks_absolute": 118368
         },
         {
@@ -42605,7 +43245,7 @@
             "time": 0,
             "channel": 1,
             "note": 58,
-            "velocity": 108,
+            "velocity": 101,
             "ticks_absolute": 118464
         },
         {
@@ -42613,7 +43253,7 @@
             "time": 0,
             "channel": 0,
             "note": 70,
-            "velocity": 108,
+            "velocity": 101,
             "ticks_absolute": 118464
         },
         {
@@ -42629,7 +43269,7 @@
             "time": 96,
             "channel": 1,
             "note": 44,
-            "velocity": 108,
+            "velocity": 101,
             "ticks_absolute": 118560
         },
         {
@@ -42653,7 +43293,7 @@
             "time": 0,
             "channel": 0,
             "note": 79,
-            "velocity": 108,
+            "velocity": 101,
             "ticks_absolute": 118560
         },
         {
@@ -42691,7 +43331,7 @@
             "time": 0,
             "channel": 1,
             "note": 57,
-            "velocity": 108,
+            "velocity": 101,
             "ticks_absolute": 118656
         },
         {
@@ -42699,7 +43339,7 @@
             "time": 0,
             "channel": 0,
             "note": 69,
-            "velocity": 108,
+            "velocity": 101,
             "ticks_absolute": 118656
         },
         {
@@ -42723,7 +43363,7 @@
             "time": 96,
             "channel": 1,
             "note": 56,
-            "velocity": 107,
+            "velocity": 101,
             "ticks_absolute": 118752
         },
         {
@@ -42747,7 +43387,7 @@
             "time": 0,
             "channel": 0,
             "note": 70,
-            "velocity": 107,
+            "velocity": 101,
             "ticks_absolute": 118752
         },
         {
@@ -42763,7 +43403,7 @@
             "time": 0,
             "channel": 1,
             "note": 57,
-            "velocity": 107,
+            "velocity": 101,
             "ticks_absolute": 118848
         },
         {
@@ -42771,7 +43411,7 @@
             "time": 0,
             "channel": 0,
             "note": 69,
-            "velocity": 107,
+            "velocity": 101,
             "ticks_absolute": 118848
         },
         {
@@ -42787,7 +43427,7 @@
             "time": 96,
             "channel": 1,
             "note": 44,
-            "velocity": 106,
+            "velocity": 101,
             "ticks_absolute": 118944
         },
         {
@@ -42811,7 +43451,7 @@
             "time": 0,
             "channel": 0,
             "note": 78,
-            "velocity": 106,
+            "velocity": 101,
             "ticks_absolute": 118944
         },
         {
@@ -42849,7 +43489,7 @@
             "time": 0,
             "channel": 1,
             "note": 56,
-            "velocity": 106,
+            "velocity": 101,
             "ticks_absolute": 119040
         },
         {
@@ -42857,7 +43497,7 @@
             "time": 0,
             "channel": 0,
             "note": 68,
-            "velocity": 106,
+            "velocity": 101,
             "ticks_absolute": 119040
         },
         {
@@ -42881,7 +43521,7 @@
             "time": 96,
             "channel": 1,
             "note": 55,
-            "velocity": 106,
+            "velocity": 101,
             "ticks_absolute": 119136
         },
         {
@@ -42905,7 +43545,7 @@
             "time": 0,
             "channel": 0,
             "note": 69,
-            "velocity": 106,
+            "velocity": 101,
             "ticks_absolute": 119136
         },
         {
@@ -42921,7 +43561,7 @@
             "time": 0,
             "channel": 1,
             "note": 56,
-            "velocity": 105,
+            "velocity": 101,
             "ticks_absolute": 119232
         },
         {
@@ -42929,7 +43569,7 @@
             "time": 0,
             "channel": 0,
             "note": 68,
-            "velocity": 105,
+            "velocity": 101,
             "ticks_absolute": 119232
         },
         {
@@ -42945,7 +43585,7 @@
             "time": 96,
             "channel": 1,
             "note": 44,
-            "velocity": 104,
+            "velocity": 101,
             "ticks_absolute": 119328
         },
         {
@@ -42969,7 +43609,7 @@
             "time": 0,
             "channel": 0,
             "note": 77,
-            "velocity": 104,
+            "velocity": 101,
             "ticks_absolute": 119328
         },
         {
@@ -43015,7 +43655,7 @@
             "time": 0,
             "channel": 1,
             "note": 55,
-            "velocity": 104,
+            "velocity": 101,
             "ticks_absolute": 119424
         },
         {
@@ -43023,7 +43663,7 @@
             "time": 0,
             "channel": 0,
             "note": 67,
-            "velocity": 104,
+            "velocity": 101,
             "ticks_absolute": 119424
         },
         {
@@ -43039,7 +43679,7 @@
             "time": 96,
             "channel": 1,
             "note": 54,
-            "velocity": 104,
+            "velocity": 101,
             "ticks_absolute": 119520
         },
         {
@@ -43063,7 +43703,7 @@
             "time": 0,
             "channel": 0,
             "note": 68,
-            "velocity": 104,
+            "velocity": 101,
             "ticks_absolute": 119520
         },
         {
@@ -43079,7 +43719,7 @@
             "time": 0,
             "channel": 1,
             "note": 55,
-            "velocity": 103,
+            "velocity": 101,
             "ticks_absolute": 119616
         },
         {
@@ -43087,7 +43727,7 @@
             "time": 0,
             "channel": 0,
             "note": 67,
-            "velocity": 103,
+            "velocity": 101,
             "ticks_absolute": 119616
         },
         {
@@ -43103,7 +43743,7 @@
             "time": 96,
             "channel": 1,
             "note": 44,
-            "velocity": 103,
+            "velocity": 101,
             "ticks_absolute": 119712
         },
         {
@@ -43127,7 +43767,7 @@
             "time": 0,
             "channel": 0,
             "note": 76,
-            "velocity": 103,
+            "velocity": 101,
             "ticks_absolute": 119712
         },
         {
@@ -43173,7 +43813,7 @@
             "time": 0,
             "channel": 1,
             "note": 54,
-            "velocity": 103,
+            "velocity": 101,
             "ticks_absolute": 119808
         },
         {
@@ -43181,7 +43821,7 @@
             "time": 0,
             "channel": 0,
             "note": 66,
-            "velocity": 103,
+            "velocity": 101,
             "ticks_absolute": 119808
         },
         {
@@ -43197,7 +43837,7 @@
             "time": 96,
             "channel": 1,
             "note": 53,
-            "velocity": 102,
+            "velocity": 101,
             "ticks_absolute": 119904
         },
         {
@@ -43221,7 +43861,7 @@
             "time": 0,
             "channel": 0,
             "note": 68,
-            "velocity": 102,
+            "velocity": 101,
             "ticks_absolute": 119904
         },
         {
@@ -43237,7 +43877,7 @@
             "time": 0,
             "channel": 1,
             "note": 54,
-            "velocity": 102,
+            "velocity": 101,
             "ticks_absolute": 120000
         },
         {
@@ -43245,7 +43885,7 @@
             "time": 0,
             "channel": 0,
             "note": 66,
-            "velocity": 102,
+            "velocity": 101,
             "ticks_absolute": 120000
         },
         {

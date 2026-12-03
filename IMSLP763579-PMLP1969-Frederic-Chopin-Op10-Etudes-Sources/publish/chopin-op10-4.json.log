@@ -1,1 +1,659 @@
 Platform: posix
+attempting to decode : [ { "event_type" : "time_signature", "numerator" : 4 , "denominator" : 4 , "bar_end" : 0 }, { "event_type" : "click", "event_subtype" : "beat", "bar" : 0, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 1, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 1, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 1, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 1, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 2, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 2, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 2, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 2, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 3, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 3, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 3, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 3, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 4, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 4, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 4, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 4, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 5, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 5, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 5, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 5, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 6, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 6, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 6, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 6, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 7, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 7, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 7, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 7, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 8, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 8, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 8, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 8, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 9, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 9, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 9, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 9, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 10, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 10, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 10, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 10, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 11, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 11, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 11, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 11, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 12, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 12, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 12, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 12, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 13, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 13, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 13, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 13, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 14, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 14, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 14, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 14, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 15, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 15, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 15, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 15, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 16, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 16, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 16, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 16, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 17, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 17, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 17, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 17, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 18, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 18, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 18, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 18, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 19, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 19, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 19, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 19, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 20, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 20, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 20, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 20, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 21, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 21, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 21, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 21, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 22, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 22, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 22, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 22, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 23, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 23, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 23, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 23, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 24, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 24, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 24, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 24, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 25, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 25, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 25, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 25, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 26, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 26, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 26, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 26, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 27, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 27, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 27, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 27, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 28, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 28, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 28, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 28, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 29, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 29, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 29, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 29, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 30, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 30, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 30, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 30, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 31, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 31, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 31, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 31, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 32, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 32, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 32, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 32, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 33, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 33, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 33, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 33, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 34, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 34, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 34, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 34, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 35, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 35, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 35, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 35, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 36, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 36, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 36, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 36, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 37, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 37, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 37, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 37, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 38, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 38, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 38, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 38, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 39, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 39, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 39, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 39, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 40, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 40, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 40, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 40, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 41, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 41, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 41, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 41, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 42, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 42, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 42, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 42, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 43, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 43, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 43, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 43, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 44, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 44, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 44, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 44, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 45, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 45, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 45, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 45, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 46, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 46, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 46, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 46, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 47, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 47, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 47, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 47, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 48, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 48, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 48, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 48, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 49, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 49, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 49, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 49, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 50, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 50, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 50, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 50, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 51, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 51, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 51, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 51, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 52, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 52, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 52, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 52, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 53, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 53, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 53, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 53, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 54, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 54, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 54, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 54, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 55, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 55, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 55, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 55, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 56, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 56, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 56, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 56, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 57, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 57, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 57, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 57, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 58, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 58, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 58, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 58, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 59, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 59, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 59, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 59, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 60, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 60, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 60, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 60, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 61, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 61, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 61, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 61, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 62, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 62, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 62, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 62, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 63, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 63, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 63, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 63, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 64, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 64, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 64, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 64, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 65, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 65, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 65, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 65, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 66, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 66, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 66, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 66, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 67, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 67, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 67, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 67, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 68, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 68, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 68, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 68, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 69, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 69, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 69, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 69, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 70, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 70, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 70, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 70, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 71, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 71, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 71, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 71, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 72, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 72, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 72, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 72, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 73, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 73, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 73, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 73, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 74, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 74, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 74, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 74, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 75, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 75, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 75, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 75, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 76, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 76, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 76, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 76, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 77, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 77, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 77, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 77, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 78, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 78, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 78, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 78, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 79, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 79, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 79, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 79, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 80, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 80, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 80, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 80, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 81, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 81, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 81, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 81, "beat" : 4 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "bar", "bar" : 82, "beat" : 1 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 82, "beat" : 2 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 82, "beat" : 3 }  ]
+
+attempting to decode : [ { "event_type" : "click", "event_subtype" : "beat", "bar" : 82, "beat" : 4 }  ]
+
