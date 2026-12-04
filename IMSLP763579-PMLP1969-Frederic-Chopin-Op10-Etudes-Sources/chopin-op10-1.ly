@@ -8,6 +8,10 @@ ekmFont = "Mezza#"
 \include "articulate.ly"
 
 \include "chopin-op10-1-piano.ly"
+\paper {
+  annotate-spacing = ##t
+    max-systems-per-page = #5
+}
 
 \etude-one-header
 
@@ -17,14 +21,12 @@ ekmFont = "Mezza#"
 <<
     \labRh
     \etude-one-music
-   % \labLh
 >>
     \layout {
       \accidentalStyle Score.default
       \context {
         \Voice
         \consists "Horizontal_bracket_engraver"
-        %\override HorizontalBracket.direction = #UP
       }
       \context {
         \Staff
@@ -32,7 +34,6 @@ ekmFont = "Mezza#"
         \RemoveEmptyStaves
         \mergeDifferentlyDottedOn
         \mergeDifferentlyHeadedOn
-        %\override VerticalAxisGroup.remove-first = ##t
         \override MultiMeasureRest.expand-limit = 1 % avoid kirchenpausen
       }
       \context {
@@ -44,7 +45,6 @@ ekmFont = "Mezza#"
         \Score
         \ekmSmuflOn #'all
         rehearsalMarkFormatter = #format-mark-box-numbers
-        %rehearsalMarkFormatter = #format-mark-numbers
         autoBeaming = ##t
         sectionBarType = "|."
         \override SectionLabel.font-name = "sans"

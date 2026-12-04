@@ -28135,14 +28135,6 @@
             "ticks_absolute": 77184
         },
         {
-            "type": "note_on",
-            "time": 0,
-            "channel": 0,
-            "note": 85,
-            "velocity": 95,
-            "ticks_absolute": 77184
-        },
-        {
             "type": "note_off",
             "time": 96,
             "channel": 0,
@@ -28156,14 +28148,6 @@
             "channel": 0,
             "note": 75,
             "velocity": 95,
-            "ticks_absolute": 77280
-        },
-        {
-            "type": "note_off",
-            "time": 0,
-            "channel": 0,
-            "note": 85,
-            "velocity": 0,
             "ticks_absolute": 77280
         },
         {

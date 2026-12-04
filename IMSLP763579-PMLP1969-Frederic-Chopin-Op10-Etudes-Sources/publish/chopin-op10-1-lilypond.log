@@ -18,77 +18,17 @@ MIDI output to `chopin-op10-1.midi'...
 Finding the ideal number of pages...
 Fitting music on 8 or 9 pages...
 Drawing systems...
-warning: compressing over-full page by 73.1 staff-spaces
+warning: compressing over-full page by 36.5 staff-spaces
 warning: page 2 has been compressed
-/home/adams/devstuff/repos/Chopin-Etudes/IMSLP763579-PMLP1969-Frederic-Chopin-Op10-Etudes-Sources/chopin-op10-1-piano.ly:19:102: warning: no viable initial configuration found: may not find good beam slope
-  e''''16->-5 c''''-4 g'''-2 c'''-1  \ottava 0 e'''->-5 c'''-4 g''-2 c''-1  e''->-5 c''-4 g'-2 c'-1  
-                                                                                                     e'->-5 c'-4 \change Staff="lower" g-2 c-1 | % bar 2
-/home/adams/devstuff/repos/Chopin-Etudes/IMSLP763579-PMLP1969-Frederic-Chopin-Op10-Etudes-Sources/chopin-op10-1-piano.ly:21:96: warning: no viable initial configuration found: may not find good beam slope
-  e''''16-5 c''''-4 a'''-2 c'''-1  \ottava 0 e'''-5 c'''-4 a''-2 c''-1  e''-5 c''-4 a'-2 c'-1  
-                                                                                               e'-5 c'-4 \change Staff="lower" a-2 c-1 | % bar 4
-/home/adams/devstuff/repos/Chopin-Etudes/IMSLP763579-PMLP1969-Frederic-Chopin-Op10-Etudes-Sources/chopin-op10-1-piano.ly:28:96: warning: no viable initial configuration found: may not find good beam slope
-  e''''16-5 c''''-4 g'''-2 c'''-1  \ottava 0 e'''-5 c'''-4 g''-2 c''-1  e''-5 c''-4 g'-2 c'-1  
-                                                                                               e'-5 c'-4 \change Staff="lower" g-2 c-1 | % bar 10
-/home/adams/devstuff/repos/Chopin-Etudes/IMSLP763579-PMLP1969-Frederic-Chopin-Op10-Etudes-Sources/chopin-op10-1-piano.ly:30:102: warning: no viable initial configuration found: may not find good beam slope
-  e''''16-5 c''''-4 fis'''-2 c'''-1  \ottava 0 e'''-5 c'''-4 fis''-2 c''-1  e''-5 c''-4 fis'-2 c'-1  
-                                                                                                     e'-5 c'-4 \change Staff="lower" fis-2 c-1 |
-warning: compressing over-full page by 40.5 staff-spaces
+warning: compressing over-full page by 40.7 staff-spaces
 warning: page 3 has been compressed
-/home/adams/devstuff/repos/Chopin-Etudes/IMSLP763579-PMLP1969-Frederic-Chopin-Op10-Etudes-Sources/chopin-op10-1-piano.ly:32:90: warning: no viable initial configuration found: may not find good beam slope
-  d''''16-5 b'''-4 g'''-2 b''-1  \ottava 0 d'''-5 b''-4 g''-2 b'-1  d''-5 b'-4 g'-2 b-1  
-                                                                                         d'-5 b-4 \change Staff="lower" g-2 b,-1 |
-/home/adams/devstuff/repos/Chopin-Etudes/IMSLP763579-PMLP1969-Frederic-Chopin-Op10-Etudes-Sources/chopin-op10-1-piano.ly:34:96: warning: no viable initial configuration found: may not find good beam slope
-  e''''16-5 c''''-4 g'''-2 c'''-1  \ottava 0 e'''-5 c'''-4 g''-2 c''-1  e''-5 c''-4 g'-2 c'-1  
-                                                                                               e'-5 c'-4 \change Staff="lower" g-2 c-1 |
-/home/adams/devstuff/repos/Chopin-Etudes/IMSLP763579-PMLP1969-Frederic-Chopin-Op10-Etudes-Sources/chopin-op10-1-piano.ly:39:95: warning: no viable initial configuration found: may not find good beam slope
-  e''''16-5 c''''-4 a'''-2 c'''-1  \ottava 0 e'''-5 c'''-4 a''-2 c''-1 e''-5 c''-4 a'-2 c'-1  
-                                                                                              e'-5 c'-4 \change Staff="lower" a-2 c-1 |
-/home/adams/devstuff/repos/Chopin-Etudes/IMSLP763579-PMLP1969-Frederic-Chopin-Op10-Etudes-Sources/chopin-op10-1-piano.ly:43:96: warning: no viable initial configuration found: may not find good beam slope
-  e''''16-5 b'''-3 gis'''-2 b''-1  \ottava 0 e'''-5 b''-3 gis''-2 b'-1  e''-5 b'-3 gis'-2 b-1  
-                                                                                               e'-5 b-3 \change Staff="lower" gis-2 b,-1 |
-warning: compressing over-full page by 37.6 staff-spaces
+warning: compressing over-full page by 37.5 staff-spaces
 warning: page 4 has been compressed
-/home/adams/devstuff/repos/Chopin-Etudes/IMSLP763579-PMLP1969-Frederic-Chopin-Op10-Etudes-Sources/chopin-op10-1-piano.ly:46:55: warning: no viable initial configuration found: may not find good beam slope
-  g'''16-5 c'''-3 a''-2 e''-1  g''-5 c''-3 a'-2 e'-1  
-                                                      g'-5 c'-3 \change Staff="lower" a-2 e-1 \change Staff="upper" fis'-5 c'-3 \change Staff="lower" a-2 d-1 | % bar 26
-/home/adams/devstuff/repos/Chopin-Etudes/IMSLP763579-PMLP1969-Frederic-Chopin-Op10-Etudes-Sources/chopin-op10-1-piano.ly:46:117: warning: no viable initial configuration found: may not find good beam slope
-  g'''16-5 c'''-3 a''-2 e''-1  g''-5 c''-3 a'-2 e'-1  g'-5 c'-3 \change Staff="lower" a-2 e-1 \change Staff="upper" 
-                                                                                                                    fis'-5 c'-3 \change Staff="lower" a-2 d-1 | % bar 26
-warning: compressing over-full page by 64.8 staff-spaces
+warning: compressing over-full page by 30.9 staff-spaces
 warning: page 5 has been compressed
-warning: compressing over-full page by 74.6 staff-spaces
+warning: compressing over-full page by 39.9 staff-spaces
 warning: page 6 has been compressed
-/home/adams/devstuff/repos/Chopin-Etudes/IMSLP763579-PMLP1969-Frederic-Chopin-Op10-Etudes-Sources/chopin-op10-1-piano.ly:70:94: warning: no viable initial configuration found: may not find good beam slope
-  e''''-5 gis'''-3 e'''-2 b''-1  \ottava 0 e'''-5 gis''-3 e''-2 b'-1  e''-5 gis'-3 e'-2 b-1  
-                                                                                             f'->-5 b-3 \change Staff="lower" g-2 d-1 | % bsr 49
-/home/adams/devstuff/repos/Chopin-Etudes/IMSLP763579-PMLP1969-Frederic-Chopin-Op10-Etudes-Sources/chopin-op10-1-piano.ly:73:102: warning: no viable initial configuration found: may not find good beam slope
-  e''''16->-5 c''''-4 g'''-2 c'''-1  \ottava 0 e'''->-5 c'''-4 g''-2 c''-1  e''->-5 c''-4 g'-2 c'-1  
-                                                                                                     e'->-5 c'-4 \change Staff="lower" g-2 c-1 | % bar 50
-/home/adams/devstuff/repos/Chopin-Etudes/IMSLP763579-PMLP1969-Frederic-Chopin-Op10-Etudes-Sources/chopin-op10-1-piano.ly:75:96: warning: no viable initial configuration found: may not find good beam slope
-  e''''16-5 c''''-4 a'''-2 c'''-1  \ottava 0 e'''-5 c'''-4 a''-2 c''-1  e''-5 c''-4 a'-2 c'-1  
-                                                                                               e'-5 c'-4 \change Staff="lower" a-2 c-1 | % bar 52
-/home/adams/devstuff/repos/Chopin-Etudes/IMSLP763579-PMLP1969-Frederic-Chopin-Op10-Etudes-Sources/chopin-op10-1-piano.ly:83:96: warning: no viable initial configuration found: may not find good beam slope
-  e''''16-5 c''''-4 g'''-2 c'''-1  \ottava 0 e'''-5 c'''-4 g''-2 c''-1  e''-5 c''-4 g'-2 c'-1  
-                                                                                               e'-5 c'-4 \change Staff="lower" g-2 c-1 | % bar 58
-warning: compressing over-full page by 72.2 staff-spaces
+warning: compressing over-full page by 72.5 staff-spaces
 warning: page 7 has been compressed
-/home/adams/devstuff/repos/Chopin-Etudes/IMSLP763579-PMLP1969-Frederic-Chopin-Op10-Etudes-Sources/chopin-op10-1-piano.ly:85:103: warning: no viable initial configuration found: may not find good beam slope
-  e''''16-5 c''''-4 fis'''-2 c'''-1  \ottava 0 e'''-5 c'''-4 fis''-2 c''-1  es''-5 c''-4 fis'-2 c'-1  
-                                                                                                      es'-5 c'-4 \change Staff="lower" fis-2 c-1 | % bar 60
-/home/adams/devstuff/repos/Chopin-Etudes/IMSLP763579-PMLP1969-Frederic-Chopin-Op10-Etudes-Sources/chopin-op10-1-piano.ly:87:90: warning: no viable initial configuration found: may not find good beam slope
-  d''''16-5 b'''-4 g'''-2 b''-1  \ottava 0 d'''-5 b''-4 g''-2 b'-1  d''-5 b'-5 g'-3 b-1  
-                                                                                         d'-5 b-4 \change Staff="lower" g-2 b,-1 | % bar 62
-/home/adams/devstuff/repos/Chopin-Etudes/IMSLP763579-PMLP1969-Frederic-Chopin-Op10-Etudes-Sources/chopin-op10-1-piano.ly:89:99: warning: no viable initial configuration found: may not find good beam slope
-  es''''16-5 c''''-4 a'''-2 c'''-1  \ottava 0 es'''-5 c'''-4 a''-2 c''-1  dis''->-5 b'-3 a'-2 b-1 
-                                                                                                  dis'->-5 b-3 \change Staff="lower" a-2 b,-1 | % bar 64
-/home/adams/devstuff/repos/Chopin-Etudes/IMSLP763579-PMLP1969-Frederic-Chopin-Op10-Etudes-Sources/chopin-op10-1-piano.ly:92:96: warning: no viable initial configuration found: may not find good beam slope
-  e''''16-5 b'''-3 gis'''-2 b''-1  \ottava 0 e'''-5 b''-3 gis''-2 b'-1  e''-5 b'-3 gis'-2 b -1 
-                                                                                               e'-5 b-3 \change Staff="lower" gis-2 b,-1 | % bar 66
-/home/adams/devstuff/repos/Chopin-Etudes/IMSLP763579-PMLP1969-Frederic-Chopin-Op10-Etudes-Sources/chopin-op10-1-piano.ly:94:93: warning: no viable initial configuration found: may not find good beam slope
-  f''''16-5 b'''-3 g'''-2 d'''-1  \ottava 0 f'''-5 b''-3 g''-2 d''-1  f''-5 b'-3 g'-2 d'-1  
-                                                                                            f'-5 b-3 \change Staff="lower" g-2 d-1 | % bar 68
-/home/adams/devstuff/repos/Chopin-Etudes/IMSLP763579-PMLP1969-Frederic-Chopin-Op10-Etudes-Sources/chopin-op10-1-piano.ly:96:85: warning: no viable initial configuration found: may not find good beam slope
-  fis'''16-5 c'''-3 a''-2 es''-1  fis''-5 c''-3 a'-2 es'-1  f''-5 b'-3 gis'-2 d'-1  
-                                                                                    f'-5 b-3 \change Staff="lower" gis-2 d-1 | % bar 70
 Converting to `chopin-op10-1.pdf'...
 Success: compilation successfully completed

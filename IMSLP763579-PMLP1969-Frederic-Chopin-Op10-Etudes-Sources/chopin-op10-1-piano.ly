@@ -15,39 +15,39 @@ rightHand = {
   \clef treble
   \global
   \tempo "Allegro" 4 = 176
-  \change Staff="lower" \stemUp r16 c-1 g-2 c'-4 \change Staff="upper" \stemNeutral e'->-5 c'-1 g'-2 c''-4  e''->-5 c''-1 g''-2 c'''-4  \ottava 1 e'''->-5 c'''-1 g'''-2 c''''-4 | % bar 2
-  e''''16->-5 c''''-4 g'''-2 c'''-1  \ottava 0 e'''->-5 c'''-4 g''-2 c''-1  e''->-5 c''-4 g'-2 c'-1  e'->-5 c'-4 \change Staff="lower" g-2 c-1 | % bar 2
+  \change Staff="lower" \stemUp r16 c-1 g-2 c'-4 \change Staff="upper" \stemNeutral e'->-5 c'-1 g'-2 c''-4  e''->-5 c''-1 g''-2 c'''-4  \ottava 1 e'''->-5 c'''-1 g'''-2 c''''-4 | % bar 1
+  e''''16->-5 c''''-4 g'''-2 c'''-1  \ottava 0 e'''->-5 c'''-4 g''-2 c''-1  e''->-5 c''-4 g'-2 c'-1  \once\stemUp e'->-5 c'-4 \change Staff="lower" g-2 c-1 | % bar 2
   \caesura \stemUp r16 c-1 a-2 c'-3  \change Staff="upper" \stemNeutral f'-5 c'-1 a'-2 c''-3  f''-5 c''-1 a''-2 c'''-3 \ottava 1 f'''-5 c'''-1 a'''-2 c''''-3 | % bar 3
-  e''''16-5 c''''-4 a'''-2 c'''-1  \ottava 0 e'''-5 c'''-4 a''-2 c''-1  e''-5 c''-4 a'-2 c'-1  e'-5 c'-4 \change Staff="lower" a-2 c-1 | % bar 4
+  e''''16-5 c''''-4 a'''-2 c'''-1  \ottava 0 e'''-5 c'''-4 a''-2 c''-1  e''-5 c''-4 a'-2 c'-1  \once\stemUp e'-5 c'-4 \change Staff="lower" a-2 c-1 | % bar 4
   \caesura \stemUp r16 b,-1 g-2 b-4 \change Staff="upper" \stemNeutral d'-5 b-1 g'-2 b'-4  d''-5 b'-1 g''-2 b''-4 \ottava 1 d'''-5 b''-1 g'''-2 a'''-4 | % bar 5
   d''''16-5 a'''-3 fis'''-2 c'''-1  \ottava 0 d'''-5 a''-3 fis''-2 c''-1  d''-5 a'-3 fis'-2 c'-1 \change Staff="lower" \stemUp d'-5 a-3 fis-2 c-1 | % bar 6
   \caesura r16 c-1 f-2 as-3  \change Staff="upper" \stemNeutral d'-5 c'-1 f'-2 as'-3  d''-5 c''-1 f''-2 as''-3  \ottava 1 d'''-5 c'''-1 f'''-2 as'''-3 | % bar 7
   d''''16-5 g'''-3 f'''-2 b''-1  \ottava 0 d'''-5 g''-3 f''-2 b'-1  d''-5 g'-3 f'-2 b-1  \change Staff="lower" \stemUp dis'^> g-5 f-3 b,-2 |  % bar 8
   \barNumberCheck 9
   \caesura r16 c-1 g-2 c'-4  \change Staff="upper" \stemNeutral e'-5 c'-1 g'-2 c''-4  e''-5 c''-1 g''-2 c'''-4  \ottava 1 e'''-5 c'''-1 g'''-2 c''''-4 | % bar 9
-  e''''16-5 c''''-4 g'''-2 c'''-1  \ottava 0 e'''-5 c'''-4 g''-2 c''-1  e''-5 c''-4 g'-2 c'-1  e'-5 c'-4 \change Staff="lower" g-2 c-1 | % bar 10
+  e''''16-5 c''''-4 g'''-2 c'''-1  \ottava 0 e'''-5 c'''-4 g''-2 c''-1  \once \stemUp e''-5 c''-4 g'-2 c'-1  \once\stemUp e'-5 c'-4 \change Staff="lower" g-2 c-1 | % bar 10
   \caesura \stemUp r16 c-1 f-2 c'-4  \change Staff="upper" \stemNeutral f'-5 c'-1 f'-2 c''-4  f''-5 c''-1 f''-2 c'''-4 \ottava 1 f'''-5 c'''-1 f'''-2 c''''-4 | % bar 11
-  e''''16-5 c''''-4 fis'''-2 c'''-1  \ottava 0 e'''-5 c'''-4 fis''-2 c''-1  e''-5 c''-4 fis'-2 c'-1  e'-5 c'-4 \change Staff="lower" fis-2 c-1 |
+  e''''16-5 c''''-4 fis'''-2 c'''-1  \ottava 0 e'''-5 c'''-4 fis''-2 c''-1  e''-5 c''-4 fis'-2 c'-1  \once\stemUp e'-5 c'-4 \change Staff="lower" fis-2 c-1 |
   \caesura \stemUp r16 c-1 g-2 c'-4  \change Staff="upper" \stemNeutral d'-5 c'-1 g'-2 c''-4  d''-5 c''-1 g''-2 c'''-4 \ottava 1 d'''-5 c'''-1 g'''-2 c''''-4 |
-  d''''16-5 b'''-4 g'''-2 b''-1  \ottava 0 d'''-5 b''-4 g''-2 b'-1  d''-5 b'-4 g'-2 b-1  d'-5 b-4 \change Staff="lower" g-2 b,-1 |
+  d''''16-5 b'''-4 g'''-2 b''-1  \ottava 0 d'''-5 b''-4 g''-2 b'-1  d''-5 b'-4 g'-2 b-1  \once\stemUp d'-5 b-4 \change Staff="lower" g-2 b,-1 |
   \caesura \stemUp r16 d-1 g-2 d'-4  \change Staff="upper" \stemNeutral e'-5 d'-1 g'-2 d''-4  e''-5 d''-1 g''-2 d'''-4 \ottava 1 e'''-5 d'''-1 g'''-2 d''''-4 |
-  e''''16-5 c''''-4 g'''-2 c'''-1  \ottava 0 e'''-5 c'''-4 g''-2 c''-1  e''-5 c''-4 g'-2 c'-1  e'-5 c'-4 \change Staff="lower" g-2 c-1 |
+  e''''16-5 c''''-4 g'''-2 c'''-1  \ottava 0 e'''-5 c'''-4 g''-2 c''-1  e''-5 c''-4 g'-2 c'-1 \once\stemUp e'-5 c'-4 \change Staff="lower" g-2 c-1 |
   \barNumberCheck 17
   \caesura \stemUp r16 e-1 c'-2 e'-4  \change Staff="upper" \stemNeutral f'-5 e'-1 c''-2 e''-4  f''-5 e''-1 c'''-2 e'''-4 \ottava 1 f'''-5 e'''-1 c''''-2 e''''-4 |
-  f''''16-5 d''''-4 b'''-2 d'''-1  \ottava 0 f'''-5 d'''-4 b''-2 d''-1  f''-5 d''-4 b'-2 d'-1  f'-5 d'-4 b-2 \change Staff="lower" d-1 |
+  f''''16-5 d''''-4 b'''-2 d'''-1  \ottava 0 f'''-5 d'''-4 b''-2 d''-1  f''-5 d''-4 b'-2 d'-1 \once\stemUp f'-5 d'-4 b-2 \change Staff="lower" d-1 |
   \caesura \stemUp r16 d-1 b-2 d'-4  \change Staff="upper" \stemNeutral e'-5 d'-1 b'-2 d''-4  e''-5 d''-1 b''-2 d'''-4 \ottava 1 e'''-5 d'''-1 b'''-2 d''''-4 |
-  e''''16-5 c''''-4 a'''-2 c'''-1  \ottava 0 e'''-5 c'''-4 a''-2 c''-1 e''-5 c''-4 a'-2 c'-1  e'-5 c'-4 \change Staff="lower" a-2 c-1 |
+  e''''16-5 c''''-4 a'''-2 c'''-1  \ottava 0 e'''-5 c'''-4 a''-2 c''-1 e''-5 c''-4 a'-2 c'-1  \once\stemUp e'-5 c'-4 \change Staff="lower" a-2 c-1 |
   \caesura \stemUp r16 c-1 a-2 c'-4  \change Staff="upper" \stemNeutral e'-5 c'-1 a'-2 c''-4  e''-5 c''-1 a''-2 c'''-4 \ottava 1 e'''-5 c'''-1 a'''-2 c''''-4 |
-  dis''''16-5 b'''-3 a'''-2 b''-1  \ottava 0 dis'''-5 b''-3 a''-2 b'-1  dis''-5 b'-3 a'-2 b-1 \change Staff="lower" \stemUp dis'-5 b-3 a-2 b,-1 |
+  dis''''16-5 b'''-3 a'''-2 b''-1  \ottava 0 dis'''-5 b''-3 a''-2 b'-1  dis''-5 b'-3 a'-2 \once\stemUp b-1 \change Staff="lower" \stemUp dis'-5 b-3 a-2 b,-1 |
   \caesura \stemUp r16 b,16-1 a-2 b-3  \change Staff="upper" \stemNeutral e'-5 b-1 a'-2 b'-3  e''-5 b'-1 a''-2 b''-3  \ottava 1 e'''-5 b''-1 a'''-2 b'''-3 |
-  e''''16-5 b'''-3 gis'''-2 b''-1  \ottava 0 e'''-5 b''-3 gis''-2 b'-1  e''-5 b'-3 gis'-2 b-1  e'-5 b-3 \change Staff="lower" gis-2 b,-1 |
+  e''''16-5 b'''-3 gis'''-2 b''-1  \ottava 0 e'''-5 b''-3 gis''-2 b'-1  e''-5 b'-3 gis'-2 b-1 \once\stemUp e'-5 b-3 \change Staff="lower" gis-2 b,-1 |
   \barNumberCheck 25
   \caesura \stemUp r16 e-1 a-2 cis'-3  \change Staff="upper" \stemNeutral g'-5 e'-1 a'-2 cis''-3  g''-5 e''-1 a''-2 cis'''-3  g'''-5 cis'''-3 a''-2 e''-1 |
-  g'''16-5 c'''-3 a''-2 e''-1  g''-5 c''-3 a'-2 e'-1  g'-5 c'-3 \change Staff="lower" a-2 e-1 \change Staff="upper" fis'-5 c'-3 \change Staff="lower" a-2 d-1 | % bar 26
+  g'''16-5 c'''-3 a''-2 e''-1  g''-5 c''-3 a'-2 e'-1  \once\stemUp g'-5 c'-3 \change Staff="lower" a-2 e-1 \change Staff="upper" \once\stemUp fis'-5 c'-3 \change Staff="lower" a-2 d-1 | % bar 26
   \caesura \stemUp r16 d-1 g-2 c'-4  \change Staff="upper" \stemNeutral f'-5 d'-1 g'-2 c''-4  f''-5 d''-1 g''-2 c'''-4 \ottava 1 f'''-5 d'''-1 g'''-2 c''''-4 | % bar 27
   f''''16-5 b'''-3 g'''-2 d'''-1  \ottava 0 f'''-5 b''-3 g''-2 d''-1  f''-5 b'-3 g'-2 d'-1  \change Staff="lower" \stemUp f'-5 b-3 g-2 d-1 | % bar 28
   \caesura r16 c-1 g-2 bes-3  \change Staff="upper" \stemNeutral e'-5 c'-1 g'-2 bes'-3  e''-5 c''-1 g''-2 bes''-3  \ottava 1 e'''-5 c'''-1 g'''-2 c''''-3 | % bar 29
-  es''''-5 bes'''-3 es'''-2 c'''-1  \ottava 0 es'''-5 bes''-3 es''-2 c''-1  es''-5 bes'-3 es'-2 c'-1 es'-5 bes-3 \change Staff="lower" es-2 c-1 | % bar 30
+  es''''-5 bes'''-3 es'''-2 c'''-1  \ottava 0 es'''-5 bes''-3 es''-2 c''-1  es''-5 bes'-3 es'-2 c'-1 \once\stemUp es'-5 bes-3 \change Staff="lower" es-2 c-1 | % bar 30
   \caesura \stemUp r16 c-1 es-2 a-4  \change Staff="upper" \stemNeutral es'-5 c'-1 es'-2 a'-4  es''-5 c''-1 es''-2 a''-4 \ottava 1 es'''-5 c'''-1 es'''-2 a'''-4 | % bar 31
   es''''-5 as'''-3 es'''-2 ces'''-1  \ottava 0 es'''-5 as''-3 es''-2 ces''-1  es''-5 as'-3 es'-2 ces'-1 \change Staff="lower" \stemUp es'-5 as-3 es-2 ces-1 | % bar 32
   \barNumberCheck 33
@@ -67,12 +67,12 @@ rightHand = {
   d'''16-5 a''-3 f''-2 b'-1  d''-5 a'-3 f'-2 b-1  \stemUp \change Staff="lower" d'-5 a-3 f-2 b,-1  \change Staff="upper" r4 \caesura | % bar 46
   \stemNeutral dis'''16-5 a''-3 fis''-2 b'-1  dis''-5 a'-3 fis'-2 b-1  \stemUp \change Staff="lower" dis'-5 a-3 fis-2 b,-1 \change Staff="upper" r4 \caesura | % bar 47
   \change Staff="lower" \stemUp r16 b,-1 e-2 gis-3  \change Staff="upper" \stemNeutral e'-5 b-1 e'-2 gis'-3 e''-5 b'-1 e''-2 gis''-3  \ottava 1 e'''-5 b''-1 e'''-2 gis'''-3 |  % bar 48
-  e''''-5 gis'''-3 e'''-2 b''-1  \ottava 0 e'''-5 gis''-3 e''-2 b'-1  e''-5 gis'-3 e'-2 b-1  f'->-5 b-3 \change Staff="lower" g-2 d-1 | % bsr 49
+  e''''-5 gis'''-3 e'''-2 b''-1  \ottava 0 e'''-5 gis''-3 e''-2 b'-1  e''-5 gis'-3 e'-2 b-1  \once\stemUp e'-5 b-3 \change Staff="lower" g-2 d-1 | % bsr 49
   \barNumberCheck 49
   \change Staff="lower" \stemUp r16 \caesura c-1 g-2 c'-4 \change Staff="upper" \stemNeutral e'->-5 c'-1 g'-2 c''-4  e''->-5 c''-1 g''-2 c'''-4  \ottava 1 e'''->-5 c'''-1 g'''-2 c''''-4 | % bar 49
-  e''''16->-5 c''''-4 g'''-2 c'''-1  \ottava 0 e'''->-5 c'''-4 g''-2 c''-1  e''->-5 c''-4 g'-2 c'-1  e'->-5 c'-4 \change Staff="lower" g-2 c-1 | % bar 50
+  e''''16->-5 c''''-4 g'''-2 c'''-1  \ottava 0 e'''->-5 c'''-4 g''-2 c''-1  e''->-5 c''-4 g'-2 c'-1  \once\stemUp e'-5 c'-4 \change Staff="lower" g-2 c-1 | % bar 50
   \caesura \stemUp r16 c-1 a-2 c'-3  \change Staff="upper" \stemNeutral f'-5 c'-1 a'-2 c''-3  f''-5 c''-1 a''-2 c'''-3 \ottava 1 f'''-5 c'''-1 a'''-2 c''''-3 | % bar 51
-  e''''16-5 c''''-4 a'''-2 c'''-1  \ottava 0 e'''-5 c'''-4 a''-2 c''-1  e''-5 c''-4 a'-2 c'-1  e'-5 c'-4 \change Staff="lower" a-2 c-1 | % bar 52
+  e''''16-5 c''''-4 a'''-2 c'''-1  \ottava 0 e'''-5 c'''-4 a''-2 c''-1  e''-5 c''-4 a'-2 c'-1  \once\stemUp e'-5 c'-4 \change Staff="lower" a-2 c-1 | % bar 52
   \caesura \stemUp r16 b,-1 g-2 b-4 \change Staff="upper" \stemNeutral d'-5 b-1 g'-2 b'-4  d''-5 b'-1 g''-2 b''-4 \ottava 1 d'''-5 b''-1 g'''-2 a'''-4 | % bar 53
 
   d''''16-5 a'''-3 fis'''-2 c'''-1  \ottava 0 d'''-5 a''-3 fis''-2 c''-1  d''-5 a'-3 fis'-2 c'-1 \change Staff="lower" \stemUp d'-5 a-3 fis-2 c-1 | % bar 54
@@ -80,22 +80,22 @@ rightHand = {
   \barNumberCheck 56
   d''''16-5 g'''-3 f'''-2 b''-1  \ottava 0 d'''-5 g''-3 f''-2 b'-1  d''-5 g'-3 f'-2 b-1  \change Staff="lower" \stemUp dis'^> g-5 f-3 b,-2 |  % bar 56
   \caesura r16 c-1 g-2 c'-4  \change Staff="upper" \stemNeutral e'-5 c'-1 g'-2 c''-4  e''-5 c''-1 g''-2 c'''-4  \ottava 1 e'''-5 c'''-1 g'''-2 c''''-4 | % bar  57
-  e''''16-5 c''''-4 g'''-2 c'''-1  \ottava 0 e'''-5 c'''-4 g''-2 c''-1  e''-5 c''-4 g'-2 c'-1  e'-5 c'-4 \change Staff="lower" g-2 c-1 | % bar 58
+  e''''16-5 c''''-4 g'''-2 c'''-1  \ottava 0 e'''-5 c'''-4 g''-2 c''-1  e''-5 c''-4 g'-2 c'-1  \once\stemUp e'-5 c'-4 \change Staff="lower" g-2 c-1 | % bar 58
   \caesura \stemUp r16 c-1 f-2 c'-4  \change Staff="upper" \stemNeutral f'-5 c'-1 f'-2 c''-4  f''-5 c''-1 f''-2 c'''-4 \ottava 1 f'''-5 c'''-1 f'''-2 c''''-4 | % bar 59
-  e''''16-5 c''''-4 fis'''-2 c'''-1  \ottava 0 e'''-5 c'''-4 fis''-2 c''-1  es''-5 c''-4 fis'-2 c'-1  es'-5 c'-4 \change Staff="lower" fis-2 c-1 | % bar 60
+  e''''16-5 c''''-4 fis'''-2 c'''-1  \ottava 0 e'''-5 c'''-4 fis''-2 c''-1  es''-5 c''-4 fis'-2 c'-1  \once\stemUp es'-5 c'-4 \change Staff="lower" fis-2 c-1 | % bar 60
   \stemUp r16 \caesura c-1 g-2 c'-4  \change Staff="upper" \stemNeutral d'-5 c'-1 g'-2 c''-4  d''-5 c''-1 g''-2 c'''-4 \ottava 1 d'''-5 c'''-1 g'''-2 c''''-5 | % bar 61
-  d''''16-5 b'''-4 g'''-2 b''-1  \ottava 0 d'''-5 b''-4 g''-2 b'-1  d''-5 b'-5 g'-3 b-1  d'-5 b-4 \change Staff="lower" g-2 b,-1 | % bar 62
+  d''''16-5 b'''-4 g'''-2 b''-1  \ottava 0 d'''-5 b''-4 g''-2 b'-1  d''-5 b'-5 g'-3 b-1  \once\stemUp d'-5 b-4 \change Staff="lower" g-2 b,-1 | % bar 62
   \stemUp r16 \caesura  c-1 a-2 c'-4  \change Staff="upper" \stemNeutral d'-5 c'-1 a'-2 c''-4  d''-5 c''-1 a''-2 c'''-4 \ottava 1 d'''-5 c'''-1 a'''-2 c''''-4 | % bar 63
-  es''''16-5 c''''-4 a'''-2 c'''-1  \ottava 0 es'''-5 c'''-4 a''-2 c''-1  dis''->-5 b'-3 a'-2 b-1 dis'->-5 b-3 \change Staff="lower" a-2 b,-1 | % bar 64
+  es''''16-5 c''''-4 a'''-2 c'''-1  \ottava 0 es'''-5 c'''-4 a''-2 c''-1  dis''->-5 b'-3 a'-2 b-1\once\stemUp  dis'->-5 b-3 \change Staff="lower" a-2 b,-1 | % bar 64
   \barNumberCheck 65
   \stemUp r16 \caesura b,-1 gis-2 b-3  \change Staff="upper" \stemNeutral e'-5 b-1 gis'-2 b'-3  e''-5 b'-1 gis''-2 b''-3  \ottava 1 e'''-5 b''-1 gis'''-2 b'''-3 | % bar 65
-  e''''16-5 b'''-3 gis'''-2 b''-1  \ottava 0 e'''-5 b''-3 gis''-2 b'-1  e''-5 b'-3 gis'-2 b -1 e'-5 b-3 \change Staff="lower" gis-2 b,-1 | % bar 66
+  e''''16-5 b'''-3 gis'''-2 b''-1  \ottava 0 e'''-5 b''-3 gis''-2 b'-1  e''-5 b'-3 gis'-2 b -1\once\stemUp  e'-5 b-3 \change Staff="lower" gis-2 b,-1 | % bar 66
   \stemUp r16 \caesura d-1 a-2 c'-4  \change Staff="upper" \stemNeutral f'-5 d'-1 a'-2 c''-4  f''-5 d''-1 a''-2 c'''-4 \ottava 1 f'''-5 d'''-1 a'''-2 c''''-4 | % bar 67
-  f''''16-5 b'''-3 g'''-2 d'''-1  \ottava 0 f'''-5 b''-3 g''-2 d''-1  f''-5 b'-3 g'-2 d'-1  f'-5 b-3 \change Staff="lower" g-2 d-1 | % bar 68
+  f''''16-5 b'''-3 g'''-2 d'''-1  \ottava 0 f'''-5 b''-3 g''-2 d''-1  f''-5 b'-3 g'-2 d'-1 \once\stemUp  f'-5 b-3 \change Staff="lower" g-2 d-1 | % bar 68
   \stemUp r16 \caesura c-1 g-2 c'-4  \change Staff="upper" \stemNeutral e'-5 c'-1 g'-2 c''-4 e''-5 c''-1 bes''-2 c'''-3  g'''-5 c'''-3 bes''-2 e''-1 | % bar 69
-  fis'''16-5 c'''-3 a''-2 es''-1  fis''-5 c''-3 a'-2 es'-1  f''-5 b'-3 gis'-2 d'-1  f'-5 b-3 \change Staff="lower" gis-2 d-1 | % bar 70
+  fis'''16-5 c'''-3 a''-2 es''-1  fis''-5 c''-3 a'-2 es'-1  f''-5 b'-3 gis'-2 d'-1  \once\stemUp f'-5 b-3 \change Staff="lower" gis-2 d-1 | % bar 70
   \stemUp r16 \caesura c-1 g-2 c'-4  \change Staff="upper" \stemNeutral e'-5 c'-1 g'-2 c''-4  e''-5 c''-1 g''-2 c'''-4  e'''-5 c'''-4 g''-2 c''-1 | % bar 71
-  es'''16-5 a''-3 fis''-2 c''-1  es''-5 a'-3 fis'-2 c'-1  d''-5 as'-3 f'-2 b-1
+  es'''16-5 a''-3 fis''-2 c''-1  es''-5 a'-3 fis'-2 c'-1  d''-5 as'-3 f'-2\once\stemUp  b-1
     \change Staff="lower" \stemUp d'-5 as-3 f-2 b,-1 | % bar 72
   \barNumberCheck 73
   r16 \caesura bes,-1 e-2 g-3  \change Staff="upper" \stemNeutral des'-5 bes-1 e'-2 g'-3  des''-5 bes'-1 e''-2 g''-3 \ottava 1 des'''-5 bes''-1 e'''-2 g'''-3 | % bar 73

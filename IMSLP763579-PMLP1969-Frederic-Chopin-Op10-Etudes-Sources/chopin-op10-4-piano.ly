@@ -141,7 +141,7 @@ rightHand = {
  a'16 ais' gis' a'  ais' b' a' ais'  b' c'' ais' b'  bis' cis'' b' bis' |
         \set fingeringOrientations = #'(up)
         \stemNeutral
-        <cis''-1 cis'''-5>16 dis''-3 bis'-1 cis''-2 dis''-3 e''-4 cis''-1 dis''-2  e''-3 fis''-4 dis''-1 e''  fis'' gis''-4 e''-1 fis'' |
+        cis''16-1 dis''-3 bis'-1 cis''-2 dis''-3 e''-4 cis''-1 dis''-2  e''-3 fis''-4 dis''-1 e''  fis'' gis''-4 e''-1 fis'' |
         gis''16-3-> a''-4 gis''-2 cis'''-5-)  fis''->-1-( gis''-3 fis''-2 cis'''-)  e''->-1-( fis''-3 e''-2 cis'''-)  dis''->-1-( e''-2 dis''-1 cis'''-) |
         \stemUp
         s16 gis''8 s16 s fis''8 s16 s e''8 s16 s dis''8 s16 |
